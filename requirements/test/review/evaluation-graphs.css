@@ -130,6 +130,24 @@ body.agent-evaluation-charts [data-agent-native-charts]{display:none!important}
 @container(max-width:390px){.pm-cards,.pm-bottom .pm-group:last-child .pm-cards{grid-template-columns:1fr}.pm-star{grid-column:auto}.pm-key{gap:7px}.pm-card{min-height:124px}}
 @media(max-width:700px){.pm-board{padding:12px}}
 [data-drill]{cursor:pointer}
+.eg-section-picker{position:relative;white-space:nowrap;color:var(--color-text-secondary,#52647b)}
+.eg-section-picker summary{display:block;list-style:none;box-sizing:border-box;cursor:pointer;border:1px solid var(--color-border-primary,#d5deea);border-radius:6px;padding:6px 24px 6px 9px;max-width:150px;text-overflow:ellipsis;overflow:hidden}
+.eg-section-picker summary::-webkit-details-marker{display:none}
+.eg-section-picker summary:after{content:'';position:absolute;right:10px;top:12px;width:6px;height:6px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg)}
+.eg-section-picker[open] summary:after{transform:rotate(225deg);top:15px}
+.eg-section-picker>div{position:absolute;z-index:1000;top:calc(100% + 4px);right:0;min-width:165px;padding:5px;border-radius:7px;background:var(--color-bg-primary,#fff);border:1px solid var(--color-border-primary,#d5deea);box-shadow:0 6px 20px #1720301c;max-height:52vh;overflow:auto}
+.eg-section-picker label{display:flex;align-items:center;gap:9px;padding:7px;cursor:pointer;border-radius:4px}
+.eg-section-picker label:hover{background:#7952ba12}
+.eg-section-picker input{accent-color:#7952ba}
+.eg-overview-hidden{display:none!important}
+@media(min-width:901px) and (max-width:1120px){
+ #agent-model-selector{max-width:180px;font-size:12px;margin-left:2px}
+ #agent-model-selector>summary{padding-inline:6px}
+ #agent-evaluation-navigation{font-size:12px}
+ [data-model-nav-bar],[data-model-nav-host]{column-gap:4px!important}
+}
+.eg-back-metrics{font-size:14px;color:#7952ba;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media(max-width:1120px){#agent-evaluation-navigation a{padding-inline:6px}#agent-evaluation-navigation{margin-inline:2px;gap:2px}.eg-section-picker{padding-inline:4px;font-size:12px}}
 [data-drill]:is(:hover,:focus-visible){outline:2px solid #8767cf;outline-offset:-2px}
 .metric-scope:not([hidden]){display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;padding:6px 0;flex-basis:100%}
 .metric-scope select{max-width:100%;font:inherit;color:inherit;background:var(--eg-panel,white);border:1px solid #ced5e0;border-radius:4px;padding:4px}

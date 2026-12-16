@@ -13,6 +13,41 @@ export function installEvaluationGraphs({getRows,env,modelReports=null,productRe
  const root=document.createElement('section');root.id='agent-evaluation-graphs';root.setAttribute('aria-label','Agent评测指标');
  installMetricHelp(root);
  const navigation=document.createElement('nav');navigation.id='agent-evaluation-navigation';navigation.setAttribute('aria-label','测试报告视图');
+ const sectionPicker=document.createElement('details');
+ sectionPicker.className='eg-section-picker';
+ const modules=modelReports?.sections||[];
+ const summary=document.createElement('summary'), menu=document.createElement('div');
+ summary.setAttribute('aria-label','业务模块（可多选）');
+ menu.setAttribute('role','group');menu.setAttribute('aria-label','业务模块');
+ sectionPicker.append(summary,menu);
+ const inputs=[{name:'全部',id:''},...modules].map(item=>{
+  const label=document.createElement('label'),input=document.createElement('input');
+  input.type='checkbox';input.value=item.id;label.append(input,item.name);menu.append(label);return input;
+ });
+ document.addEventListener('pointerdown',e=>{if(!sectionPicker.contains(e.target))sectionPicker.open=false});
+ sectionPicker.onkeydown=e=>{if(e.key==='Escape'){sectionPicker.open=false;summary.focus()}};
+ menu.onchange=e=>{
+  let ids=inputs.filter(x=>x.checked&&x.value).map(x=>x.value);
+  if(!e.target.value||ids.length===modules.length)ids=[];
+  const u=new URL(location.href);
+  for(const k of ['section','metric','metricFailures','resultStatus','modelCase','drill','part','requirements','cases','severity','classification','resolution','transition'])u.searchParams.delete(k);
+  if(ids.length)u.searchParams.set('section',ids.join(','));
+  history.pushState({...history.state,metricOrigin:null,metricScroll:null},'',u);
+  modelReports.syncLocation();mount();
+  if(!modelReports.isReport){
+   for(let el=root.parentElement;el;el=el.parentElement)if(el.scrollTop)el.scrollTop=0;
+   window.scrollTo(0,0);
+  }
+ };
+ const back=document.createElement('a');
+ back.className='eg-back-metrics';back.textContent='← 返回指标';
+ back.onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();
+  const origin=history.state?.metricOrigin;
+  if(origin?.path===location.pathname){history.go(-1-origin.steps);return}
+  history.replaceState(history.state,'',back.href);modelReports.syncLocation();mount();
+ };
  const reveal=()=>{if(!document.documentElement.dataset.agentLeaving&&['pending','failed'].includes(document.documentElement.dataset.agentStartup))document.documentElement.dataset.agentStartup='ready';};
  const navigate=event=>{
   const link=event.target.closest('a');
@@ -22,7 +57,15 @@ export function installEvaluationGraphs({getRows,env,modelReports=null,productRe
   event.preventDefault();history.pushState(history.state,'',target);modelReports?.syncLocation();mount();
  };
  navigation.addEventListener('click',navigate);root.addEventListener('click',navigate);
- window.addEventListener('popstate',()=>{modelReports?.syncLocation();mount();});
+ window.addEventListener('popstate',()=>{
+  modelReports?.syncLocation();mount();
+  const pos=history.state?.metricScroll;
+  if(pos?.href===location.href)requestAnimationFrame(()=>{
+   const area=root.closest('[data-metric-scroll-area]');
+   if(area)area.scrollTop=pos.top;
+   window.scrollTo(0,pos.y);
+  });
+ });
  let signature='',lastSummary=null,renderingModel='';
  // The Allure locale is stored per browser, so labels such as “图形” and
  // “Graphs” cannot identify the toolbar button reliably. Find the view
@@ -79,7 +122,13 @@ export function installEvaluationGraphs({getRows,env,modelReports=null,productRe
     e.preventDefault();
     if(e.ctrlKey||e.metaKey){window.open(u,'_blank','noopener');return}
     if(location.hash!=='#charts'||!modelReports){location.assign(u);return}
-    history.pushState(history.state,'',u);modelReports.syncLocation();mount();
+    let area=root.parentElement;
+    while(area&&area!==document.body&&!(area.scrollHeight>area.clientHeight&&/auto|scroll/.test(getComputedStyle(area).overflowY)))area=area.parentElement;
+    if(area)area.dataset.metricScrollArea='';
+    const metricScroll={href:location.href,top:area?.scrollTop||0,y:window.scrollY};
+    history.replaceState({...history.state,metricScroll},'',location.href);
+    const metricOrigin={path:location.pathname,href:location.href,steps:0};
+    history.pushState({...history.state,metricOrigin,metricScroll:null},'',u);modelReports.syncLocation();mount();
    };
    node.onclick=open;
    node.onkeydown=e=>{if(e.key==='Enter'||e.key===' ')open(e)};
@@ -119,6 +168,27 @@ export function installEvaluationGraphs({getRows,env,modelReports=null,productRe
   const links=(modelReports?.multi||modelReports?.unavailable?'':`<a data-evaluation-view="report" href="${esc(reportURL.pathname+reportURL.search+reportURL.hash)}"${showingReport?' aria-current="page"':''}>测试报告</a>`)+`<a data-evaluation-view="metrics" href="${esc(metricsURL.pathname+metricsURL.search+metricsURL.hash)}"${!showingReport?' aria-current="page"':''}>评测指标</a>`;
   if(navigation.dataset.markup!==links){navigation.innerHTML=links;navigation.dataset.markup=links;}
   mountVersionSwitch(navigation);
+  const params=new URLSearchParams(location.search);
+  if(modules.length){
+   if(sectionPicker.parentElement!==navigation)navigation.append(sectionPicker);
+   const selected=new Set((params.get('section')||'').split(','));
+   for(const input of inputs)input.checked=selected.has(input.value);
+   const title=modelReports.sectionLabel||'全部';
+   const label='模块：'+(selected.size>1?selected.size+' 项':title);
+   if(summary.textContent!==label)summary.textContent=label;
+   if(summary.title!==title)summary.title=title;
+  }
+  const overview=document.querySelector('[data-testid="overview-link"]');
+  const fromMetric=showingReport&&modelReports&&(params.has('drill')||params.has('metricFailures')||history.state?.metricOrigin);
+  if(overview){
+   overview.classList.toggle('eg-overview-hidden',!!fromMetric);
+   if(fromMetric){
+    const origin=history.state?.metricOrigin;
+    const href=origin?.path===location.pathname?origin.href:metricsURL.href;
+    if(back.href!==href)back.href=href;
+    if(overview.previousElementSibling!==back)overview.before(back);
+   }else back.remove();
+  }
   if(!active){root.remove();modelReports?.detachReport();document.body.classList.remove('agent-model-report');return;}
   const native=document.querySelector('[class*="styles_grid__"]');
   if(!native)return;
@@ -131,7 +201,7 @@ export function installEvaluationGraphs({getRows,env,modelReports=null,productRe
   if(modelReports){
    const profiles=modelReports.profiles;
    const populations=profiles.map(p=>({profile:p,rows:modelReports.rows(p.id)}));
-   const next=JSON.stringify([modelReports.key,populations.map(v=>v.rows.map(r=>[r.case_id,r.current_status||r.status,r.current_reason,r.latency_ms,r.evaluation_metrics]))]);
+   const next=JSON.stringify([modelReports.key,modelReports.sectionLabel,populations.map(v=>v.rows.map(r=>[r.case_id,r.current_status||r.status,r.current_reason,r.latency_ms,r.evaluation_metrics]))]);
    if(next!==signature||!root.children.length){signature=next;root.replaceChildren();root.classList.toggle('eg-comparison',modelReports.multi);root.style.setProperty('--eg-model-columns',profiles.length);
     const summaries={};
     if(modelReports.multi){const sets=populations.map(v=>new Set(v.rows.filter(eligible).map(r=>r.case_id)));const common=[...sets[0]].filter(id=>sets.every(set=>set.has(id))).length;const note=document.createElement('p');note.className='eg-note eg-comparison-scope';note.textContent='每列按该模型的最新累计结果独立统计；各列样本范围可能不同，共同有效用例 '+common+' 条。';root.append(note);}

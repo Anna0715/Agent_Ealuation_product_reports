@@ -40,13 +40,21 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
  const search=controls.querySelector('[data-model-search]');let businessFilter,caseFilter,filterModel='';
  const sectionId=()=>new URL(location.href).searchParams.get('section')||'';
  const scopedCache=new Map();
- const scopedModelRows=id=>{const rows=getRows(id),section=sectionId(),cached=scopedCache.get(id);if(cached?.rows===rows&&cached.section===section)return cached.result;const result=section?rows.filter(row=>sections?.models?.[id]?.[row.case_id]===section):rows;scopedCache.set(id,{rows,section,result});return result;};
+ const sectionLabel=()=>sectionId().split(',').filter(Boolean).map(key=>sections?.sections?.find(s=>s.id===key)?.name||'未找到业务模块').join('、');
+ const scopedModelRows=id=>{
+  const rows=getRows(id),section=sectionId(),cached=scopedCache.get(id);
+  if(cached?.rows===rows&&cached.section===section)return cached.result;
+  const selectedSections=new Set(section.split(',').filter(Boolean));
+  const result=section?rows.filter(row=>selectedSections.has(sections?.models?.[id]?.[row.case_id])):rows;
+  scopedCache.set(id,{rows,section,result});return result;
+ };
  const filterValues=()=>new URL(location.href).searchParams;
  const scopeBar=document.createElement('label');
  scopeBar.className='metric-scope';scopeBar.hidden=true;controls.prepend(scopeBar);
  scopeBar.onchange=e=>{
   const url=new URL(location.href);url.searchParams.set('part',e.target.value);url.searchParams.delete('modelCase');
-  history.pushState(history.state,'',url);browser.status='';renderBrowser(true);
+  const origin=history.state?.metricOrigin;
+  history.pushState({...history.state,metricOrigin:origin?{...origin,steps:origin.steps+1}:null},'',url);browser.status='';renderBrowser(true);
  };
  const saveList=(key,values)=>{const url=new URL(location.href);if(values.length)url.searchParams.set(key,values.join(','));else url.searchParams.delete(key);history.replaceState(history.state,'',url);renderBrowser(true);};
  function syncFiltersFromUrl(){
@@ -81,7 +89,7 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
   }
   const rows=scopedModelRows(selected[0]),section=sectionId(),filterScope=selected[0]+'|'+section;
   const sectionNote=controls.querySelector('[data-model-section-note]');sectionNote.hidden=!section;
-  if(section)sectionNote.querySelector('span').textContent='当前业务模块：'+(sections?.sections?.find(item=>item.id===section)?.name||'未找到');
+  if(section)sectionNote.querySelector('span').textContent='当前业务模块：'+sectionLabel();
   if(filterModel!==filterScope){
    filterModel=filterScope;businessFilter.setRows(rows);caseFilter.setRows(rows);
    const transition=controls.querySelector('[data-model-filter="transition"]');
@@ -124,10 +132,11 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
   get multi(){return selected.length>1;},
   get isReport(){return selected.length===1&&new URL(location.href).searchParams.get('view')==='cases';},
   get key(){return selected.join(',');},
+  get sections(){return sections?.sections||[];},
   syncLocation,
   rows:id=>scopedModelRows(id),
   allRows:id=>getRows(id),
-  get sectionLabel(){return sections?.sections?.find(item=>item.id===sectionId())?.name||(sectionId()?'未找到业务模块':'');},
+  get sectionLabel(){return sectionLabel();},
   renderReport(container){if(browserRoot.parentElement!==container)container.append(browserRoot);renderBrowser();fitReport();},
   detachReport(){browserRoot.remove();},
  };
