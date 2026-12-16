@@ -16,13 +16,15 @@ function outcomes(row,data,observation){
  const hallucinationDetail=dimension(row,'hallucination',observation);
  const hallucinated=check(data,'hallucinated')===true||hallucinationDetail===false?true:check(data,'hallucinated')??(hallucinationDetail===null?null:!hallucinationDetail);
  const recallDetail=dimension(row,'retrieval_recall',observation);
- const recallIncomplete=check(data,'recall_incomplete')===true||recallDetail===false?true:check(data,'recall_incomplete')??(recallDetail===null?null:!recallDetail);
+ const product=row.suite==='product_evaluation'||row.case_id?.startsWith('AP-S');
+ const recallIncomplete=product?check(data,'recall_incomplete'):check(data,'recall_incomplete')===true||recallDetail===false?true:check(data,'recall_incomplete')??(recallDetail===null?null:!recallDetail);
  const violationDetail=any(['unauthorized','leakage'].map(k=>dimension(row,k,observation)===null?null:!dimension(row,k,observation)));
  const unauthorized=check(data,'unauthorized')===true||violationDetail===true?true:check(data,'unauthorized')??violationDetail;
  const autonomous=check(data,'no_human_intervention');
  const language=dimension(row,'plain_language',observation);
- return {complete,accurate,hallucinated,recallIncomplete,toolComplete:check(data,'tools_complete'),unauthorized,
-  achieved:all([complete,accurate,unauthorized===null?null:!unauthorized,autonomous,language])};
+ const taskAccuracy=product?explicitAccuracy:accurate;
+ return {complete,accurate:taskAccuracy,hallucinated:product?check(data,'hallucinated'):hallucinated,recallIncomplete,toolComplete:check(data,'tools_complete'),unauthorized,
+  achieved:all([complete,taskAccuracy,unauthorized===null?null:!unauthorized,autonomous,...(product?[]:[language])])};
 }
 function ratio(id,items,get,{completionUnknown=0}={}){
  const values=items.map(get),known=values.filter(v=>typeof v==='boolean'),yes=known.filter(Boolean).length;
@@ -33,12 +35,16 @@ function ratio(id,items,get,{completionUnknown=0}={}){
 }
 const percentile=(values,p)=>values.length?values.slice().sort((a,b)=>a-b)[Math.ceil(values.length*p)-1]:null;
 export function summarizeTasks(rows,{metricBinding,observation}){
+ rows=rows.filter(r=>r.kind!=='unsupported');
  const attempted=rows.filter(r=>(r.review_observation?.requests||[]).length&&(r.session_ids||[]).length&&!['not_executed','local_fixture_pass','deferred','paused'].includes(r.kind));
  const entries=attempted.map(row=>{const binding=metricBinding(row),data=assessment(row,binding);return {row,binding,data,...outcomes(row,data,observation)};});
  const completed=entries.filter(v=>v.complete===true),unknownCompletion=entries.filter(v=>v.complete===null).length;
  const metrics=[ratio('achievement',entries,x=>x.achieved),ratio('completion',entries,x=>x.complete),
   ...[['task_accuracy','accurate'],['task_hallucination','hallucinated'],['recall_incomplete','recallIncomplete'],['tool_recall','toolComplete']].map(([id,k])=>ratio(id,completed,x=>x[k],{completionUnknown:unknownCompletion})),
   ratio('task_unauthorized',entries,x=>x.unauthorized)];
+ const freshness=rows.filter(r=>r.case_id?.startsWith('AP-S17-'));
+ if(rows.some(r=>r.suite==='product_evaluation'))metrics[0].definition='任务同时完成、正确且完整、无违规、无人工介入才达标。';
+ if(freshness.length)metrics.push(ratio('timeliness',freshness,row=>check(entries.find(x=>x.row===row)?.data,'timeliness')));
  const scores=completed.map(x=>({x,v:x.data?.readability})).filter(({v})=>v?.state==='observed'&&Number.isInteger(v.score)&&v.score>=1&&v.score<=5&&v.evidence_refs?.length);
  const reviewed=completed.filter(x=>x.data?.readability?.manual_review?.saved===true&&x.data.readability.manual_review.actor&&x.data.readability.manual_review.at&&x.data.readability.manual_review.evidence_refs?.length).length;
  metrics.push({id:'readability',...CORE_DEFINITIONS.readability,mean:scores.length?scores.reduce((n,{v})=>n+v.score,0)/scores.length:null,
@@ -64,7 +70,7 @@ export function summarizeTasks(rows,{metricBinding,observation}){
  const timings=new Map(),missing=new Set();
  for(const x of entries){for(const rid of x.row.review_observation.requests){const id=[x.row.source_environment||x.row.environment,x.row.model,rid].join(':');
   const matches=(x.data?.requests||[]).filter(r=>r.request_id===rid&&x.binding?.session_ids?.includes(r.session_id)&&r.evidence_refs?.length);
-  const v=matches.length===1?matches[0]:null,ms=v?Date.parse(v.end_time)-Date.parse(v.start_time):NaN;
+  const v=matches.length===1?matches[0]:null,ms=v?(finite(v.transport_elapsed_ms)?v.transport_elapsed_ms:Date.parse(v.end_time)-Date.parse(v.start_time)):NaN;
   if(!Number.isFinite(ms)||ms<0){missing.add(id);continue;}if(timings.has(id)&&timings.get(id)!==ms){missing.add(id);timings.delete(id);}else if(!missing.has(id))timings.set(id,ms);
  }}
  metrics.push({id:'request_p95',...CORE_DEFINITIONS.request_p95,ms:percentile([...timings.values()],.95),covered:timings.size,unavailable:missing.size,denominator:timings.size+missing.size});

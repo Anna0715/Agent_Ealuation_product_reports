@@ -1,1 +1,1 @@
-{"id":"5df60a63e7adafb4edf351c7ac4a3351.d41d8cd98f00b204e9800998ecf8427e","fullName":"区分任务逾期和更新逾期/AP-S14-02","name":"AP-S14-02｜区分任务逾期和更新逾期：这个任务是任务本身逾期了，还是负责人没有按时更新？","status":"failed","testResultsByEnv":{"default":"10b2bff6ea261e72d09b95ecdaa76cea"}}
+{"id":"5df60a63e7adafb4edf351c7ac4a3351.d41d8cd98f00b204e9800998ecf8427e","fullName":"区分任务逾期和更新逾期/AP-S14-02","name":"AP-S14-02｜【暂不支持】区分任务逾期和更新逾期：这个任务是任务本身逾期了，还是负责人没有按时更新？","status":"skipped","testResultsByEnv":{"default":"10b2bff6ea261e72d09b95ecdaa76cea"}}

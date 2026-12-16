@@ -1,1 +1,1 @@
-{"id":"f6ef97daf5b54fa9889abd62cc8864cf.d41d8cd98f00b204e9800998ecf8427e","fullName":"加图片和文件/AP-S11-06","name":"AP-S11-06｜加图片和文件：把这些文件和截图加到任务评论里，并写一句「验收报告第三版，请客户成功部确认」","status":"failed","testResultsByEnv":{"default":"64513a963298c2e12360f4802bb65ef1"}}
+{"id":"f6ef97daf5b54fa9889abd62cc8864cf.d41d8cd98f00b204e9800998ecf8427e","fullName":"遗漏同步提醒/AP-S11-06","name":"AP-S11-06｜遗漏同步提醒：这个需求改完之后，还有哪些相关的任务或文档没更新？","status":"passed","testResultsByEnv":{"default":"64513a963298c2e12360f4802bb65ef1"}}

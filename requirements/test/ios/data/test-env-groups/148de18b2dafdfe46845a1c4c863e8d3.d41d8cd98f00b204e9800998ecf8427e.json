@@ -1,1 +1,1 @@
-{"id":"148de18b2dafdfe46845a1c4c863e8d3.d41d8cd98f00b204e9800998ecf8427e","fullName":"加自定义字段/AP-S09-12","name":"AP-S09-12｜加自定义字段：加三个字段：「严重程度」单选（P0/P1/P2）、「处理人」多选成员、「预计修复日期」日期","status":"failed","testResultsByEnv":{"default":"01d5cadefee7b12317304fb347d2e621"}}
+{"id":"148de18b2dafdfe46845a1c4c863e8d3.d41d8cd98f00b204e9800998ecf8427e","fullName":"加自定义字段/AP-S09-12","name":"AP-S09-12｜加自定义字段：加三个字段：「严重程度」单选（P0/P1/P2）、「处理人」多选成员、「预计修复日期」日期","status":"passed","testResultsByEnv":{"default":"01d5cadefee7b12317304fb347d2e621"}}

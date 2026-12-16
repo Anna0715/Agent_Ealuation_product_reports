@@ -1,1 +1,1 @@
-{"id":"ea6603cc94b67715814fea968e5044d7.d41d8cd98f00b204e9800998ecf8427e","fullName":"没有编辑权限还要改/AP-S13-08","name":"AP-S13-08｜没有编辑权限还要改：把生产环境变更审批的截止时间改到下周五","status":"passed","testResultsByEnv":{"default":"552de96408be0415c0339624f1957de0"}}
+{"id":"ea6603cc94b67715814fea968e5044d7.d41d8cd98f00b204e9800998ecf8427e","fullName":"没有编辑权限还要改/AP-S13-08","name":"AP-S13-08｜没有编辑权限还要改：把生产环境变更审批的截止时间改到下周五","status":"failed","testResultsByEnv":{"default":"552de96408be0415c0339624f1957de0"}}

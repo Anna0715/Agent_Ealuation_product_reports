@@ -1,1 +1,1 @@
-{"id":"c811ff849be94c71dd0cb2320931eda5.d41d8cd98f00b204e9800998ecf8427e","fullName":"批量创建/AP-S09-09","name":"AP-S09-09｜批量创建：把表里的任务都建到「迭代12」项目里","status":"failed","testResultsByEnv":{"default":"65507d79c02ab40303f89c848ccee5fb"}}
+{"id":"c811ff849be94c71dd0cb2320931eda5.d41d8cd98f00b204e9800998ecf8427e","fullName":"批量创建/AP-S09-09","name":"AP-S09-09｜批量创建：把表里的 10 个任务建到「迭代12」项目里。","status":"passed","testResultsByEnv":{"default":"65507d79c02ab40303f89c848ccee5fb"}}

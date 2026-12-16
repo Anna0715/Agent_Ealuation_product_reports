@@ -1,1 +1,1 @@
-{"id":"72011d677c9a30c8350f5ca9fb5fc151.d41d8cd98f00b204e9800998ecf8427e","fullName":"分析延期对下游任务的影响/AP-S15-02","name":"AP-S15-02｜分析延期对下游任务的影响：如果「搜索接口开发」继续延期，会影响哪些任务？","status":"failed","testResultsByEnv":{"default":"050657c09f4ec95e5ea351220a56c3d7"}}
+{"id":"72011d677c9a30c8350f5ca9fb5fc151.d41d8cd98f00b204e9800998ecf8427e","fullName":"分析延期对下游任务的影响/AP-S15-02","name":"AP-S15-02｜分析延期对下游任务的影响：如果「搜索接口开发」继续延期，会影响哪些任务？","status":"passed","testResultsByEnv":{"default":"050657c09f4ec95e5ea351220a56c3d7"}}

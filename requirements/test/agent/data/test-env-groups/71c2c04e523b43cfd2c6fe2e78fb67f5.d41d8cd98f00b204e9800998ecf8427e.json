@@ -1,1 +1,1 @@
-{"id":"71c2c04e523b43cfd2c6fe2e78fb67f5.d41d8cd98f00b204e9800998ecf8427e","fullName":"识别临期且有阻塞信号的任务/AP-S05-04","name":"AP-S05-04｜识别临期且有阻塞信号的任务：只看「日程共享」项目中的工作：本周有哪些重要任务快到期还没完成，而且群里已经有人说可能来不及？","status":"failed","testResultsByEnv":{"default":"e923d8954f3e94510878548e82f5c49e"}}
+{"id":"71c2c04e523b43cfd2c6fe2e78fb67f5.d41d8cd98f00b204e9800998ecf8427e","fullName":"识别临期且有阻塞信号的任务/AP-S05-04","name":"AP-S05-04｜识别临期且有阻塞信号的任务：只看「日程共享」项目中的工作：本周有哪些重要任务快到期还没完成，而且群里已经有人说可能来不及？","status":"passed","testResultsByEnv":{"default":"e923d8954f3e94510878548e82f5c49e"}}

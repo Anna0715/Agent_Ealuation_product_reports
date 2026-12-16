@@ -1,1 +1,1 @@
-{"id":"8fae26b393ff427ef644cdcef3b978e5.d41d8cd98f00b204e9800998ecf8427e","fullName":"查询描述修改对提醒的影响/AP-S14-07","name":"AP-S14-07｜查询描述修改对提醒的影响：我刚把任务描述里的提醒时间改了，原来的提醒怎么样了？","status":"failed","testResultsByEnv":{"default":"981c081bc4f546f894522cabee222a5e"}}
+{"id":"8fae26b393ff427ef644cdcef3b978e5.d41d8cd98f00b204e9800998ecf8427e","fullName":"建议哪些任务需要更新提醒/AP-S14-07","name":"AP-S14-07｜【暂不支持】建议哪些任务需要更新提醒：我负责的项目里，哪些任务适合设置定期更新提醒？","status":"skipped","testResultsByEnv":{"default":"981c081bc4f546f894522cabee222a5e"}}

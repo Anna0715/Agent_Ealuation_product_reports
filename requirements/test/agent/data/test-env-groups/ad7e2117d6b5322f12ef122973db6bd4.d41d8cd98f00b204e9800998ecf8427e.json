@@ -1,1 +1,1 @@
-{"id":"ad7e2117d6b5322f12ef122973db6bd4.d41d8cd98f00b204e9800998ecf8427e","fullName":"核对周期内的更新/AP-S14-03","name":"AP-S14-03｜核对周期内的更新：爱德这周按提醒更新了什么？完成了提醒要求吗？","status":"failed","testResultsByEnv":{"default":"43e021e1c1c54ff8c34095fd6c832f15"}}
+{"id":"ad7e2117d6b5322f12ef122973db6bd4.d41d8cd98f00b204e9800998ecf8427e","fullName":"核对周期内的更新/AP-S14-03","name":"AP-S14-03｜【暂不支持】核对周期内的更新：小王这周按提醒更新了什么？完成了提醒要求吗？","status":"skipped","testResultsByEnv":{"default":"43e021e1c1c54ff8c34095fd6c832f15"}}

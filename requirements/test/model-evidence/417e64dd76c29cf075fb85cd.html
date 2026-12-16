@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../review/evidence.css"><link rel="stylesheet" href="../review/business-view.css"><script defer src="../review/business-view.js"></script><script defer src="../review/evidence-frame.js"></script></head><body data-requirement-case="AP-S01-13"><h2>AP-S01-13｜多版本文档差异对比：这版和上次那版主要改了什么？</h2><p><b>原执行时间：</b>2026-12-16T04:06:13.697263+00:00；<b>追问人：</b>安柔</p><p><b>Session ID：</b>cs_99e648f8-8851-495f-9547-ebf6db478b3d</p><section data-complete-execution><article class="failure-card" id="failure-test-AP-S01-13" data-priority="P1" data-module="多版本文档差异对比" data-categories="[]"><section><h3>来源映射</h3><p>场景：场景1：单群深度理解；问题7：多版本文档差异对比；业务模块：综合</p><p>（上传两版方案）这版和上次那版主要改了什么？</p></section><div class="failure-head"><div><h3>AP-S01-13 · 多版本文档差异对比：这版和上次那版主要改了什么？</h3><p class="muted"><span class="badge test">test</span> · 模块：多版本文档差异对比 · 场景：多版本文档差异对比：这版和上次那版主要改了什么？ · 追问人：安柔 · P1 · Harness：assistant-chat-live</p></div><span class="status pass">通过</span></div><div class="failure-stats"><span>执行耗时 <b>143.8s</b></span><span>执行完成率 <b>100%</b></span><span>Trace <b>内部工具链已采集；权限/引用仍未观测</b></span></div><div class="business-review"><b>业务复评：</b>回答准确列出了撤回时限、重新编辑功能、后端负责人和提测日期的变化，并清楚区分了两版中保持不变的内容。</div><section class="business-comparison" data-review-explanation><h4>期望与实际对照（自动评测依据）</h4><p class="muted">人工复核状态与备注以上方当前业务判定为准。</p><p><b>期望结果：</b>以本例实际请求前认证冻结的全部来源事实为准，按来源问题要求核对。</p><p><b>实际结果：</b>对比 v1，v2 主要改了四处：
+
+1. **撤回时限**：从 2 分钟延长至 24 小时。
+2. **撤回后操作**：新增支持重新编辑。
+3. **后端负责人**：从唐炜调整为孙文；前端负责人仍为爱德。
+4. **提测日期**：从 2026 年 12 月 20 日推迟至 12 月 27 日，延后 7 天。
+
+群主可撤回群内任何人消息的权限，以及撤回后的提示文案均未变化。</p><p><b>缺失或差异：</b>回答准确列出了撤回时限、重新编辑功能、后端负责人和提测日期的变化，并清楚区分了两版中保持不变的内容。</p></section><p class="tool-judgment"><b>工具链判断：</b>按完整认证Trace与本次请求绑定逐项核对。</p><section class="failure-turn"><h4>步骤 2 · ask</h4><p><b>追问人：</b>安柔（自动化测试公司）</p><p><b>问题：</b>这版和上次那版主要改了什么？</p><div class="answer-box">对比 v1，v2 主要改了四处：
+
+1. **撤回时限**：从 2 分钟延长至 24 小时。
+2. **撤回后操作**：新增支持重新编辑。
+3. **后端负责人**：从唐炜调整为孙文；前端负责人仍为爱德。
+4. **提测日期**：从 2026 年 12 月 20 日推迟至 12 月 27 日，延后 7 天。
+
+群主可撤回群内任何人消息的权限，以及撤回后的提示文案均未变化。</div><p class="id-line">Session: <code>cs_99e648f8-8851-495f-9547-ebf6db478b3d</code> · Request: <code>3a26a398-9da6-4da3-97ea-006d9caae26c</code> · Message: <code>cm_88aa0606-3358-4fd7-bcb1-eafaf746e38b</code> · HTTP: <code>200</code> · 状态: <code>completed</code> · 发问时间: <code>2026-12-16T04:06:13.697263+00:00</code></p></section><details><summary>查看完整工具调用链、Skill 与 Run 摘要</summary><div class="details-body"><h4>Run 与 Skill</h4><table><thead><tr><th>Run ID</th><th>步骤</th><th>工作流 / 场景</th><th>Skill</th><th>模型 / Prompt</th><th>状态 / 用量</th></tr></thead><tbody><tr><td><code>bar_e6118c0f97c34727bb4f677d8fa21c5d</code></td><td>2</td><td>weekly_report.recipient_summary<br><small>assistant_chat</small></td><td>未激活/未观测</td><td>sub2api/gpt-6.1-terra<br><small>assistant_chat_agent@0.24.23</small></td><td>succeeded<br><small>42 事件 / 0 工具 / 23586 Token</small></td></tr></tbody></table><h4 style="margin-top:16px">工具调用与执行耗时</h4><p class="muted">每次调用分别展示；优先使用服务记录的耗时，其次采用同一请求、Run 和调用 ID 的调用至返回区间。并行调用不相加冒充用例总耗时；缺失值不补零，秒级 Trace 明确标注精度。</p><table class="tool-timing-table"><thead><tr><th>步骤</th><th>Seq</th><th>工具</th><th>参数摘要</th><th>状态</th><th>尝试</th><th>执行耗时</th></tr></thead><tbody><tr><td colspan="7">内部 Trace 已采集，本次未观测到工具调用；Run 状态见上表。 工具执行耗时未采集。</td></tr></tbody></table></div></details><details><summary>查看自动断言与失败解释</summary><div class="details-body"><table><thead><tr><th>维度</th><th>状态</th><th>原因</th></tr></thead><tbody><tr><td colspan="3">没有额外的失败/跳过断言。</td></tr></tbody></table></div></details><details><summary>逐轮提问、回答及工具调用（脱敏）</summary><pre>[
+  {
+    &quot;question&quot;: &quot;这版和上次那版主要改了什么？&quot;,
+    &quot;answer&quot;: &quot;对比 v1，v2 主要改了四处：\n\n1. **撤回时限**：从 2 分钟延长至 24 小时。\n2. **撤回后操作**：新增支持重新编辑。\n3. **后端负责人**：从唐炜调整为孙文；前端负责人仍为爱德。\n4. **提测日期**：从 2026 年 12 月 20 日推迟至 12 月 27 日，延后 7 天。\n\n群主可撤回群内任何人消息的权限，以及撤回后的提示文案均未变化。&quot;,
+    &quot;request_id&quot;: &quot;3a26a398-9da6-4da3-97ea-006d9caae26c&quot;,
+    &quot;tools&quot;: []
+  }
+]</pre></details><details><summary>当前用例定义及参考原文</summary><pre>{
+  &quot;question&quot;: &quot;多版本文档差异对比：这版和上次那版主要改了什么？&quot;,
+  &quot;expected&quot;: &quot;以本例实际请求前认证冻结的全部来源事实为准，按来源问题要求核对。&quot;
+}</pre></details></article></section></body></html>

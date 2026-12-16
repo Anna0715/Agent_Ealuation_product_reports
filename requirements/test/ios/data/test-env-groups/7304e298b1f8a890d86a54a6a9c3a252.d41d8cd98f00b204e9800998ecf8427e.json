@@ -1,1 +1,1 @@
-{"id":"7304e298b1f8a890d86a54a6a9c3a252.d41d8cd98f00b204e9800998ecf8427e","fullName":"把群聊里定的事建成任务/AP-S09-01","name":"AP-S09-01｜把群聊里定的事建成任务：把群里刚定的几件事建成任务，放到「消息转发增强」项目里","status":"passed","testResultsByEnv":{"default":"41a3ec99780945e98505c7b068b8385e"}}
+{"id":"7304e298b1f8a890d86a54a6a9c3a252.d41d8cd98f00b204e9800998ecf8427e","fullName":"把群聊里定的事建成任务/AP-S09-01","name":"AP-S09-01｜把群聊里定的事建成任务：把群里刚定的几件事建成任务，放到「消息转发增强」项目里","status":"failed","testResultsByEnv":{"default":"41a3ec99780945e98505c7b068b8385e"}}
