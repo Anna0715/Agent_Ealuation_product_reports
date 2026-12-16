@@ -2,6 +2,50 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const drillURL=new URL('./evaluation-metrics.mjs',import.meta.url);
 drillURL.search=new URL(import.meta.url).search;
 const {drilldown,readabilityScore}=await import(drillURL);
+// Only compact the embedded view. Standalone evidence keeps its original context.
+export function compactEvidence(doc,row){
+ const body=doc?.body;
+ if(!body||body.dataset.requirementCase!==row.case_id||body.dataset.compact)return;
+ const card=body.querySelector('[data-complete-execution]>.failure-card');
+ if(!card)return;
+ body.dataset.compact='true';
+ body.style.padding='0';
+ const source=doc.createElement('details');
+ const summary=doc.createElement('summary');
+ summary.textContent='来源映射与原始执行信息';
+ source.append(summary);
+ for(const node of body.querySelectorAll(':scope>h2,:scope>p:has(>b:first-child)')){
+  if(node.matches('h2')||/^(原执行时间|Session ID)/.test(node.textContent.trim()))source.append(node);
+ }
+ const mapping=card.querySelector(':scope>section:first-child');
+ if(mapping?.querySelector('h3')?.textContent.trim()==='来源映射')source.append(mapping);
+ const head=card.querySelector(':scope>.failure-head');
+ if(head)source.append(head);
+ const review=card.querySelector(':scope>.business-review');
+ const clean=s=>String(s||'').replace(/\s+/g,'');
+ if(review&&clean(review.textContent).replace(/^业务复评[：:]/,'')===clean(row.current_reason||row.reason))source.append(review);
+ const elapsed=card.querySelector(':scope>.failure-stats>span:first-child');
+ if(elapsed?.textContent.startsWith('执行耗时')&&Number.isFinite(row.latency_ms))source.append(elapsed);
+ if(source.children.length>1)card.append(source);
+ const turns=[...card.querySelectorAll(':scope>.failure-turn')].filter(t=>/·\s*(ask|continue)\s*$/i.test(t.querySelector('h4')?.textContent||''));
+ if(!turns.length)return;
+ const style=doc.createElement('style');
+ style.textContent=`
+ .actual-turn{background:#fff3e5;box-shadow:inset 3px 0 #ee963c;padding:12px 16px;margin:12px 0;overflow-wrap:anywhere}
+ .actual-turn>h4{margin:0 0 8px;font-size:14px;color:#874612}
+ .actual-turn>p{margin:6px 0;white-space:pre-wrap}
+ .actual-turn>.answer-box{background:transparent;border:0;padding:10px 0 0;border-top:1px solid #f2d7ba;border-radius:0;margin-top:10px}
+ .actual-turn>.id-line{font-size:12px;color:#705f50}
+ `;
+ doc.head.append(style);
+ turns.forEach((turn,i)=>{
+  turn.classList.add('actual-turn');
+  const title=turn.querySelector('h4');
+  title.title=title.textContent;
+  title.textContent='实际追问流程'+(turns.length>1?' · 第 '+(i+1)+' 轮':'');
+ });
+}
+
 export function installModelSelector({catalog,getRows,openReview,matchesFailure,env,BusinessFilter,sections}){
  if(catalog?.contract!=='agent_evaluation.model_reports.v1'||!catalog.profiles?.length)return null;
  const profiles=catalog.profiles,keys=new Set(profiles.map(p=>p.id)),requested=[...new Set((new URL(location.href).searchParams.get('models')||'').split(',').filter(Boolean))];
@@ -75,7 +119,7 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
     detail:(row,tab,slot)=>{
      if(tab==='overview'){
       slot.innerHTML=`<section class="rb-meta-block"><h3>执行信息</h3>${api.executionFields(row,[['模型',row.model],['版本',row.prompt_version||'未采集'],['实际执行时间',api.time(row.executed_at)],['来源报告',row.source.id]])}</section><section class="rb-description rb-conclusion"><h3>当前结论</h3><p>${esc(row.current_reason||row.reason)}</p></section>`;
-      const f=document.createElement('iframe');f.className='rb-evidence-frame';f.title=row.case_id+' 完整执行证据';const evidenceURL=new URL(row.evidence_url,location.href);if(row.evidence_digest)evidenceURL.searchParams.set('evidence',row.evidence_digest);f.src=evidenceURL.href;f.referrerPolicy='no-referrer';slot.append(f);
+      const f=document.createElement('iframe');f.className='rb-evidence-frame';f.title=row.case_id+' 完整执行证据';const evidenceURL=new URL(row.evidence_url,location.href);if(row.evidence_digest)evidenceURL.searchParams.set('evidence',row.evidence_digest);f.addEventListener('load',()=>compactEvidence(f.contentDocument,row));f.src=evidenceURL.href;f.referrerPolicy='no-referrer';slot.append(f);
      }else if(tab==='history')slot.innerHTML='<p class="rb-note">原执行和人工审计保留在本次来源报告，模型切换不创建新执行。</p><a href="'+esc(row.source_case_url)+'">查看原报告与复核审计</a>';
      else slot.innerHTML='<p class="rb-note">完整回答、请求响应、Trace和附件保留在概览中的原始执行证据。</p>';
     },
