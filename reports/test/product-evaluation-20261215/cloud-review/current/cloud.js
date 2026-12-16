@@ -339,7 +339,15 @@
   function render() {
     if (!base) { controls(); return; }
     const rows = effectiveRows();
-    renderReportSummary(rows);
+    const embeddedProduct = !full && window.AgentReviewControls?.embedded && base.identity.run_id.startsWith('agent-product-evaluation:');
+    if (embeddedProduct) {
+      controls();
+      document.dispatchEvent(new CustomEvent('agent-report:rendered',{detail:{
+        base,rows,state,writable:canWrite(),openEdit
+      }}));
+      return;
+    }
+    if (base.summary.metrics || full) renderReportSummary(rows);
     $('cloud-version').textContent = state ? `云端 r${state.revision}${stale?' · 同步异常，不保证最新':connected?'':' · 上次读取，当前未连接'}` : '未连接';
     $('results-source').textContent = state ? connected && !stale ? `已读取云端 r${state.revision}。总结基于已保存改判实时重算；未提交草稿不计入汇总。` : `以下含上次读取的云端 r${state.revision}，不是当前最新结果。请重新登录或拉取云端结果。` : '以下为报告原始结果，尚未读取云端复核。';
     $('run-label').textContent = `${base.identity.run_id} · ${base.identity.report_id}`;

@@ -12,6 +12,7 @@
   async function verifyAccess(){
     const value=await auth.request('/rest/v1/rpc/ai_review_snapshot',{p_report_id:reportId,p_source_digest:digest});
     if(value?.schema!=='ai_assistant.cloud_review.v1'||value.identity?.report_id!==reportId||value.identity?.source_digest!==digest||value.identity?.environment!==identity.environment||value.current_actor?.id!==auth.userId||!['reviewer','viewer'].includes(value.current_actor.role)||typeof value.current_actor.name!=='string'||!Number.isSafeInteger(value.revision)||value.revision<0)throw Error('云端报告或账号身份不匹配，请重新登录。');
+    if(identity.run_id&&value.identity.run_id!==identity.run_id)throw Error('产品评测批次不匹配，请从报告重新打开。');
     $('login-panel').hidden=true;$('account-panel').hidden=false;
     $('actor-label').textContent=value.current_actor.name;
     $('role-label').textContent=value.current_actor.role==='reviewer'?'复核员：可提交本报告的用例复核。':'只读账号：可查看本报告，不能提交修改。';
@@ -22,9 +23,12 @@
     setBusy(true);$('login-retry').hidden=true;
     try{
       const address=new URL(params.get('assets')||'',location.href);
-      const match=address.pathname.match(/^\/Agent_Ealuation_tests_reports\/reports\/(test|pre)\/(review-[a-f0-9]{24})\/cloud-review\/current\/$/);
-      if(address.origin!==location.origin||address.search||address.hash||!match||match[2]!==reportId||!/^[a-f0-9]{64}$/.test(digest||''))throw Error('复核页面来源无效，请从报告重新打开。');
-      identity={environment:match[1]};document.body.dataset.reportEnvironment=identity.environment;
+      const product=location.pathname.startsWith('/Agent_Ealuation_product_reports/');
+      const match=product
+        ? address.pathname.match(/^\/Agent_Ealuation_product_reports\/reports\/(test)\/(product-evaluation-[a-z0-9-]+)\/cloud-review\/current\/$/)
+        : address.pathname.match(/^\/Agent_Ealuation_tests_reports\/reports\/(test|pre)\/(review-[a-f0-9]{24})\/cloud-review\/current\/$/);
+      if(address.origin!==location.origin||address.search||address.hash||!match||!/^review-[a-f0-9]{24}$/.test(reportId)||(!product&&match[2]!==reportId)||!/^[a-f0-9]{64}$/.test(digest||''))throw Error('复核页面来源无效，请从报告重新打开。');
+      identity={environment:match[1],run_id:product?'agent-product-evaluation:'+match[2]:null};document.body.dataset.reportEnvironment=identity.environment;
       const response=await fetch(new URL('config.json',address),{credentials:'omit',cache:'no-store',redirect:'error',signal:AbortSignal.timeout(15000)});
       if(!response.ok)throw Error('无法读取复核连接配置，请重新连接。');
       auth=new window.AIReviewSession(await response.json(),{onInvalidated:text=>{showLogin();message(text||'登录已结束，请重新登录。',true);send('state',{authenticated:false});}});

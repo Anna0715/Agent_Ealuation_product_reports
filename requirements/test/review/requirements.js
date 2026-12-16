@@ -52,6 +52,17 @@ if(metricEvidence?.contract==='agent_evaluation.metric_evidence.v2')for(const pr
  for(const row of profile.rows){const metrics=attachMetricEvidence(row,metricEvidence,env);if(metrics)row.evaluation_metrics=metrics;}
 }
 const sourceMap=new Map(sources.map(s=>[s.id,s])),snapshots=new Map();let stale='',syncing=false,ready=false;
+if(productReport){
+ for(const source of sources){
+  sourceMap.set(source.identity.report_id,source);
+  source.case_models??={};
+ }
+ for(const profile of modelCatalog?.profiles||[])for(const row of profile.rows){
+  const source=sourceMap.get(row.source?.id);
+  if(source)source.case_models[row.case_id]=profile.id;
+ }
+ for(const row of [...allRows,...(modelCatalog?.profiles?.flatMap(p=>p.rows)||[])])row.panel??='agent';
+}
 let reviewEpoch=0;const effectiveCache=new WeakMap(),manualCache=new Map();
 const tools=document.createElement('nav');tools.className='requirement-tools';tools.setAttribute('aria-label','需求报告导航');
 tools.innerHTML=(productReport?'<span class="requirement-environment">TEST</span>':(panel==='agent'||!panel)?'<label class="requirement-environment"><select aria-label="选择测试环境"><option value="test">TEST</option><option value="pre">PRE</option></select></label>':'<a href="'+reportSiteBase+'requirements/test/"'+(env==='test'?' aria-current="page"':'')+'>TEST</a>')+'<small role="status">原始执行快照</small><button type="button">登录复核</button>';
@@ -101,7 +112,12 @@ function effectiveRows(rows,model=''){
  const cached=effectiveCache.get(rows);if(cached?.epoch===reviewEpoch&&cached.model===model)return cached.rows;
  const manual=latestManual(model);
  const result=rows.map(row=>{
-  const saved=manual.get(row.panel+'|'+row.case_id),override=saved?.row.override;
+  const candidate=manual.get(row.panel+'|'+row.case_id);
+  const started=Date.parse(row.execution_started_at||row.executed_at);
+  const newerRun=!row.carried_forward_execution&&row.kind!=='not_executed'&&
+    ['pass','fail','pending','pending_qa','timeout'].includes(row.status)&&
+    started>Date.parse(candidate?.row.updated_at);
+  const saved=newerRun?undefined:candidate,override=saved?.row.override;
   const reset=saved?.row.version>0&&override===null;
   const raw=reset?(row.original_ai_review||row):row;
   return {...row,source:sourceMap.get(row.source?.id)||row.source,current_reset:reset,raw_status:row.status==='skip'&&row.executed_at&&!row.raw_status?'skip':row.raw_status,current_status:override?.business_status||raw.status,current_reason:override?.business_reason||(reset?raw.reason:automaticReason(row)),
@@ -142,7 +158,7 @@ function currentCase(){const id=location.hash.slice(1).split('/')[0];return curr
 function openReview(row,status=''){
  const source=row?.review_source?.assets_url?row.review_source:row?.source||sources.find(s=>s.assets_url);
  if(!source?.assets_url){stateLabel.textContent='尚未执行，没有可复核的原始执行';return;}
- host.open({url:source.assets_url,reportId:source.id,digest:source.identity.source_digest,caseId:row?.case_id||'',status,mode:row?'edit':'login'});
+ host.open({url:source.assets_url,reportId:source.identity.report_id,digest:source.identity.source_digest,caseId:row?.case_id||'',status,mode:row?'edit':'login'});
 }
 login.onclick=()=>openReview(null);
 const inline=document.createElement('span');inline.className='requirement-current-select';
@@ -226,7 +242,7 @@ async function sync(){
   if(!auth.authenticated&&!await auth.restore()){ready=true;update();return;}
   stale='';
   for(let i=0;i<sources.length;i+=4)await Promise.all(sources.slice(i,i+4).map(async source=>{
-   try{const value=await auth.request('/rest/v1/rpc/ai_review_snapshot',{p_report_id:source.id,p_source_digest:source.identity.source_digest});
+   try{const value=await auth.request('/rest/v1/rpc/ai_review_snapshot',{p_report_id:source.identity.report_id,p_source_digest:source.identity.source_digest});
     const checked=validateSnapshot(value,{identity:source.identity,rows:source.case_ids.map(case_id=>({case_id}))},auth.userId);
     if(snapshots.get(source.id)?.revision>checked.revision)throw Error('复核返回旧版本，已拒绝回退');if(!snapshots.has(source.id)||snapshots.get(source.id).revision!==checked.revision){snapshots.set(source.id,checked);reviewEpoch++;manualCache.clear();}
    }catch(error){stale=error.status===403?'部分来源未授权，保留最后确认的结果':error.message;}

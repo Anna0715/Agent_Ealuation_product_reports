@@ -37,7 +37,11 @@
     }
     open({url,reportId,digest,caseId='',status='',mode='login'}){
       const address=new URL(url,location.href);
-      if(address.origin!==location.origin||!/^\/Agent_Ealuation_tests_reports\/reports\/(test|pre)\/review-[a-f0-9]{24}\/cloud-review\/current\/$/.test(address.pathname))throw Error('复核页面来源无效');
+      const product=location.pathname.startsWith('/Agent_Ealuation_product_reports/');
+      const validPath=product
+        ? /^\/Agent_Ealuation_product_reports\/reports\/test\/product-evaluation-[a-z0-9-]+\/cloud-review\/current\/$/.test(address.pathname)
+        : /^\/Agent_Ealuation_tests_reports\/reports\/(test|pre)\/review-[a-f0-9]{24}\/cloud-review\/current\/$/.test(address.pathname);
+      if(address.origin!==location.origin||!validPath||!/^review-[a-f0-9]{24}$/.test(reportId))throw Error('复核页面来源无效');
       address.search='';address.searchParams.set('inline_review',mode);address.searchParams.set('view','reviews');
       if(caseId){address.searchParams.set('review_case',caseId);address.searchParams.set('review_status',status);}
       let frameAddress=address;
@@ -82,6 +86,9 @@
         const status=document.getElementById('edit-status');
         if(status.disabled||!Object.hasOwn(labels,proposed))return;
         pending=false;status.value=proposed;status.dispatchEvent(new Event('change',{bubbles:true}));layout();return;
+      }
+      if(last.openEdit && last.rows.some(row=>row.case_id===caseId)){
+        pending=false;last.openEdit(caseId,proposed);layout();return;
       }
       const select=[...document.querySelectorAll('[data-case-status-select]')].find(s=>s.dataset.caseStatusSelect===caseId);
       if(!select||select.disabled)return;
