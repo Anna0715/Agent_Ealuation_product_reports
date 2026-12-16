@@ -63,3 +63,48 @@ body.agent-evaluation-charts [data-agent-native-charts]{display:none!important}
 .eg-core-panel{grid-column:1/-1;min-height:0}.eg-core-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;padding-top:12px}.eg-core-card{min-width:0;padding:14px 0;border-bottom:1px solid var(--eg-line)}.eg-core-card .eg-metric-label,.eg-core-card [data-core-value]{color:#c42b38;font-weight:750}.eg-core-card [data-core-value]{font-size:18px;white-space:nowrap}.eg-core-card .eg-coverage{display:block;margin-top:5px;font-size:11px;color:var(--eg-muted);overflow-wrap:anywhere}.eg-cost-strata{font-size:11px;color:var(--eg-muted);margin-top:7px;overflow-wrap:anywhere}
 @media(prefers-color-scheme:dark){.eg-core-card .eg-metric-label,.eg-core-card [data-core-value]{color:#ff7885}}
 @media(max-width:720px){.eg-core-values{grid-template-columns:1fr}.eg-core-card [data-core-value]{font-size:16px}}
+.pm-board{container-type:inline-size;background:#f5f6f8;color:#59677c;min-width:0;padding:22px;font:12px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+.pm-board *{box-sizing:border-box;letter-spacing:0}
+.pm-head,.pm-totals,.pm-key,.pm-label,.pm-number,.pm-tags,.pm-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pm-head,.pm-label,.pm-foot{justify-content:space-between}
+.pm-head h2{color:#1d2635;font-size:20px;margin:0 0 5px}
+.pm-totals>div,.pm-card{background:white;border:1px solid #e4e7ed;border-radius:8px}
+.pm-totals>div{padding:7px 13px;border-radius:6px;font-size:11px}
+.pm-totals b{display:block;font-size:18px;color:#202939}
+.pm-board .good{--tone:#12833e;--wash:#e5f8eb}
+.pm-board .bad{--tone:#c92124;--wash:#fee4e3}
+.pm-board .warn{--tone:#b64e08;--wash:#fff1cc}
+.pm-key{margin:17px 0 0;gap:16px;font-size:11px}
+.pm-key span:before{content:"";display:inline-block;width:7px;height:7px;background:var(--tone,#cbd2de);border-radius:50%;margin-right:6px}
+.pm-group{min-width:0}
+.pm-group h3{font-size:13px;color:#414c5e;margin:19px 0 9px;font-weight:600}
+.pm-cards,.pm-bottom{display:grid;gap:12px;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.pm-bottom{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+.pm-card{padding:16px;display:flex;flex-direction:column;min-width:0;min-height:144px}
+.pm-label{font-size:13px;color:#263348;font-weight:500;gap:4px}
+.pm-board .eg-metric-label{color:inherit;font-weight:inherit}
+.pm-down,.pm-chip{font-size:11px;line-height:1.5;border-radius:4px;padding:2px 6px;background:#f1f3f6;color:#536174}
+.pm-chip:is(.warn,.bad,.good){background:var(--wash);color:var(--tone)}
+.pm-number{align-items:baseline;margin:8px 0 9px;gap:5px 14px}
+.pm-number b{font-size:30px;line-height:1.2;color:var(--tone,#1d2635);white-space:nowrap}
+.pm-number b span,.pm-number small{color:#647087;font-size:13px;font-weight:400}
+.pm-number b span{margin-left:2px}
+.pm-tags{gap:5px;margin-top:auto}
+.pm-tags:empty{display:none}
+.pm-foot{font-size:11px;gap:5px;overflow-wrap:anywhere;margin-top:8px}
+.pm-tags:empty+.pm-foot{margin-top:auto}
+.pm-track{position:relative;background:#eceff3;flex:1;height:4px;border-radius:8px}
+.pm-track i{display:block;background:var(--tone,#9aa5b6);height:100%;border-radius:8px}
+.pm-star{grid-column:span 2;padding:20px 24px}
+.pm-star .pm-number b{font-size:50px}
+.pm-star .pm-number b span{font-size:19px}
+.pm-star .pm-label{font-size:15px}
+.pm-star .pm-chip{border-radius:12px;padding:3px 10px}
+.pm-star>.pm-track{margin:21px 0 6px;flex:none;height:9px}
+.pm-track span{position:absolute;left:70%;transform:translateX(-50%);bottom:15px;font-size:11px;color:#394456;white-space:nowrap}
+.pm-track:after{content:"";display:none;position:absolute;left:70%;top:-5px;width:1px;height:19px;background:#202939}
+.pm-star>.pm-track:after{display:block}
+@container(max-width:960px){.pm-bottom{display:block}.pm-cards{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}.pm-bottom .pm-group:last-child .pm-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@container(max-width:590px){.pm-bottom .pm-group:last-child .pm-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.pm-card{padding:12px}.pm-totals{gap:4px}.pm-totals>div{padding:6px}.pm-number b{font-size:25px}.pm-star .pm-number b{font-size:40px}}
+@container(max-width:390px){.pm-cards,.pm-bottom .pm-group:last-child .pm-cards{grid-template-columns:1fr}.pm-star{grid-column:auto}.pm-key{gap:7px}.pm-card{min-height:124px}}
+@media(max-width:700px){.pm-board{padding:12px}}

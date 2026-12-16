@@ -68976,8 +68976,13 @@
           ],
           "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
           "readability": {
-            "state": "unavailable",
-            "reason": "两轮回答分别止于“参会人：”和“推荐几个大家都空闲的时间：”，无法确认完整展示内容，不对未完成的回答进行可读性评分。"
+            "state": "observed",
+            "score": 3,
+            "reason": "两轮单选卡的选项清晰，推荐时段一目了然，但首轮“当前时间段有1名成员日程冲突：参会人：”后缺少姓名，用户无法判断谁有冲突，应明确指出冲突成员。",
+            "evidence_refs": [
+              "sha256:d079301c47cfc92813a76153528506ed9a5453e6265507b74b8f73f57a0f9c75",
+              "sha256:52c40ada2991cc6593c035feeafea8b98ed7d318f762ae7a2cbf4e7a6cfa901d"
+            ]
           },
           "cost": {
             "token_cost_usd": 0.762995,
