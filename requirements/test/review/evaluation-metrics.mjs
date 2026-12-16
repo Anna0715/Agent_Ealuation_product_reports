@@ -1,5 +1,6 @@
 const definitionsURL=new URL('./task-metrics.mjs',import.meta.url);definitionsURL.search=new URL(import.meta.url).search;
-const {summarizeTasks}=await import(definitionsURL);
+const {summarizeTasks,caseScore}=await import(definitionsURL);
+export const readabilityScore=row=>caseScore(row,metricBinding(row));
 // Explicit per-metric evidence only. Overall case verdicts never fill missing dimensions.
 export const GROUPS = [
  ['quality','回答质量与业务执行',[

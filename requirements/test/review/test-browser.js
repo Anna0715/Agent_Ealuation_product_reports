@@ -104,7 +104,7 @@
   class ResultBrowser {
     constructor(options){
       this.options=options;this.root=options.root;this.root.classList.add('rb-root');this.rows=[];this.all=[];this.visible=[];this.selected='';this.tab='overview';this.status='';this.sort='id';this.open=new Set();this.closed=new Set();this.revision=0;this.markup=new Map();
-      this.root.innerHTML=`<section class="rb-left" aria-label="用例分组与筛选"><div class="rb-summary"></div><div class="rb-controls"></div><div class="rb-list-toolbar"><div class="rb-statuses" aria-label="结果快捷筛选"></div><label class="rb-sort">排序 <select aria-label="用例排序"><option value="id">默认顺序</option><option value="duration">耗时最长</option><option value="time">执行时间最新</option></select></label></div><div class="rb-tree" aria-label="分组用例"></div><div class="rb-list-caption" role="status"></div></section><section class="rb-right" aria-label="用例详情"><div class="rb-empty">请选择左侧用例查看详情</div><article class="rb-detail" hidden><header class="rb-detail-header"><div class="rb-detail-path"></div><div class="rb-stepper"><button type="button" data-rb-step="-1" aria-label="上一个用例">⌃</button><span class="rb-position"></span><button type="button" data-rb-step="1" aria-label="下一个用例">⌄</button><button type="button" data-rb-close aria-label="关闭用例详情">×</button></div><h2 class="rb-detail-title"></h2><div class="rb-detail-meta"></div></header><div class="rb-tabs" role="tablist" aria-label="用例详情页签">${[['overview','概览'],['history','历史'],['retries','重试'],['attachments','附件'],['environments','环境']].map(([id,label])=>`<button type="button" role="tab" data-rb-tab="${id}" aria-selected="${id==='overview'}">${label}</button>`).join('')}</div><div class="rb-tab-content" role="tabpanel"></div></article></section>`;
+      this.root.innerHTML=`<section class="rb-left" aria-label="用例分组与筛选"><div class="rb-summary"></div><div class="rb-controls"></div><div class="rb-list-toolbar"><div class="rb-statuses" aria-label="结果快捷筛选"></div><label class="rb-sort">排序 <select aria-label="用例排序"><option value="id">默认顺序 ↑</option><option value="id-desc">默认顺序 ↓</option><option value="duration">耗时 ↓</option><option value="duration-asc">耗时 ↑</option><option value="time">执行时间 ↓</option><option value="time-asc">执行时间 ↑</option>${options.readabilityScore?'<option value="score">可读性分数 ↓</option><option value="score-asc">可读性分数 ↑</option>':''}</select></label></div><div class="rb-tree" aria-label="分组用例"></div><div class="rb-list-caption" role="status"></div></section><section class="rb-right" aria-label="用例详情"><div class="rb-empty">请选择左侧用例查看详情</div><article class="rb-detail" hidden><header class="rb-detail-header"><div class="rb-detail-path"></div><div class="rb-stepper"><button type="button" data-rb-step="-1" aria-label="上一个用例">⌃</button><span class="rb-position"></span><button type="button" data-rb-step="1" aria-label="下一个用例">⌄</button><button type="button" data-rb-close aria-label="关闭用例详情">×</button></div><h2 class="rb-detail-title"></h2><div class="rb-detail-meta"></div></header><div class="rb-tabs" role="tablist" aria-label="用例详情页签">${[['overview','概览'],['history','历史'],['retries','重试'],['attachments','附件'],['environments','环境']].map(([id,label])=>`<button type="button" role="tab" data-rb-tab="${id}" aria-selected="${id==='overview'}">${label}</button>`).join('')}</div><div class="rb-tab-content" role="tabpanel"></div></article></section>`;
       if(options.controls)this.setControls(options.controls);
       this.root.addEventListener('click',e=>{
         const toggle=e.target.closest('[data-rb-group]');if(toggle){const key=toggle.dataset.rbGroup;if(this.isOpen(key,Number(toggle.dataset.depth))){this.open.delete(key);this.closed.add(key);}else{this.closed.delete(key);this.open.add(key);}this.renderTree();return;}
@@ -114,7 +114,7 @@
         const step=e.target.closest('[data-rb-step]');if(step){const i=this.visible.findIndex(r=>r.case_id===this.selected);const row=this.visible[i+Number(step.dataset.rbStep)];if(row)this.select(row.case_id);return;}
         if(e.target.closest('[data-rb-close]'))this.select('');
       });
-      this.root.querySelector('.rb-sort select').onchange=e=>{this.sort=e.target.value;this.renderList();};
+      this.root.querySelector('.rb-sort select').onchange=e=>{this.sort=e.target.value;this.renderList();this.root.querySelector('.rb-tree').scrollTop=0;};
       this.root.querySelector('.rb-tree').addEventListener('keydown',e=>{
         const leaf=e.target.closest('[data-rb-case]');if(!leaf||!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft'].includes(e.key))return;
         e.preventDefault();if(e.key==='ArrowLeft'){this.root.classList.remove('rb-mobile-detail');return;}
@@ -138,7 +138,19 @@
       const flaky=this.all.some(r=>r.stability?.unstable===true)?this.all.filter(r=>r.stability?.unstable===true).length:'—';
       this.setMarkup('.rb-summary',`<span class="rb-total">总计<b>${scoped.total}</b></span><span title="仅展示已有执行证据标记，不把复评计为波动">不稳定<b>${flaky}</b></span><span title="没有完整的重试绑定时不推定重试数量">重试<b>—</b></span>${statusEntries(this.all).map(([k,label,n])=>`<span class="rb-metric ${k}">${esc(label)}<b>${n}</b></span>`).join('')}`);
       this.setMarkup('.rb-statuses',[['','全部',matched.total],...statusEntries(this.rows),...(this.status&&!statusCounts(this.rows)[this.status]?[[this.status,statusLabel(this.status),0]]:[])].map(([k,label,n])=>`<button type="button" data-rb-status="${esc(k)}" aria-pressed="${this.status===k}">${esc(label)}<span class="${esc(k)}">${n}</span></button>`).join(''));
-      this.visible=this.rows.filter(r=>!this.status||statusKey(r)===this.status).slice().sort((a,b)=>this.sort==='duration'?(b.latency_ms??-1)-(a.latency_ms??-1)||a.case_id.localeCompare(b.case_id):this.sort==='time'?(Date.parse(b.executed_at||b.execution_latest_question_at)||0)-(Date.parse(a.executed_at||a.execution_latest_question_at)||0)||a.case_id.localeCompare(b.case_id):a.case_id.localeCompare(b.case_id,'en',{numeric:true}));
+      const [field,direction]=this.sort.split('-');
+      const ids=new Intl.Collator('en',{numeric:true});
+      this.visible=this.rows.filter(r=>!this.status||statusKey(r)===this.status);
+      this.scores=new Map();
+      if(this.options.readabilityScore)for(const row of this.visible)this.scores.set(row,this.options.readabilityScore(row));
+      const value=r=>field==='score'?this.scores.get(r):field==='time'?Date.parse(r.executed_at||r.execution_latest_question_at):r.latency_ms;
+      this.visible.sort((a,b)=>{
+        const tie=ids.compare(a.case_id,b.case_id);
+        if(field==='id')return direction==='desc'?-tie:tie;
+        const x=value(a),y=value(b);
+        if(!Number.isFinite(x)||!Number.isFinite(y))return Number(Number.isFinite(y))-Number(Number.isFinite(x))||tie;
+        return (direction==='asc'?x-y:y-x)||tie;
+      });
       if(this.selected&&!this.visible.some(r=>r.case_id===this.selected)){this.options.release?.();this.selected='';this.root.classList.remove('rb-mobile-detail');}
       this.renderTree();this.root.querySelector('.rb-list-caption').textContent=`显示 ${this.visible.length} / ${scoped.total} 条用例`;
       this.showDetail(false);
@@ -146,10 +158,16 @@
     bars(rows){const entries=statusEntries(rows);return`<span class="rb-bars" aria-label="${entries.map(([key,label,n])=>esc(label)+n).join('，')}">${entries.map(([key,label,n])=>`<span class="${group({status:key})}" title="${esc(label)} ${n}" data-result-status="${esc(key)}" style="flex-grow:${n}">${n}</span>`).join('')}</span>`;}
     markSelection(){const tree=this.root.querySelector('.rb-tree');for(const node of tree.querySelectorAll('[data-rb-case][aria-current="true"]'))if(node.dataset.rbCase!==this.selected)node.setAttribute('aria-current','false');if(this.selected)tree.querySelector(`[data-rb-case="${CSS.escape(this.selected)}"]`)?.setAttribute('aria-current','true');}
     renderTree(){
+      const grouped=this.sort==='id'||this.sort==='id-desc';
       const tree=new Map();
-      for(const row of this.visible){let map=tree;const path=this.path(row);for(let i=0;i<path.length;i++){if(!map.has(path[i]))map.set(path[i],{label:path[i],key:JSON.stringify(path.slice(0,i+1)),children:new Map(),rows:[],directRows:[]});const node=map.get(path[i]);node.rows.push(row);if(i===path.length-1)node.directRows.push(row);map=node.children;}}
-      const branch=(map,depth)=>[...map.values()].map(node=>{const open=this.isOpen(node.key,depth);return`<div class="rb-branch"><button type="button" class="rb-group" data-rb-group="${esc(node.key)}" data-depth="${depth}" aria-expanded="${open}" style="--depth:${depth}"><span class="rb-chevron">${open?'⌄':'›'}</span><strong>${esc(node.label)}</strong>${this.bars(node.rows)}</button><div ${open?'':'hidden'}>${node.children.size?branch(node.children,depth+1):''}${node.directRows.map(r=>`<button type="button" class="rb-case ${group(r)}" data-rb-case="${esc(r.case_id)}" aria-current="false" style="--depth:${depth+1}"><span class="rb-status-dot"></span><span class="rb-case-text"><small class="rb-case-id">${esc(r.case_id)}</small><strong>${esc(r.scenario||r.title)}</strong></span><time>${duration(r.latency_ms)}</time></button>`).join('')}</div></div>`;}).join('');
-      const markup=branch(tree,0)||'<p class="rb-note">没有匹配的用例</p>';
+      if(grouped)for(const row of this.visible){let map=tree;const path=this.path(row);for(let i=0;i<path.length;i++){if(!map.has(path[i]))map.set(path[i],{label:path[i],key:JSON.stringify(path.slice(0,i+1)),children:new Map(),rows:[],directRows:[]});const node=map.get(path[i]);node.rows.push(row);if(i===path.length-1)node.directRows.push(row);map=node.children;}}
+      const leaf=(r,depth)=>{
+        const score=this.scores.get(r);
+        const badge=this.options.readabilityScore?`<span class="rb-score${score==null?' missing':''}">${score==null?'未评分':'可读性 '+score+'/5'}</span>`:'';
+        return `<button type="button" class="rb-case ${group(r)}" data-rb-case="${esc(r.case_id)}" aria-current="false" style="--depth:${depth}"><span class="rb-status-dot"></span><span class="rb-case-text"><small class="rb-case-id">${esc(r.case_id)}${badge}</small><strong>${esc(r.scenario||r.title)}</strong></span><time>${duration(r.latency_ms)}</time></button>`;
+      };
+      const branch=(map,depth)=>[...map.values()].map(node=>{const open=this.isOpen(node.key,depth);return`<div class="rb-branch"><button type="button" class="rb-group" data-rb-group="${esc(node.key)}" data-depth="${depth}" aria-expanded="${open}" style="--depth:${depth}"><span class="rb-chevron">${open?'⌄':'›'}</span><strong>${esc(node.label)}</strong>${this.bars(node.rows)}</button><div ${open?'':'hidden'}>${node.children.size?branch(node.children,depth+1):''}${node.directRows.map(r=>leaf(r,depth+1)).join('')}</div></div>`;}).join('');
+      const markup=(grouped?branch(tree,0):this.visible.map(r=>leaf(r,0)).join(''))||'<p class="rb-note">没有匹配的用例</p>';
       // A filter blur or cloud refresh can render again between pointerdown and
       // pointerup. Keep unchanged nodes so a real click and keyboard focus survive.
       if(markup!==this.treeMarkup){this.root.querySelector('.rb-tree').innerHTML=markup;this.treeMarkup=markup;}this.markSelection();

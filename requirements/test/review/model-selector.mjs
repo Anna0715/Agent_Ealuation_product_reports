@@ -1,7 +1,7 @@
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const drillURL=new URL('./evaluation-metrics.mjs',import.meta.url);
 drillURL.search=new URL(import.meta.url).search;
-const {drilldown}=await import(drillURL);
+const {drilldown,readabilityScore}=await import(drillURL);
 export function installModelSelector({catalog,getRows,openReview,matchesFailure,env,BusinessFilter,sections}){
  if(catalog?.contract!=='agent_evaluation.model_reports.v1'||!catalog.profiles?.length)return null;
  const profiles=catalog.profiles,keys=new Set(profiles.map(p=>p.id)),requested=[...new Set((new URL(location.href).searchParams.get('models')||'').split(',').filter(Boolean))];
@@ -71,7 +71,7 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
    businessFilter=new BusinessFilter(controls.querySelector('[data-model-business]'),scopedModelRows(selected[0]),values=>saveList('requirements',values));
    caseFilter=new api.CaseIdFilter(controls.querySelector('[data-model-case]'),values=>saveList('cases',values));
    caseFilter.setRows(scopedModelRows(selected[0]));syncFiltersFromUrl();
-   browser=new api.ResultBrowser({root:browserRoot,controls,groupBy:r=>[r.requirement||r.module||'业务用例',r.suite||'用例'],
+   browser=new api.ResultBrowser({root:browserRoot,controls,readabilityScore,groupBy:r=>[r.requirement||r.module||'业务用例',r.suite||'用例'],
     detail:(row,tab,slot)=>{
      if(tab==='overview'){
       slot.innerHTML=`<section class="rb-meta-block"><h3>执行信息</h3>${api.executionFields(row,[['模型',row.model],['版本',row.prompt_version||'未采集'],['实际执行时间',api.time(row.executed_at)],['来源报告',row.source.id]])}</section><section class="rb-description"><h3>当前结论</h3><p>${esc(row.current_reason||row.reason)}</p></section>`;

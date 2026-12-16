@@ -7,6 +7,13 @@ const all=values=>values.includes(false)?false:values.every(v=>v===true)?true:nu
 const any=values=>values.includes(true)?true:values.every(v=>v===false)?false:null;
 function check(data,id){const v=data?.checks?.[id];return v?.state==='observed'&&typeof v.value==='boolean'&&v.evidence_refs?.length?v.value:null;}
 function assessment(row,binding){const v=row.evaluation_metrics?.task_assessment;return v?.contract==='agent_evaluation.task_assessment.v1'&&key(v.binding)===key(binding)&&binding?v:null;}
+function validReadability(v){
+ return v?.state==='observed'&&Number.isInteger(v.score)&&v.score>=1&&v.score<=5&&v.evidence_refs?.length;
+}
+export function caseScore(row,binding){
+ const v=assessment(row,binding)?.readability;
+ return validReadability(v)?v.score:null;
+}
 function dimension(row,id,observation){const v=observation(row,id);return v&&finite(v.correct)&&finite(v.total)&&v.total>0&&v.correct<=v.total?(v.correct===v.total):null;}
 function outcomes(row,data,observation){
  const complete=check(data,'completed');
@@ -46,7 +53,7 @@ export function summarizeTasks(rows,{metricBinding,observation}){
  const freshness=rows.filter(r=>r.case_id?.startsWith('AP-S17-'));
  if(rows.some(r=>r.suite==='product_evaluation'))metrics[0].definition='任务同时完成、正确且完整、无违规、无人工介入才达标。';
  if(freshness.length)metrics.push(ratio('timeliness',freshness,row=>check(entries.find(x=>x.row===row)?.data,'timeliness')));
- const scores=completed.map(x=>({x,v:x.data?.readability})).filter(({v})=>v?.state==='observed'&&Number.isInteger(v.score)&&v.score>=1&&v.score<=5&&v.evidence_refs?.length);
+ const scores=completed.map(x=>({x,v:x.data?.readability})).filter(({v})=>validReadability(v));
  const reviewed=completed.filter(x=>x.data?.readability?.manual_review?.saved===true&&x.data.readability.manual_review.actor&&x.data.readability.manual_review.at&&x.data.readability.manual_review.evidence_refs?.length).length;
  metrics.push({id:'readability',...CORE_DEFINITIONS.readability,mean:scores.length?scores.reduce((n,{v})=>n+v.score,0)/scores.length:null,
   covered:scores.length,denominator:completed.length,unavailable:completed.length-scores.length,completionUnknown:unknownCompletion,
