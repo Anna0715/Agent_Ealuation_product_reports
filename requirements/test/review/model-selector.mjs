@@ -2,6 +2,55 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const drillURL=new URL('./evaluation-metrics.mjs',import.meta.url);
 drillURL.search=new URL(import.meta.url).search;
 const {drilldown,readabilityScore}=await import(drillURL);
+const toolLabels=new Map(Object.entries({
+ activate_skills:'启用技能',conversation_message_search:'搜索聊天消息',material_ask:'查询资料',scratchpad_read:'读取工作记录',
+ conversation_message_lookup:'读取消息详情',structured_schema:'查看数据结构',structured_select:'查询结构化数据',
+ file_content:'读取文件内容',task_ask:'查询任务',group_scope:'查询群范围',report_digest:'获取汇报摘要',report_list:'查询汇报列表',
+ memory_search:'搜索记忆',entity_get_source:'获取对象来源',memory_settle:'整理记忆',person_search:'查找人员',
+ task_create:'创建任务',image_analyze:'分析图片',entity_resolve:'识别对象',request_user_input:'请求用户确认或选择',
+ project_create:'创建项目',custom_field_create:'创建自定义字段',task_space_edit:'编辑任务空间',
+ calendar_list:'查询日历列表',calendar_availability:'查询空闲时间',calendar_detail:'查看日历详情',
+ task_comment_create:'添加任务评论',automation_create:'创建自动化',calendar_create:'创建日程',
+ automation_list:'查询自动化列表',automation_pause:'暂停自动化'
+}));
+function showToolFlow(doc,card,row){
+ for(const label of card.querySelectorAll('.business-comparison b')){
+  if(/^缺失或差异[：:]/.test(label.textContent.trim()))label.style.color='#bf2433';
+ }
+ const table=card.querySelector('.tool-timing-table');
+ const calls=row.trace_tools;
+ if(!table||!calls?.length)return;
+ const lines=[...table.querySelectorAll('tbody tr')];
+ if(lines.length!==calls.length||lines.some(({cells},i)=>cells[0]?.textContent.trim()!==String(calls[i].step)||cells[1]?.textContent.trim()!==String(calls[i].seq)))return;
+ const flow=doc.createElement('div');
+ flow.className='tool-flow';
+ const heading=doc.createElement('strong');
+ heading.textContent='工具调用流程 · '+calls.length+' 次';
+ flow.append(heading);
+ let group,lastStep,lastRun;
+ calls.forEach(({step,name,run_id},i)=>{
+  if(!group||lastStep!==step||lastRun!==run_id){
+   group=doc.createElement('p');
+   group.textContent='步骤 '+step+'　';
+   flow.append(group);
+   lastStep=step;lastRun=run_id;
+  }else group.append(' → ');
+  const label=toolLabels.get(name)||name||'名称未采集';
+  group.append(label);
+  const cell=lines[i].cells[2];
+  cell.dataset.businessTool='1';
+  cell.replaceChildren(label);
+  if(name&&name!==label){
+   const code=doc.createElement('code');
+   code.textContent=name;
+   cell.append(code);
+  }
+ });
+ const note=doc.createElement('small');
+ note.textContent='按调用发起顺序排列，部分调用可能并行。';
+ flow.append(note);
+ table.before(flow);
+}
 // Only compact the embedded view. Standalone evidence keeps its original context.
 export function compactEvidence(doc,row){
  const body=doc?.body;
@@ -27,14 +76,24 @@ export function compactEvidence(doc,row){
  const elapsed=card.querySelector(':scope>.failure-stats>span:first-child');
  if(elapsed?.textContent.startsWith('执行耗时')&&Number.isFinite(row.latency_ms))source.append(elapsed);
  if(source.children.length>1)card.append(source);
+ showToolFlow(doc,card,row);
  const turns=[...card.querySelectorAll(':scope>.failure-turn')].filter(t=>/·\s*(ask|continue)\s*$/i.test(t.querySelector('h4')?.textContent||''));
  if(!turns.length)return;
  const style=doc.createElement('style');
  style.textContent=`
+ .tool-flow{padding:10px 0 14px;overflow-wrap:anywhere}
+ .tool-flow p{margin:4px 0}
+ .tool-flow small,.tool-timing-table code{color:#58677b;font-size:12px}
+ .tool-timing-table code{display:block;overflow-wrap:anywhere;max-width:19em}
+ .tool-timing-table th{white-space:nowrap}
+ .tool-timing-table td:nth-child(3){min-width:9em}
  .actual-turn{background:#fff3e5;box-shadow:inset 3px 0 #ee963c;padding:12px 16px;margin:12px 0;overflow-wrap:anywhere}
  .actual-turn>h4{margin:0 0 8px;font-size:14px;color:#874612}
  .actual-turn>p{margin:6px 0;white-space:pre-wrap}
- .actual-turn>.answer-box{background:transparent;border:0;padding:10px 0 0;border-top:1px solid #f2d7ba;border-radius:0;margin-top:10px}
+ .actual-turn:has(>.assistant-output){padding-bottom:0}
+ .actual-turn>.assistant-output{margin:12px -16px 0;padding:12px 16px;background:#edf9f1;box-shadow:inset 3px 0 #36a36a}
+ .assistant-output>h4{color:#17633c;font-size:14px;margin:0 0 8px}
+ .assistant-output>.answer-box{background:transparent;border:0;padding:0;margin:0;overflow-wrap:anywhere}
  .actual-turn>.id-line{font-size:12px;color:#705f50}
  `;
  doc.head.append(style);
@@ -43,6 +102,14 @@ export function compactEvidence(doc,row){
   const title=turn.querySelector('h4');
   title.title=title.textContent;
   title.textContent='实际追问流程'+(turns.length>1?' · 第 '+(i+1)+' 轮':'');
+  const answer=turn.querySelector(':scope>.answer-box');
+  if(!answer)return;
+  const output=doc.createElement('section');
+  output.className='assistant-output';
+  const heading=doc.createElement('h4');
+  heading.textContent=i===turns.length-1?'AI助手最终输出':'AI助手本轮输出';
+  answer.before(output);
+  output.append(heading,answer);
  });
 }
 
