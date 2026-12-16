@@ -6,7 +6,8 @@
 .rb-sort .rb-sort-row button{height:30px;width:100%}
 .rb-sort .rb-sort-label{font-size:13px;justify-items:start;padding-left:8px}
 .rb-sort .rb-sort-row button:hover{background:#e4ebff;color:#3249aa}
-.rb-sort .rb-sort-row button[aria-pressed=true]{background:#4965cb;color:white}
+.rb-sort-row[data-field="id"] button{grid-column:1/-1}
+.rb-sort .rb-sort-row button[data-direction][aria-pressed=true]{background:#4965cb;color:white}
 @media(pointer:coarse){.rb-sort .rb-sort-row button{height:40px}.rb-sort-row{grid-template-columns:100px 40px 40px}}
 .rb-sort button{display:grid;place-items:center;width:24px;height:24px;padding:0;border:0;border-radius:4px;background:transparent;color:#192231;font:18px/1 system-ui;cursor:pointer}
 .rb-sort button:hover{color:#5045b8}

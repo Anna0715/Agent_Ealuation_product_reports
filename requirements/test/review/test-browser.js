@@ -107,7 +107,8 @@
       const fields=[['id','默认顺序'],['duration','耗时'],['time','执行时间']];
       if(options.readabilityScore)fields.push(['score','可读性分数']);
       const arrows={asc:`<svg aria-hidden="true" class="lucide lucide-arrow-up" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /> </svg>`,desc:`<svg aria-hidden="true" class="lucide lucide-arrow-down" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /> </svg>`};
-      const sortRows=fields.map(([field,label])=>`
+      const sortRows=fields.map(([field,label])=>field==='id'?
+        `<div class="rb-sort-row" data-field="id"><button type="button" class="rb-sort-label">${label}</button></div>`:`
         <div class="rb-sort-row" data-field="${field}">
           <button type="button" class="rb-sort-label">${label}</button>
           <button type="button" data-direction="asc" aria-label="${label}升序" title="升序">${arrows.asc}</button>
@@ -141,7 +142,8 @@
 
       const syncSort=()=>{
         const label=fields.find(([key])=>key===this.sort)[1];
-        trigger.textContent=label+' '+(this.direction==='asc'?'↑':'↓')+' ▾';
+        menu.querySelector('[data-field="id"] button').setAttribute('aria-pressed',String(this.sort==='id'));
+        trigger.textContent=this.sort==='id'?label:label+' '+(this.direction==='asc'?'↑':'↓')+' ▾';
         for(const item of menu.querySelectorAll('[data-direction]')){
           const active=item.closest('[data-field]').dataset.field===this.sort&&item.dataset.direction===this.direction;
           item.setAttribute('aria-pressed',String(active));
@@ -152,7 +154,7 @@
         const button=e.target.closest('button');
         if(!button)return;
         this.sort=button.closest('[data-field]').dataset.field;
-        this.direction=button.dataset.direction||this.direction;
+        this.direction=this.sort==='id'?'asc':button.dataset.direction||this.direction;
         syncSort();
         menu.hidePopover();
         trigger.focus({preventScroll:true});
