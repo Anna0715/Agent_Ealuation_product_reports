@@ -1,19 +1,36 @@
 const reportSiteBase=new URL('../../../',import.meta.url).pathname;
 const productReport=reportSiteBase==='/Agent_Ealuation_product_reports/';
 const asset=name=>{const url=new URL(name,import.meta.url);if(document.body.dataset.reportVersion==='previous'&&['./agent-index.json','./model-reports.json','./evaluation-evidence.json','./business-sections.json'].includes(name))url.pathname=`${reportSiteBase}requirements/${document.body.dataset.reportEnvironment}/previous/review/${name.slice(2)}`;url.search=new URL(import.meta.url).search;return url};
-const {validateSnapshot,automaticReason}=await import(asset('./review-core.mjs'));
-const {installProjection}=await import(asset('./review-projection.mjs'));
-const {installStatusControls}=await import(asset('./status-controls.mjs'));
-const {projectNativeHome,projectNativePanel}=await import(asset('./native-home.mjs'));
-const {BusinessFilter}=await import(asset('./business-filter.mjs'));
-const {installEvaluationGraphs}=await import(asset('./evaluation-graphs.mjs'));
-const {failingMetric,summarize,attachMetricEvidence}=await import(asset('./evaluation-metrics.mjs'));
-const {installModelSelector}=await import(asset('./model-selector.mjs'));
-const {installBusinessOverview}=await import(asset('./business-overview.mjs'));
-const {installReportHeading}=await import(asset('./report-heading.mjs'));
 const env=document.body.dataset.reportEnvironment||'test',panel=document.body.dataset.requirementPanel||'';
 const businessOverview=document.body.hasAttribute('data-business-overview');
-const data=await Promise.all((panel?[panel]:['agent','mac','ios']).map(async name=>{let r=await fetch(asset('./'+(name==='agent'?'agent-index':name)+'.json'),{cache:'no-store'});if(!r.ok&&name==='agent')r=await fetch(asset('./agent.json'),{cache:'no-store'});if(!r.ok)throw Error('需求报告暂时不可用');return r.json();}));
+const withModels=panel==='agent'||businessOverview;
+const optionalData=name=>fetch(asset(name),{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+const [{validateSnapshot,automaticReason},
+       {installProjection},
+       {installStatusControls},
+       {projectNativeHome,projectNativePanel},
+       {BusinessFilter},
+       {installEvaluationGraphs},
+       {failingMetric,summarize,attachMetricEvidence},
+       {installModelSelector},
+       {installBusinessOverview},
+       {installReportHeading},
+       data,modelCatalog,sections,metricEvidence]=await Promise.all([
+ import(asset('./review-core.mjs')),
+ import(asset('./review-projection.mjs')),
+ import(asset('./status-controls.mjs')),
+ import(asset('./native-home.mjs')),
+ import(asset('./business-filter.mjs')),
+ import(asset('./evaluation-graphs.mjs')),
+ import(asset('./evaluation-metrics.mjs')),
+ import(asset('./model-selector.mjs')),
+ import(asset('./business-overview.mjs')),
+ import(asset('./report-heading.mjs')),
+ Promise.all((panel?[panel]:['agent','mac','ios']).map(async name=>{let r=await fetch(asset('./'+(name==='agent'?'agent-index':name)+'.json'),{cache:'no-cache'});if(!r.ok&&name==='agent')r=await fetch(asset('./agent.json'),{cache:'no-cache'});if(!r.ok)throw Error('需求报告暂时不可用');return r.json();})),
+ withModels?optionalData('./model-reports.json'):null,
+ withModels?optionalData('./business-sections.json'):null,
+ panel==='agent'?optionalData('./evaluation-evidence.json'):null,
+]);
 const base=data[0],allRows=data.flatMap(d=>d.rows),sources=[...new Map(data.flatMap(d=>d.sources).map(r=>[r.id,r])).values()];
 // A report may explicitly limit its current view to one executed batch. The
 // native Allure tree still contains its archived leaves, so keep an active
@@ -22,14 +39,11 @@ const executionScoped=panel==='agent'&&base.execution_scope?.mode==='executed_ba
 const executionScopeNote=executionScoped?document.createElement('p'):null;
 if(executionScopeNote){executionScopeNote.className='report-execution-scope';executionScopeNote.textContent=base.execution_scope.description||'本报告仅展示本轮实际执行或已发起的用例；未完成和待复核保留真实状态。';}
 const reportHeading=installReportHeading({metadata:base,panel});
-const modelCatalog=panel==='agent'||businessOverview?await fetch(asset('./model-reports.json'),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null):null;
-const sections=panel==='agent'||businessOverview?await fetch(asset('./business-sections.json'),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null):null;
 if((businessOverview||new URL(location.href).searchParams.has('section'))&&(!modelCatalog||sections?.contract!=='agent_requirement.business_sections.v1'||sections.environment!==env))throw Error('业务模块报告暂时不可用');
 if(modelCatalog?.contract==='agent_evaluation.model_reports.v1')for(const source of modelCatalog.sources){
  const existing=sources.find(s=>s.id===source.id);if(existing)existing.case_models=source.case_models;else sources.push(source);
 }
 // Optional same-request resources; never attach a later run's usage to old results.
-const metricEvidence=panel==='agent'?await fetch(asset('./evaluation-evidence.json'),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null):null;
 if(metricEvidence?.contract==='agent_evaluation.metric_evidence.v2')for(const row of allRows){
  const metrics=attachMetricEvidence(row,metricEvidence,env);
  if(metrics)row.evaluation_metrics=metrics;
@@ -110,7 +124,7 @@ function combinedFilter(){
  return executionScoped||status||ids?.size||names?.size||metricScope()?{key:JSON.stringify([executionScoped,status?.key,[...(ids||[])].sort(),[...(names||[])].sort(),metricScope()]),predicate:row=>(!status||status.predicate(row))&&(!ids?.size||ids.has(row.case_id))&&matchesBusiness(row)&&matchesMetric(row)}:null;
 }
 const modelReports=panel==='agent'||businessOverview?installModelSelector({catalog:modelCatalog,env,BusinessFilter,sections,matchesFailure:failingMetric,openReview,getRows:id=>effectiveRows(modelCatalog.profiles.find(p=>p.id===id)?.rows||[],id)}):null;
-const graphs=panel==='agent'?installEvaluationGraphs({getRows:()=>currentRows().filter(matchesBusiness).filter(r=>!caseFilter?.selected.size||caseFilter.selected.has(r.case_id)),env,modelReports}):null;
+const graphs=panel==='agent'?installEvaluationGraphs({getRows:()=>currentRows().filter(matchesBusiness).filter(r=>!caseFilter?.selected.size||caseFilter.selected.has(r.case_id)),env,modelReports,productReport}):null;
 const businessView=businessOverview?installBusinessOverview({environment:env,sections,modelReports,currentRows,summarize,api:window.AgentTestBrowser}):null;
 if(panel){
  businessFilterRoot=document.createElement('details');businessFilterRoot.id='requirement-business-filter';
