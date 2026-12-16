@@ -112,8 +112,9 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
    const negative=['task_unauthorized','task_hallucination','recall_incomplete'].includes(drill);
    const options={yes:d.detail||!d.no?'已采集样本':negative?'发生异常':'计入分子',no:negative?'未发生异常':'未达标',missing:'待补证',all:'全部适用'};
    const requested=params.get('part');
+   const hasVerdicts=Array.isArray(d.no)&&(d.yes.length+d.no.length>0);
    const part=Object.hasOwn(options,requested)&&Array.isArray(d[requested])?requested:
-    d.detail&&d.no.length?'no':d.yes?.length?'yes':d.missing?.length?'missing':'all';
+    hasVerdicts?(negative?'yes':'no'):d.yes?.length?'yes':d.missing?.length?'missing':'all';
    allowed=new Set(d[part]);
    const select=document.createElement('select');select.setAttribute('aria-label','指标用例范围');
    for(const [k,label] of Object.entries(options))if(Array.isArray(d[k]))select.add(new Option(label+' ('+d[k].length+')',k));
