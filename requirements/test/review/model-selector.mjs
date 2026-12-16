@@ -1,0 +1,110 @@
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export function installModelSelector({catalog,getRows,openReview,matchesFailure,env,BusinessFilter,sections}){
+ if(catalog?.contract!=='agent_evaluation.model_reports.v1'||!catalog.profiles?.length)return null;
+ const profiles=catalog.profiles,keys=new Set(profiles.map(p=>p.id)),requested=[...new Set((new URL(location.href).searchParams.get('models')||'').split(',').filter(Boolean))];
+ let unavailable=requested.some(k=>!keys.has(k));
+ let selected=requested.filter(k=>keys.has(k));
+ if(!selected.length)selected=[catalog.default_model||profiles[0].id];
+ const picker=document.createElement('details');picker.id='agent-model-selector';picker.innerHTML='<summary aria-label="选择评测模型（可多选）"><span></span></summary><div class="eg-model-options" role="group" aria-label="评测模型">'+profiles.map(p=>`<label><input type="checkbox" value="${p.id}"><span><b>${esc(p.label)}</b><small>${esc(p.latest_version||'版本未采集')}</small></span></label>`).join('')+'<small class="eg-model-hint">单选查看对应模型的最新报告，多选并列比较指标。</small></div>';
+ const refresh=()=>{const label=unavailable?'该模型暂无评测报告':selected.length===1?'评测模型：'+profiles.find(p=>p.id===selected[0]).label:'评测模型：已选 '+selected.length+' 项';const text=picker.querySelector('summary span');if(text.textContent!==label)text.textContent=label;for(const input of picker.querySelectorAll('input'))input.checked=!unavailable&&selected.includes(input.value);};refresh();
+ function syncLocation(){
+  const values=[...new Set((new URL(location.href).searchParams.get('models')||'').split(',').filter(Boolean))];
+  unavailable=values.some(value=>!keys.has(value));selected=values.filter(value=>keys.has(value));
+  if(!selected.length)selected=[catalog.default_model||profiles[0].id];refresh();
+  if(browser)syncFiltersFromUrl();
+ }
+ picker.addEventListener('change',e=>{if(e.target.type!=='checkbox')return;
+  const next=[...picker.querySelectorAll('input:checked')].map(n=>n.value);if(!next.length){refresh();return;}selected=next;unavailable=false;
+  const u=new URL(location.href);u.searchParams.set('models',selected.join(','));for(const key of ['view','metric','metricFailures','resultStatus','modelCase','requirements','cases','severity','classification','resolution','transition'])u.searchParams.delete(key);u.hash=document.body.hasAttribute('data-business-overview')?'':'charts';history.replaceState(history.state,'',u);refresh();if(browser){search.value='';syncFiltersFromUrl();}window.dispatchEvent(new Event('agent-model-selection'));
+ });
+ document.addEventListener('pointerdown',e=>{if(!picker.contains(e.target))picker.open=false;});picker.addEventListener('keydown',e=>{if(e.key==='Escape'){picker.open=false;picker.querySelector('summary').focus();}});
+ const browserRoot=document.createElement('div');browserRoot.id='agent-model-result-browser';let browser=null,renderKey='',renderRows=null;
+ function fitReport(){
+  if(!browserRoot.isConnected)return;
+  let bottom=innerHeight-16,bar=document.querySelector('a[href*="allurereport.org"]')?.parentElement;
+  for(let i=0;bar&&i<3;i++,bar=bar.parentElement){const box=bar.getBoundingClientRect();if(box.top>innerHeight/2&&box.width>innerWidth*.6)bottom=Math.min(bottom,box.top-16);}
+  const height=Math.max(200,Math.floor(bottom-browserRoot.getBoundingClientRect().top)),value=height+'px';
+  if(browserRoot.style.getPropertyValue('--agent-model-browser-height')!==value)browserRoot.style.setProperty('--agent-model-browser-height',value);
+ }
+ window.addEventListener('resize',fitReport);
+ const controls=document.createElement('div');controls.className='case-filters';
+ controls.innerHTML=`<div class="business-scope-note" data-model-section-note hidden><span></span><button type="button" data-clear-section>查看全部业务</button></div><input type="search" data-model-search aria-label="搜索模型测试报告" placeholder="搜索用例编号、场景或判定原因"><div class="agent-report-filter-bar">
+  <select data-model-filter="resolution" aria-label="Resolution"><option value="">Resolution：全部</option><option value="unresolved">无解决方案</option><option disabled>Issue（未采集）</option><option disabled>Muted（未采集）</option><option disabled>Accepted（未采集）</option></select>
+  <select data-model-filter="transition" aria-label="过渡"><option value="">过渡：全部</option><option disabled>新的（未采集）</option><option value="fixed">已修复</option><option value="regressed">已回归</option><option value="broken">已损坏</option></select>
+  <select data-model-filter="severity" aria-label="严重程度"><option value="">严重程度：全部</option><option value="critical">严重（P0）</option><option value="normal">正常（P1/P2）</option></select>
+  <select data-model-filter="classification" aria-label="分类"><option value="">分类：全部</option><option value="Product errors">Product errors</option></select>
+  <details data-model-business></details><details data-model-case></details><button type="button" data-model-clear>清除筛选</button></div>`;
+ const search=controls.querySelector('[data-model-search]');let businessFilter,caseFilter,filterModel='';
+ const sectionId=()=>new URL(location.href).searchParams.get('section')||'';
+ const scopedCache=new Map();
+ const scopedModelRows=id=>{const rows=getRows(id),section=sectionId(),cached=scopedCache.get(id);if(cached?.rows===rows&&cached.section===section)return cached.result;const result=section?rows.filter(row=>sections?.models?.[id]?.[row.case_id]===section):rows;scopedCache.set(id,{rows,section,result});return result;};
+ const filterValues=()=>new URL(location.href).searchParams;
+ const saveList=(key,values)=>{const url=new URL(location.href);if(values.length)url.searchParams.set(key,values.join(','));else url.searchParams.delete(key);history.replaceState(history.state,'',url);renderBrowser(true);};
+ function syncFiltersFromUrl(){
+  const params=filterValues();businessFilter?.setSelected((params.get('requirements')||'').split(',').filter(Boolean));caseFilter?.setSelected((params.get('cases')||'').split(',').filter(Boolean));
+  for(const input of controls.querySelectorAll('[data-model-filter]'))input.value=params.get(input.dataset.modelFilter)||'';
+  if(browser)browser.status=params.get('resultStatus')||'';
+ }
+ search.oninput=()=>renderBrowser(true);
+ controls.querySelector('[data-clear-section]').onclick=()=>{const url=new URL(location.href);url.searchParams.delete('section');history.replaceState(history.state,'',url);renderBrowser(true);window.dispatchEvent(new Event('agent-model-selection'));};
+ controls.addEventListener('change',event=>{const input=event.target.closest('[data-model-filter]');if(!input)return;const url=new URL(location.href);if(input.value)url.searchParams.set(input.dataset.modelFilter,input.value);else url.searchParams.delete(input.dataset.modelFilter);history.replaceState(history.state,'',url);renderBrowser(true);});
+ controls.querySelector('[data-model-clear]').onclick=()=>{search.value='';businessFilter?.setSelected([]);caseFilter?.reset();if(browser)browser.status='';const url=new URL(location.href);for(const key of ['metric','metricFailures','resultStatus','requirements','cases','severity','classification','resolution','transition'])url.searchParams.delete(key);history.replaceState(history.state,'',url);syncFiltersFromUrl();renderBrowser(true);};
+ function renderBrowser(force=false){
+  if(!browser){const api=window.AgentTestBrowser;
+   businessFilter=new BusinessFilter(controls.querySelector('[data-model-business]'),scopedModelRows(selected[0]),values=>saveList('requirements',values));
+   caseFilter=new api.CaseIdFilter(controls.querySelector('[data-model-case]'),values=>saveList('cases',values));
+   caseFilter.setRows(scopedModelRows(selected[0]));syncFiltersFromUrl();
+   browser=new api.ResultBrowser({root:browserRoot,controls,groupBy:r=>[r.requirement||r.module||'业务用例',r.suite||'用例'],
+    detail:(row,tab,slot)=>{
+     if(tab==='overview'){
+      slot.innerHTML=`<section class="rb-meta-block"><h3>执行信息</h3>${api.executionFields(row,[['模型',row.model],['版本',row.prompt_version||'未采集'],['实际执行时间',api.time(row.executed_at)],['来源报告',row.source.id]])}</section><section class="rb-description"><h3>当前结论</h3><p>${esc(row.current_reason||row.reason)}</p></section>`;
+      const f=document.createElement('iframe');f.className='rb-evidence-frame';f.title=row.case_id+' 完整执行证据';const evidenceURL=new URL(row.evidence_url,location.href);if(row.evidence_digest)evidenceURL.searchParams.set('evidence',row.evidence_digest);f.src=evidenceURL.href;f.referrerPolicy='no-referrer';slot.append(f);
+     }else if(tab==='history')slot.innerHTML='<p class="rb-note">原执行和人工审计保留在本次来源报告，模型切换不创建新执行。</p><a href="'+esc(row.source_case_url)+'">查看原报告与复核审计</a>';
+     else slot.innerHTML='<p class="rb-note">完整回答、请求响应、Trace和附件保留在概览中的原始执行证据。</p>';
+    },
+    statusControl:r=>window.AgentReviewControls.select({...r,status:r.current_status||r.status},{title:'在对应模型的原始报告中复核'}),
+    onSelect:id=>{const u=new URL(location.href);if(id)u.searchParams.set('modelCase',id);else u.searchParams.delete('modelCase');history.replaceState(history.state,'',u);}});
+   browserRoot.addEventListener('change',e=>{const select=e.target.closest('[data-inline-review-status]');if(!select)return;const row=getRows(selected[0]).find(r=>r.case_id===select.dataset.inlineReviewStatus);if(row){const value=select.value;select.value=row.current_status||row.status;openReview(row,value);}});
+   const selectSummary=e=>{const item=e.target.closest('.rb-summary .rb-metric,.rb-summary .rb-total');if(!item)return;const status=item.dataset.summaryStatus||'';browser.status=browser.status===status?'':status;browser.renderList();decorateSummary();};
+   browserRoot.addEventListener('click',selectSummary);
+   browserRoot.addEventListener('click',e=>{if(e.target.closest('[data-rb-status]'))decorateSummary();});
+   browserRoot.addEventListener('keydown',e=>{if(e.target.closest('.rb-summary .rb-metric,.rb-summary .rb-total')&&['Enter',' '].includes(e.key)){e.preventDefault();selectSummary(e);}});
+  }
+  const rows=scopedModelRows(selected[0]),section=sectionId(),filterScope=selected[0]+'|'+section;
+  const sectionNote=controls.querySelector('[data-model-section-note]');sectionNote.hidden=!section;
+  if(section)sectionNote.querySelector('span').textContent='当前业务模块：'+(sections?.sections?.find(item=>item.id===section)?.name||'未找到');
+  if(filterModel!==filterScope){
+   filterModel=filterScope;businessFilter.setRows(rows);caseFilter.setRows(rows);
+   const transition=controls.querySelector('[data-model-filter="transition"]');
+   transition.disabled=!rows.some(row=>row.transition?.kind);
+   transition.options[0].textContent=transition.disabled?'过渡：未采集':'过渡：全部';
+   transition.title=transition.disabled?'未采集同一模型可核验的状态变化':'按同一模型可核验的历史状态变化筛选';
+   syncFiltersFromUrl();
+  }
+  const q=search.value.trim().toLowerCase(),params=filterValues(),metric=params.get('metricFailures')==='1'?params.get('metric')||'overall':'';
+  const listParams=new URLSearchParams(params);listParams.delete('modelCase');
+  const signature=JSON.stringify([selected,listParams.toString(),q]);
+  if(!force&&signature===renderKey&&renderRows===rows)return;renderKey=signature;renderRows=rows;
+  const status=r=>r.current_status||r.status;
+  const failed=r=>['fail','broken','pending_fix'].includes(status(r));
+  const scoped=rows.filter(r=>(!businessFilter.selected.size||businessFilter.selected.has(r.requirement))&&(!caseFilter.selected.size||caseFilter.selected.has(r.case_id))&&(!params.get('severity')||(r.priority==='P0'?'critical':'normal')===params.get('severity'))&&(!params.get('classification')||params.get('classification')==='Product errors'&&failed(r))&&(!params.get('resolution')||params.get('resolution')==='unresolved'&&failed(r))&&(!params.get('transition')||(r.transition?.kind===params.get('transition')&&r.transition.latest_status===status(r)))&&(!metric||matchesFailure(r,metric)));
+  const matches=scoped.filter(r=>!q||[r.case_id,r.title,r.scenario,r.reason,r.current_reason].join(' ').toLowerCase().includes(q));
+  browser.update(matches,scoped);decorateSummary();const id=params.get('modelCase');if(id&&!browser.selected)browser.select(id,false);
+ }
+ function decorateSummary(){for(const item of browserRoot.querySelectorAll('.rb-summary .rb-metric,.rb-summary .rb-total')){const status=item.classList.contains('rb-total')?'':[...item.classList].find(name=>name!=='rb-metric');item.dataset.summaryStatus=status;item.setAttribute('role','button');item.setAttribute('tabindex','0');item.setAttribute('aria-pressed',String(browser.status===status));}}
+ window.addEventListener('message',e=>{if(e.origin!==location.origin||e.data?.type!=='agent-report:height'||!Number.isFinite(e.data.height))return;const f=browserRoot.querySelector('iframe');if(f&&e.source===f.contentWindow){const height=Math.min(150000,Math.max(350,e.data.height+16))+'px';if(f.style.height!==height)f.style.height=height;}});
+ return {
+  mount(nav){if(nav.parentElement){nav.parentElement.dataset.modelNavHost='';const tools=document.querySelector('.requirement-tools');let bar=nav.parentElement;while(bar&&tools&&!bar.contains(tools))bar=bar.parentElement;if(bar&&bar!==document.body&&bar.id!=='app')bar.dataset.modelNavBar='';if(tools?.parentElement)tools.parentElement.dataset.modelNavActions='';}if(picker.parentElement!==nav.parentElement)nav.after(picker);refresh();},
+  get profiles(){return unavailable?[]:selected.map(id=>profiles.find(p=>p.id===id));},
+  get unavailable(){return unavailable;},
+  get multi(){return selected.length>1;},
+  get isReport(){return selected.length===1&&new URL(location.href).searchParams.get('view')==='cases';},
+  get key(){return selected.join(',');},
+  syncLocation,
+  rows:id=>scopedModelRows(id),
+  allRows:id=>getRows(id),
+  get sectionLabel(){return sections?.sections?.find(item=>item.id===sectionId())?.name||(sectionId()?'未找到业务模块':'');},
+  renderReport(container){if(browserRoot.parentElement!==container)container.append(browserRoot);renderBrowser();fitReport();},
+  detachReport(){browserRoot.remove();},
+ };
+}

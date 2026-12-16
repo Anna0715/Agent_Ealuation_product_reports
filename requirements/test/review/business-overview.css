@@ -1,0 +1,17 @@
+body[data-business-overview] .portal-topbar{max-width:1180px}
+body[data-business-overview] .portal-main{max-width:1180px}
+body[data-business-overview] #business-model-anchor{display:none}
+body[data-business-overview] #agent-model-selector{margin-left:auto}
+body[data-business-overview] .requirement-tools{margin-left:0}
+.business-module-card{min-height:255px}
+.business-card-title{color:inherit;text-decoration:none}
+.business-card-title:hover{color:#7952ba}
+.business-module-card .dot.pending_fix,.business-module-card .dot.pending_qa{background:#e9b44a}
+.business-module-card .dot.skip,.business-module-card .dot.deferred{background:#a4b8d4}
+.business-actions{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:#8994a5}
+.business-actions a:last-child{margin-left:auto}
+.business-model-comparison{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.business-model-comparison>div{display:grid;gap:4px;padding:11px;border:1px solid #e7ecf1;border-radius:6px;font-size:13px;color:#6e788b;min-width:0}
+.business-model-comparison strong{overflow-wrap:anywhere;color:#303b48}
+.business-model-comparison small{font-size:12px}
+@media(max-width:720px){body[data-business-overview] .portal-topbar{height:auto;min-height:68px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}body[data-business-overview] #agent-model-selector{margin-left:0}body[data-business-overview] .requirement-tools{margin-left:auto}}

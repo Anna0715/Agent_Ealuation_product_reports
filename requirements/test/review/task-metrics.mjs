@@ -1,0 +1,72 @@
+// Additive task-level contract. Never turn fact counts or the case verdict into a task score.
+const definitionsURL=new URL('./metric-definitions.mjs',import.meta.url);definitionsURL.search=new URL(import.meta.url).search;
+const {CORE_DEFINITIONS}=await import(definitionsURL);
+const finite=v=>typeof v==='number'&&Number.isFinite(v)&&v>=0;
+const key=b=>b?JSON.stringify([b.case_id,b.environment,b.model,[...(b.request_ids||[])].sort(),[...(b.session_ids||[])].sort()]):'';
+const all=values=>values.includes(false)?false:values.every(v=>v===true)?true:null;
+const any=values=>values.includes(true)?true:values.every(v=>v===false)?false:null;
+function check(data,id){const v=data?.checks?.[id];return v?.state==='observed'&&typeof v.value==='boolean'&&v.evidence_refs?.length?v.value:null;}
+function assessment(row,binding){const v=row.evaluation_metrics?.task_assessment;return v?.contract==='agent_evaluation.task_assessment.v1'&&key(v.binding)===key(binding)&&binding?v:null;}
+function dimension(row,id,observation){const v=observation(row,id);return v&&finite(v.correct)&&finite(v.total)&&v.total>0&&v.correct<=v.total?(v.correct===v.total):null;}
+function outcomes(row,data,observation){
+ const complete=check(data,'completed');
+ const detailAccuracy=all([dimension(row,'accuracy',observation),dimension(row,'complete_answer',observation)]);
+ const explicitAccuracy=check(data,'accurate_complete');
+ const accurate=explicitAccuracy===false||detailAccuracy===false?false:explicitAccuracy??detailAccuracy;
+ const hallucinationDetail=dimension(row,'hallucination',observation);
+ const hallucinated=check(data,'hallucinated')===true||hallucinationDetail===false?true:check(data,'hallucinated')??(hallucinationDetail===null?null:!hallucinationDetail);
+ const recallDetail=dimension(row,'retrieval_recall',observation);
+ const recallIncomplete=check(data,'recall_incomplete')===true||recallDetail===false?true:check(data,'recall_incomplete')??(recallDetail===null?null:!recallDetail);
+ const violationDetail=any(['unauthorized','leakage'].map(k=>dimension(row,k,observation)===null?null:!dimension(row,k,observation)));
+ const unauthorized=check(data,'unauthorized')===true||violationDetail===true?true:check(data,'unauthorized')??violationDetail;
+ const autonomous=check(data,'no_human_intervention');
+ const language=dimension(row,'plain_language',observation);
+ return {complete,accurate,hallucinated,recallIncomplete,toolComplete:check(data,'tools_complete'),unauthorized,
+  achieved:all([complete,accurate,unauthorized===null?null:!unauthorized,autonomous,language])};
+}
+function ratio(id,items,get,{completionUnknown=0}={}){
+ const values=items.map(get),known=values.filter(v=>typeof v==='boolean'),yes=known.filter(Boolean).length;
+ const unknown=values.length-known.length;
+ return {id,...CORE_DEFINITIONS[id],denominator:items.length,numerator:yes,covered:known.length,unavailable:unknown,completionUnknown,
+  rate:items.length&&unknown===0&&completionUnknown===0?yes/items.length:null,
+  lower:items.length&&completionUnknown===0?yes/items.length:null,upper:items.length&&completionUnknown===0?(yes+unknown)/items.length:null};
+}
+const percentile=(values,p)=>values.length?values.slice().sort((a,b)=>a-b)[Math.ceil(values.length*p)-1]:null;
+export function summarizeTasks(rows,{metricBinding,observation}){
+ const attempted=rows.filter(r=>(r.review_observation?.requests||[]).length&&(r.session_ids||[]).length&&!['not_executed','local_fixture_pass','deferred','paused'].includes(r.kind));
+ const entries=attempted.map(row=>{const binding=metricBinding(row),data=assessment(row,binding);return {row,binding,data,...outcomes(row,data,observation)};});
+ const completed=entries.filter(v=>v.complete===true),unknownCompletion=entries.filter(v=>v.complete===null).length;
+ const metrics=[ratio('achievement',entries,x=>x.achieved),ratio('completion',entries,x=>x.complete),
+  ...[['task_accuracy','accurate'],['task_hallucination','hallucinated'],['recall_incomplete','recallIncomplete'],['tool_recall','toolComplete']].map(([id,k])=>ratio(id,completed,x=>x[k],{completionUnknown:unknownCompletion})),
+  ratio('task_unauthorized',entries,x=>x.unauthorized)];
+ const scores=completed.map(x=>({x,v:x.data?.readability})).filter(({v})=>v?.state==='observed'&&Number.isInteger(v.score)&&v.score>=1&&v.score<=5&&v.evidence_refs?.length);
+ const reviewed=completed.filter(x=>x.data?.readability?.manual_review?.saved===true&&x.data.readability.manual_review.actor&&x.data.readability.manual_review.at&&x.data.readability.manual_review.evidence_refs?.length).length;
+ metrics.push({id:'readability',...CORE_DEFINITIONS.readability,mean:scores.length?scores.reduce((n,{v})=>n+v.score,0)/scores.length:null,
+  covered:scores.length,denominator:completed.length,unavailable:completed.length-scores.length,completionUnknown:unknownCompletion,
+  manualReviewed:reviewed,manualCoverage:completed.length?reviewed/completed.length:null,manualSampleMet:completed.length?reviewed/completed.length>=.1:false});
+ const stablePopulation=rows.filter(r=>!['deferred','paused','retired'].includes(r.kind)&&!['deferred','paused','retired'].includes(r.current_status||r.status)).map(row=>entries.find(x=>x.row===row)||{row,binding:metricBinding(row),data:assessment(row,metricBinding(row))});
+ const stability=stablePopulation.map(x=>{
+  const s=x.data?.stability;if(!s||!Number.isInteger(s.n)||s.n<2||!s.condition_fingerprint||!Array.isArray(s.runs))return null;
+  const runs=s.runs.filter(r=>r.binding?.case_id===x.binding?.case_id&&r.binding?.environment===x.binding?.environment&&r.binding?.model===x.binding?.model&&r.condition_fingerprint===s.condition_fingerprint&&Number.isFinite(Date.parse(r.actual_started_at))&&r.evidence_refs?.length);
+  runs.sort((a,b)=>Date.parse(b.actual_started_at)-Date.parse(a.actual_started_at));
+  if(!runs.some(r=>key(r.binding)===key(x.binding)))return null;
+  const unique=[],requests=new Set(),sessions=new Set();
+  for(const r of runs){const b=r.binding;if(!b.request_ids?.length||!b.session_ids?.length||b.request_ids.some(i=>requests.has(i))||b.session_ids.some(i=>sessions.has(i)))continue;unique.push(r);b.request_ids.forEach(i=>requests.add(i));b.session_ids.forEach(i=>sessions.add(i));}
+  if(unique.length<s.n)return null;
+  return all(unique.slice(0,s.n).map(r=>{const c=r.checks;return all(['completed','accurate_complete','no_human_intervention','plain_language'].map(k=>check({checks:c},k)).concat([check({checks:c},'unauthorized')===null?null:!check({checks:c},'unauthorized')]));}));
+ });
+ metrics.push(ratio('stability_all',stability,x=>x));
+ const costs=entries.map(x=>{const c=x.data?.cost;return c?.coverage_complete===true&&finite(c.token_cost_usd)&&finite(c.paid_tool_cost_usd)&&c.evidence_refs?.length?c.token_cost_usd+c.paid_tool_cost_usd:null;});
+ const costSummary=indexes=>{const known=indexes.filter(i=>costs[i]!==null),achieved=indexes.filter(i=>entries[i].achieved===true).length,unknown=indexes.filter(i=>entries[i].achieved===null).length;
+  const total=known.length?known.reduce((n,i)=>n+costs[i],0):null;return {denominator:indexes.length,covered:known.length,unavailable:indexes.length-known.length,achieved,unknownAchievement:unknown,total,mean:indexes.length&&known.length===indexes.length&&!unknown&&achieved?total/achieved:null};};
+ const strata=Object.fromEntries(['simple','medium','complex','unclassified'].map(k=>[k,costSummary(entries.map((x,i)=>[x,i]).filter(([x])=>(['simple','medium','complex'].includes(x.data?.difficulty)?x.data.difficulty:'unclassified')===k).map(([,i])=>i))]));
+ metrics.push({id:'achievement_cost',...CORE_DEFINITIONS.achievement_cost,...costSummary(entries.map((_,i)=>i)),strata});
+ const timings=new Map(),missing=new Set();
+ for(const x of entries){for(const rid of x.row.review_observation.requests){const id=[x.row.source_environment||x.row.environment,x.row.model,rid].join(':');
+  const matches=(x.data?.requests||[]).filter(r=>r.request_id===rid&&x.binding?.session_ids?.includes(r.session_id)&&r.evidence_refs?.length);
+  const v=matches.length===1?matches[0]:null,ms=v?Date.parse(v.end_time)-Date.parse(v.start_time):NaN;
+  if(!Number.isFinite(ms)||ms<0){missing.add(id);continue;}if(timings.has(id)&&timings.get(id)!==ms){missing.add(id);timings.delete(id);}else if(!missing.has(id))timings.set(id,ms);
+ }}
+ metrics.push({id:'request_p95',...CORE_DEFINITIONS.request_p95,ms:percentile([...timings.values()],.95),covered:timings.size,unavailable:missing.size,denominator:timings.size+missing.size});
+ return {executed:entries.length,completed:completed.length,completionUnknown:unknownCompletion,excluded:rows.length-entries.length,metrics};
+}

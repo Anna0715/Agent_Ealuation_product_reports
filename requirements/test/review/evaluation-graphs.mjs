@@ -1,0 +1,141 @@
+const dependency=new URL('./evaluation-metrics.mjs',import.meta.url);dependency.search=new URL(import.meta.url).search;
+const {summarize,failingMetric,eligible,observation,GROUPS}=await import(dependency);
+const versionModule=new URL('./report-version.mjs',import.meta.url);versionModule.search=new URL(import.meta.url).search;
+const {mountVersionSwitch}=await import(versionModule);
+const helpModule=new URL('./metric-help.mjs',import.meta.url);helpModule.search=new URL(import.meta.url).search;
+const {metricLabel,installMetricHelp,describeMetricLabels}=await import(helpModule);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=n=>n===null?'未采集':(n*100).toFixed(1)+'%';
+const sec=n=>n===null?'未采集':(n/1000).toFixed(1)+' 秒';
+const count=n=>n===null?'未采集':n.toLocaleString('zh-CN',{maximumFractionDigits:0});
+const usd=n=>n===null?'未采集':'$'+n.toFixed(4);
+export function installEvaluationGraphs({getRows,env,modelReports=null}){
+ const root=document.createElement('section');root.id='agent-evaluation-graphs';root.setAttribute('aria-label','Agent评测指标');
+ installMetricHelp(root);
+ const navigation=document.createElement('nav');navigation.id='agent-evaluation-navigation';navigation.setAttribute('aria-label','测试报告视图');
+ const reveal=()=>{if(!document.documentElement.dataset.agentLeaving&&['pending','failed'].includes(document.documentElement.dataset.agentStartup))document.documentElement.dataset.agentStartup='ready';};
+ const navigate=event=>{
+  const link=event.target.closest('a');
+  if(!link||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||link.target||link.hasAttribute('download'))return;
+  const target=new URL(link.href,location.href);
+  if(target.origin!==location.origin||target.pathname!==location.pathname||target.hash!=='#charts'||location.hash!=='#charts')return;
+  event.preventDefault();history.pushState(history.state,'',target);modelReports?.syncLocation();mount();
+ };
+ navigation.addEventListener('click',navigate);root.addEventListener('click',navigate);
+ window.addEventListener('popstate',()=>{modelReports?.syncLocation();mount();});
+ let signature='',lastSummary=null,renderingModel='';
+ // The Allure locale is stored per browser, so labels such as “图形” and
+ // “Graphs” cannot identify the toolbar button reliably. Find the view
+ // trigger next to the stable overview control and never match menu items.
+ function nativeViewTrigger(){
+  const overview=document.querySelector('[data-testid="overview-link"]');
+  for(let anchor=overview;anchor?.parentElement&&anchor.parentElement!==document.body;anchor=anchor.parentElement){
+   for(const sibling of anchor.parentElement.children){
+    if(sibling===anchor||sibling.contains(overview))continue;
+    const button=sibling.matches('button')?sibling:sibling.querySelector(':scope > button');
+    if(button&&!button.hasAttribute('data-interactive-menu-item')&&button.querySelector('[class*="styles_dropdownIcon__"]'))return button;
+   }
+  }
+  return null;
+ }
+ const link=(key,rows)=>{const n=rows.filter(r=>failingMetric(r,key)).length;
+  const u=new URL(location.href);u.hash='';u.searchParams.delete('view');u.searchParams.delete('resultStatus');u.searchParams.set('metric',key);u.searchParams.set('metricFailures','1');
+  if(modelReports){u.hash='charts';u.searchParams.set('view','cases');u.searchParams.set('models',renderingModel||modelReports.profiles[0]?.id||'');}
+  const keys=key==='performance'?['latency_slo','timeout']:key==='cost'?['cost_budget']:GROUPS.find(g=>g[0]===key)?.[2].map(m=>m[0])||[];
+  const observed=key==='overall'||rows.some(r=>eligible(r)&&keys.some(k=>observation(r,k)));
+  return n?`<a data-metric-failures="${key}" href="${esc(u.pathname+u.search+u.hash)}">查看失败用例 (${n}) ↗</a>`:`<span class="eg-disabled" title="没有已验证属于此指标的失败；不根据失败原因猜测归属">${observed?'查看失败用例 (0)':'失败用例 · 未采集'}</span>`;
+ };
+ const foot=(key,rows,note)=>`<div class="eg-foot"><span>${esc(note)}</span>${link(key,rows)}</div>`;
+ function render(rows,target=root){
+  const s=summarize(rows);lastSummary=s;
+  const metric=m=>`<div class="eg-metric"><span>${metricLabel(m.id,m.label)}<small class="eg-coverage">已核实 ${m.covered}${m.notApplicable?' · 不适用 '+m.notApplicable:''}${m.unavailable?' · 待补证 '+m.unavailable:''}</small></span><b class="${m.rate===null?'eg-missing':''}" data-metric-id="${esc(m.id)}" title="${esc('已核实 '+m.covered+' 条用例，计分单位 '+m.total+'；不适用 '+m.notApplicable+' 条；待补证 '+m.unavailable+' 条')}">${m.notApplicableOnly?'不适用':pct(m.rate)}</b></div>`;
+  const excluded=Object.entries(s.excludedStatuses).map(([key,n])=>(window.AgentTestBrowser?.statusLabel(key)||key)+' '+n).join(' · ');
+  let html=coreMetrics(s.taskMetrics)+`<article class="eg-panel eg-main"><h2>Agent评测结果</h2><p class="eg-sub">${env.toUpperCase()} · ${esc(modelReports?.sectionLabel||'全部业务模块')} · 仅统计已有明确结果的用例</p><div class="eg-overall"><div class="eg-donut" style="--eg-rate:${s.rate===null?0:100*s.rate}%;${s.rate===null?'background:var(--eg-line)':''}" role="img" aria-label="评测通过率 ${s.rate===null?'未采集':pct(s.rate)}"><div><strong>${s.rate===null?'—':pct(s.rate)}</strong><span>评测通过率</span></div></div><div class="eg-counts"><div><span>计入统计</span><b data-metric-total>${s.valid}</b></div><div><span>通过</span><b data-metric-pass>${s.passed}</b></div><div><span>失败 / 待修复</span><b data-metric-fail>${s.failed}</b></div></div></div>${foot('overall',rows,'已排除 '+s.excluded+' 条'+(excluded?'：'+excluded:''))}</article>`;
+  for(const group of s.groups){const covered=group.metrics.filter(m=>m.rate!==null).length;
+   const complete=s.valid>0&&group.metrics.every(m=>m.unavailable===0),allNA=group.metrics.every(m=>m.notApplicableOnly);
+   const badge=allNA?'均不适用':complete?'采集完整':covered?'部分采集 '+covered+'/'+group.metrics.length:'未采集';
+   html+=`<article class="eg-panel" data-metric-group="${group.key}"><h2>${group.title}<span class="eg-badge">${badge}</span></h2><div class="eg-values ${group.key==='quality'?'eg-quality':''}">${group.metrics.map(metric).join('')}</div>${foot(group.key,rows,'仅使用独立证据；总通过率不代替子指标')}</article>`;
+  }
+  const timeoutRows=rows.filter(eligible).filter(r=>observation(r,'timeout'));
+  const timeout=timeoutRows.length?timeoutRows.filter(r=>observation(r,'timeout').status==='fail').length/timeoutRows.length:null;
+  html+=`<article class="eg-panel"><h2>响应性能<span class="eg-badge">${s.latency.covered?'部分已采集':'未采集'}</span></h2><div class="eg-kpis"><span>平均完整耗时<b>${sec(s.latency.mean)}</b></span><span>P50 完整耗时<b>${sec(s.latency.p50)}</b></span><span>P95 完整耗时<b>${sec(s.latency.p95)}</b></span></div>${histogram(s.latency.bins)}<div class="eg-values">${value('平均首字延迟',sec(s.resources.ttft_ms.mean))}${value('超时率',pct(timeout))}</div>${foot('performance',rows,'耗时样本 '+s.latency.covered+'；P50/P95 按最近秩计算')}</article>`;
+  html+=`<article class="eg-panel"><h2>调用成本<span class="eg-badge">${s.resources.cost_usd.covered?'部分已采集':'未采集'}</span></h2><div class="eg-values">${value('输入 Token 总计',count(s.resources.input_tokens.total))}${value('输出 Token 总计',count(s.resources.output_tokens.total))}${value('平均单次用例成本',usd(s.resources.cost_usd.mean))}${value('每成功任务成本（旧口径）',usd(s.resources.per_success_usd))}</div>${foot('cost',rows,'费用样本 '+s.resources.cost_usd.covered+'；完整费用覆盖才计算每成功任务成本（旧口径）')}</article>`;
+  const listURL=new URL(location.href);listURL.hash='';listURL.searchParams.set('view','cases');for(const k of ['metric','metricFailures','resultStatus'])listURL.searchParams.delete(k);
+  if(modelReports){listURL.hash='charts';listURL.searchParams.set('models',renderingModel||modelReports.profiles[0]?.id||'');}
+  html+=`<p class="eg-note">核心指标按真实任务和请求统计：已发问的待复核任务仍在执行分母中；缺证单列。准确、幻觉及召回等以已完成任务为分母。下方评测通过率及事实条目明细保留各自口径，不能互相替代。<a href="${esc(listURL.pathname+listURL.search+listURL.hash)}">查看全部用例 ↗</a></p>`;
+  target.innerHTML=describeMetricLabels(html);
+ }
+ function mount(){
+  // Retire the native view dropdown while keeping the surrounding Allure toolbar.
+  const nativeMenu=nativeViewTrigger();
+  if(nativeMenu){
+   nativeMenu.dataset.agentNativeViewMenu='';
+   nativeMenu.hidden=true;
+   nativeMenu.style.setProperty('display','none','important');
+   if(navigation.nextElementSibling!==nativeMenu)nativeMenu.before(navigation);
+  }
+  modelReports?.mount(navigation);
+  if(location.hash==='#timeline'){location.replace(location.pathname+location.search+'#charts');return;}
+  const active=location.hash==='#charts';document.body.classList.toggle('agent-evaluation-charts',active);
+  const reportURL=new URL(location.href);reportURL.hash='';reportURL.searchParams.set('view','cases');
+  if(modelReports){reportURL.hash='charts';reportURL.searchParams.set('models',modelReports.key);}
+  const metricsURL=new URL(location.href);metricsURL.hash='charts';metricsURL.searchParams.delete('view');metricsURL.searchParams.delete('metric');metricsURL.searchParams.delete('metricFailures');metricsURL.searchParams.delete('resultStatus');
+  if(modelReports)metricsURL.searchParams.set('models',modelReports.key);
+  const showingReport=modelReports?modelReports.isReport:!active;
+  const links=(modelReports?.multi||modelReports?.unavailable?'':`<a data-evaluation-view="report" href="${esc(reportURL.pathname+reportURL.search+reportURL.hash)}"${showingReport?' aria-current="page"':''}>测试报告</a>`)+`<a data-evaluation-view="metrics" href="${esc(metricsURL.pathname+metricsURL.search+metricsURL.hash)}"${!showingReport?' aria-current="page"':''}>评测指标</a>`;
+  if(navigation.dataset.markup!==links){navigation.innerHTML=links;navigation.dataset.markup=links;}
+  mountVersionSwitch(navigation);
+  if(!active){root.remove();modelReports?.detachReport();document.body.classList.remove('agent-model-report');return;}
+  const native=document.querySelector('[class*="styles_grid__"]');
+  if(!native)return;
+  native.dataset.agentNativeCharts='';
+  const container=native.parentElement;
+  document.body.classList.toggle('agent-model-report',!!modelReports?.isReport);
+  if(modelReports?.unavailable){root.innerHTML='<p class="eg-note">当前环境没有所选模型的真实评测报告，请在顶部选择已有报告的模型。</p>';if(root.parentElement!==container)native.before(root);reveal();return;}
+  if(modelReports?.isReport){root.remove();modelReports.renderReport(container);reveal();return;}
+  modelReports?.detachReport();
+  if(modelReports){
+   const profiles=modelReports.profiles;
+   const populations=profiles.map(p=>({profile:p,rows:modelReports.rows(p.id)}));
+   const next=JSON.stringify([modelReports.key,populations.map(v=>v.rows.map(r=>[r.case_id,r.current_status||r.status,r.current_reason,r.latency_ms,r.evaluation_metrics]))]);
+   if(next!==signature||!root.children.length){signature=next;root.replaceChildren();root.classList.toggle('eg-comparison',modelReports.multi);root.style.setProperty('--eg-model-columns',profiles.length);
+    const summaries={};
+    if(modelReports.multi){const sets=populations.map(v=>new Set(v.rows.filter(eligible).map(r=>r.case_id)));const common=[...sets[0]].filter(id=>sets.every(set=>set.has(id))).length;const note=document.createElement('p');note.className='eg-note eg-comparison-scope';note.textContent='每列按该模型的最新累计结果独立统计；各列样本范围可能不同，共同有效用例 '+common+' 条。';root.append(note);}
+    for(const {profile,rows}of populations){
+     const column=document.createElement('section');column.className='eg-model-column';column.dataset.model=profile.id;
+     column.innerHTML=`<header class="eg-model-heading"><strong>${esc(profile.label)}</strong><span>版本：${esc(profile.latest_version||'未采集')}</span><span>最新执行：${profile.latest_execution_at?esc(window.AgentTestBrowser.time(profile.latest_execution_at)):'实际执行时间未采集'}</span></header>`;
+     const chartset=document.createElement('div');chartset.className='eg-model-chartset';renderingModel=profile.id;render(rows,chartset);summaries[profile.id]=lastSummary;column.append(chartset);root.append(column);
+    }
+    lastSummary={models:summaries};renderingModel='';
+   }
+   if(root.parentElement!==container)native.before(root);reveal();return;
+  }
+  const rows=getRows(),next=JSON.stringify(rows.map(r=>[r.case_id,r.current_status||r.status,r.latency_ms,r.evaluation_metrics]));
+  if(next!==signature){signature=next;render(rows);}
+  if(root.parentElement!==container)native.before(root);reveal();
+ }
+ return {mount,get summary(){return lastSummary},root};
+}
+function value(label,text){return `<div class="eg-metric"><span>${label}</span><b class="${text==='未采集'?'eg-missing':''}">${text}</b></div>`;}
+function histogram(counts){
+ const max=Math.max(1,...counts),labels=['<30','30–60','60–120','120–300','≥300'];
+ if(!counts.some(Boolean))return '<p class="eg-sub">没有可核验的完整耗时记录。</p>';
+ return `<svg class="eg-histogram" viewBox="0 0 580 180" role="img" aria-label="完整回答耗时分布；横轴耗时秒，纵轴用例数"><text x="4" y="13">用例数</text>${[0,.5,1].map(f=>`<line x1="45" x2="565" y1="${140-f*105}" y2="${140-f*105}"/><text x="37" y="${144-f*105}" text-anchor="end">${Math.round(max*f)}</text>`).join('')}${counts.map((n,i)=>{const x=67+i*102,h=n/max*105;return `<rect x="${x}" y="${140-h}" width="46" height="${h}" rx="5"/><text x="${x+23}" y="${133-h}" text-anchor="middle">${n}</text><text x="${x+23}" y="158" text-anchor="middle">${labels[i]}</text>`;}).join('')}<text x="565" y="177" text-anchor="end">完整耗时（秒）</text></svg>`;
+}
+
+function coreMetrics(summary){
+ const order=['achievement','completion','task_accuracy','task_hallucination','recall_incomplete','tool_recall','readability','task_unauthorized','stability_all','achievement_cost','request_p95'];
+ const lookup=new Map(summary.metrics.map(m=>[m.id,m]));
+ const cards=order.map(id=>{
+  const m=lookup.get(id);let text=pct(m.rate??null),note=`已确认 ${m.covered} / ${m.denominator}`;
+  if(id==='readability'){text=m.mean===null?'未采集':m.mean.toFixed(2)+' / 5分';note+=` · 人工抽查 ${m.manualCoverage===null?'未采集':pct(m.manualCoverage)}${m.manualSampleMet?'（已达10%）':'（未达10%）'}`;}
+  if(id==='achievement_cost'){text=usd(m.mean);note=`费用完整 ${m.covered} / ${m.denominator} · 已确认达标 ${m.achieved}`;}
+  if(id==='request_p95'){text=sec(m.ms);note=`已采集 ${m.covered} / ${m.denominator} 个请求`;}
+  if(m.unavailable)note+=' · 待补证 '+m.unavailable;
+  if(m.completionUnknown)note+=' · 完成状态待确认 '+m.completionUnknown;
+  if(m.rate===null&&m.lower!==null&&m.lower!==undefined)note+=' · 已确认范围 '+pct(m.lower)+'–'+pct(m.upper);
+  const strata=id==='achievement_cost'?'<div class="eg-cost-strata">'+Object.entries(m.strata).map(([k,v])=>esc({simple:'简单',medium:'中等',complex:'复杂',unclassified:'难度未标记'}[k])+': '+usd(v.mean)+'（费用完整 '+v.covered+'/'+v.denominator+'）').join(' · ')+'</div>':'';
+  return `<div class="eg-core-card" data-core-metric="${id}"><div class="eg-metric"><span>${metricLabel(id,m.name)}</span><b data-core-value="${id}">${esc(text)}</b></div><small class="eg-coverage">${esc(note)}</small>${strata}</div>`;
+ }).join('');
+ return `<article class="eg-panel eg-core-panel"><h2>核心产品评测指标</h2><p class="eg-sub">真实执行 ${summary.executed} 个任务 · 已确认完成 ${summary.completed} 个 · 完成状态待确认 ${summary.completionUnknown} 个；任务级指标不使用事实条目数替代。</p><div class="eg-core-values">${cards}</div></article>`;
+}

@@ -1,0 +1,33 @@
+/* status-controls:start */
+.report-status-summary{min-width:0;max-width:100%;box-sizing:border-box;--report-status-fill:#f5f2ff;--report-status-hover:#ede6ff;--report-status-active:#ded2ff;--report-status-selected:#e7ddff;--report-status-border:#dcd2f0}
+.report-status-summary{display:grid;grid-template-columns:repeat(var(--report-status-columns,3),minmax(0,1fr));grid-auto-rows:1fr;gap:8px;width:100%;margin:12px 0;align-items:stretch;flex:0 0 100%}
+.report-status-summary button{font:inherit;color:var(--color-text-primary,#293241);background:var(--report-status-fill);border:1px solid var(--report-status-border);border-radius:9px;cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 11px;white-space:nowrap;box-shadow:0 1px 2px #36216412;transition:background-color .12s ease,border-color .12s ease,box-shadow .12s ease}
+.report-status-summary button{flex-direction:column;gap:5px;align-items:flex-start;justify-content:space-between;min-width:0;min-height:60px;padding:8px 10px;white-space:normal;overflow-wrap:anywhere;text-align:left;box-sizing:border-box;line-height:1.35}
+.report-status-summary b{font-size:18px}
+.report-status-summary button span{min-width:0;max-width:100%}
+[data-report-status-metadata]{min-width:0;max-width:100%}
+[data-report-status-metadata]>:not([data-report-status-aggregate]){min-width:0;max-width:100%;flex-wrap:wrap}
+.report-status-summary button:hover{background:var(--report-status-hover);border-color:#ab90e7;box-shadow:0 2px 6px #36216420}
+.report-status-summary button[aria-pressed=true]{border-color:#8053e3;background:var(--report-status-selected);box-shadow:inset 0 0 0 1px #8053e3}
+.report-status-summary button:active{background:var(--report-status-active);box-shadow:inset 0 1px 3px #36216425}
+.report-status-summary button:focus-visible{outline:2px solid #8053e3;outline-offset:2px}
+[data-theme=dark] .report-status-summary{--report-status-fill:#29233d;--report-status-hover:#382c50;--report-status-active:#4a3568;--report-status-selected:#41305e;--report-status-border:#594875}
+[data-theme=dark] .report-status-summary [data-report-status=fail] b{color:#ff8d9e}[data-theme=dark] .report-status-summary [data-report-status=pass] b{color:#82e0a2}[data-theme=dark] .report-status-summary [data-report-status=pending_fix] b,[data-theme=dark] .report-status-summary [data-report-status=blocked] b,[data-theme=dark] .report-status-summary [data-report-status=broken] b{color:#f3bd75}
+@media(prefers-reduced-motion:reduce){.report-status-summary button{transition:none}}
+[data-report-status=fail] b{color:#d93243}[data-report-status=pass] b{color:#21874a}[data-report-status=pending_fix] b,[data-report-status=blocked] b,[data-report-status=broken] b{color:#b56c00}
+[data-report-status-aggregate]{display:none!important}
+.report-status-filters{display:flex;flex-wrap:wrap;align-items:center;gap:3px;max-width:100%;width:fit-content;box-sizing:border-box;margin:10px 0;background:var(--color-bg-secondary,#f1f5f8);border-radius:9px;padding:3px}
+.report-status-filters button{display:inline-flex;align-items:center;gap:5px;max-width:100%;font:inherit;font-size:13px;line-height:1.4;color:var(--color-text-primary,#293241);border:1px solid transparent;border-radius:6px;background:transparent;padding:3px 7px;cursor:pointer;white-space:normal;overflow-wrap:anywhere}
+.report-status-filters button:hover{background:var(--color-bg-primary,#fff);border-color:#dcd2f0}.report-status-filters button[aria-pressed=true]{background:var(--color-bg-primary,#fff);border-color:#d4dced;box-shadow:0 1px 2px #36216412}
+.report-status-filters button:focus-visible{outline:2px solid #8053e3;outline-offset:2px}
+.report-status-filters b{font-size:12px;line-height:1.3;border-radius:10px;min-width:18px;box-sizing:border-box;padding:0 5px;background:#dfe6ec;color:#293241;text-align:center}
+.report-status-filters [data-report-status=fail] b{background:#ff4040;color:#fff}.report-status-filters [data-report-status=pass] b{background:#29c965;color:#123b22}.report-status-filters [data-report-status=skip] b{background:#aebfd6;color:#172b42}
+[data-theme=dark] .report-status-filters{background:#29233d}[data-theme=dark] .report-status-filters button{color:#f1edf7}[data-theme=dark] .report-status-filters button:hover,[data-theme=dark] .report-status-filters button[aria-pressed=true]{background:#41305e;border-color:#8053e3}
+/* report-branding:start */
+/* Hide the native Allure attribution, including its logo and empty wrapper. */
+a[href="https://allurereport.org"],
+a[href="https://allurereport.org/"]{display:none!important}
+div:has(>a[href="https://allurereport.org"]:only-child),
+div:has(>a[href="https://allurereport.org/"]:only-child){display:none!important}
+/* report-branding:end */
+/* status-controls:end */
