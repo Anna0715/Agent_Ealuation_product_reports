@@ -74,7 +74,7 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
    browser=new api.ResultBrowser({root:browserRoot,controls,readabilityScore,groupBy:r=>[r.requirement||r.module||'业务用例',r.suite||'用例'],
     detail:(row,tab,slot)=>{
      if(tab==='overview'){
-      slot.innerHTML=`<section class="rb-meta-block"><h3>执行信息</h3>${api.executionFields(row,[['模型',row.model],['版本',row.prompt_version||'未采集'],['实际执行时间',api.time(row.executed_at)],['来源报告',row.source.id]])}</section><section class="rb-description"><h3>当前结论</h3><p>${esc(row.current_reason||row.reason)}</p></section>`;
+      slot.innerHTML=`<section class="rb-meta-block"><h3>执行信息</h3>${api.executionFields(row,[['模型',row.model],['版本',row.prompt_version||'未采集'],['实际执行时间',api.time(row.executed_at)],['来源报告',row.source.id]])}</section><section class="rb-description rb-conclusion"><h3>当前结论</h3><p>${esc(row.current_reason||row.reason)}</p></section>`;
       const f=document.createElement('iframe');f.className='rb-evidence-frame';f.title=row.case_id+' 完整执行证据';const evidenceURL=new URL(row.evidence_url,location.href);if(row.evidence_digest)evidenceURL.searchParams.set('evidence',row.evidence_digest);f.src=evidenceURL.href;f.referrerPolicy='no-referrer';slot.append(f);
      }else if(tab==='history')slot.innerHTML='<p class="rb-note">原执行和人工审计保留在本次来源报告，模型切换不创建新执行。</p><a href="'+esc(row.source_case_url)+'">查看原报告与复核审计</a>';
      else slot.innerHTML='<p class="rb-note">完整回答、请求响应、Trace和附件保留在概览中的原始执行证据。</p>';
