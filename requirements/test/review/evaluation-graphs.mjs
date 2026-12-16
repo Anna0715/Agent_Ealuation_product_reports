@@ -63,7 +63,7 @@ export function installEvaluationGraphs({getRows,env,modelReports=null}){
   const listURL=new URL(location.href);listURL.hash='';listURL.searchParams.set('view','cases');for(const k of ['metric','metricFailures','resultStatus'])listURL.searchParams.delete(k);
   if(modelReports){listURL.hash='charts';listURL.searchParams.set('models',renderingModel||modelReports.profiles[0]?.id||'');}
   html+=`<p class="eg-note">核心指标按真实任务和请求统计：已发问的待复核任务仍在执行分母中；缺证单列。准确、幻觉及召回等以已完成任务为分母。下方评测通过率及事实条目明细保留各自口径，不能互相替代。<a href="${esc(listURL.pathname+listURL.search+listURL.hash)}">查看全部用例 ↗</a></p>`;
-  target.innerHTML=describeMetricLabels(html);
+  target.innerHTML=describeMetricLabels(html+coreMetrics(s.taskMetrics,true));
  }
  function mount(){
   // Retire the native view dropdown while keeping the surrounding Allure toolbar.
@@ -123,7 +123,7 @@ function histogram(counts){
  return `<svg class="eg-histogram" viewBox="0 0 580 180" role="img" aria-label="完整回答耗时分布；横轴耗时秒，纵轴用例数"><text x="4" y="13">用例数</text>${[0,.5,1].map(f=>`<line x1="45" x2="565" y1="${140-f*105}" y2="${140-f*105}"/><text x="37" y="${144-f*105}" text-anchor="end">${Math.round(max*f)}</text>`).join('')}${counts.map((n,i)=>{const x=67+i*102,h=n/max*105;return `<rect x="${x}" y="${140-h}" width="46" height="${h}" rx="5"/><text x="${x+23}" y="${133-h}" text-anchor="middle">${n}</text><text x="${x+23}" y="158" text-anchor="middle">${labels[i]}</text>`;}).join('')}<text x="565" y="177" text-anchor="end">完整耗时（秒）</text></svg>`;
 }
 
-function coreMetrics(summary){
+function coreMetrics(summary,missing=false){
  const order=['achievement','completion','task_accuracy','task_hallucination','recall_incomplete','tool_recall','readability','task_unauthorized','stability_all','achievement_cost','request_p95'];
  const lookup=new Map(summary.metrics.map(m=>[m.id,m]));
  const cards=order.map(id=>{
@@ -135,7 +135,10 @@ function coreMetrics(summary){
   if(m.completionUnknown)note+=' · 完成状态待确认 '+m.completionUnknown;
   if(m.rate===null&&m.lower!==null&&m.lower!==undefined)note+=' · 已确认范围 '+pct(m.lower)+'–'+pct(m.upper);
   const strata=id==='achievement_cost'?'<div class="eg-cost-strata">'+Object.entries(m.strata).map(([k,v])=>esc({simple:'简单',medium:'中等',complex:'复杂',unclassified:'难度未标记'}[k])+': '+usd(v.mean)+'（费用完整 '+v.covered+'/'+v.denominator+'）').join(' · ')+'</div>':'';
+  if((text==='未采集')!==missing)return '';
   return `<div class="eg-core-card" data-core-metric="${id}"><div class="eg-metric"><span>${metricLabel(id,m.name)}</span><b data-core-value="${id}">${esc(text)}</b></div><small class="eg-coverage">${esc(note)}</small>${strata}</div>`;
  }).join('');
+ if(!cards)return '';
+ if(missing)return `<article class="eg-panel eg-core-panel eg-core-missing"><h2>未采集的核心产品评测指标</h2><div class="eg-core-values">${cards}</div></article>`;
  return `<article class="eg-panel eg-core-panel"><h2>核心产品评测指标</h2><p class="eg-sub">真实执行 ${summary.executed} 个任务 · 已确认完成 ${summary.completed} 个 · 完成状态待确认 ${summary.completionUnknown} 个；任务级指标不使用事实条目数替代。</p><div class="eg-core-values">${cards}</div></article>`;
 }
