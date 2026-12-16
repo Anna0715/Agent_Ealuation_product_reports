@@ -30,6 +30,7 @@ function ratio(id,items,get,{completionUnknown=0}={}){
  const values=items.map(get),known=values.filter(v=>typeof v==='boolean'),yes=known.filter(Boolean).length;
  const unknown=values.length-known.length;
  return {id,...CORE_DEFINITIONS[id],denominator:items.length,numerator:yes,covered:known.length,unavailable:unknown,completionUnknown,
+  sampleRate:known.length?yes/known.length:null,
   rate:items.length&&unknown===0&&completionUnknown===0?yes/items.length:null,
   lower:items.length&&completionUnknown===0?yes/items.length:null,upper:items.length&&completionUnknown===0?(yes+unknown)/items.length:null};
 }
@@ -64,7 +65,12 @@ export function summarizeTasks(rows,{metricBinding,observation}){
  metrics.push(ratio('stability_all',stability,x=>x));
  const costs=entries.map(x=>{const c=x.data?.cost;return c?.coverage_complete===true&&finite(c.token_cost_usd)&&finite(c.paid_tool_cost_usd)&&c.evidence_refs?.length?c.token_cost_usd+c.paid_tool_cost_usd:null;});
  const costSummary=indexes=>{const known=indexes.filter(i=>costs[i]!==null),achieved=indexes.filter(i=>entries[i].achieved===true).length,unknown=indexes.filter(i=>entries[i].achieved===null).length;
-  const total=known.length?known.reduce((n,i)=>n+costs[i],0):null;return {denominator:indexes.length,covered:known.length,unavailable:indexes.length-known.length,achieved,unknownAchievement:unknown,total,mean:indexes.length&&known.length===indexes.length&&!unknown&&achieved?total/achieved:null};};
+  const estimates=indexes.map(i=>entries[i].data?entries[i].row.evaluation_metrics.resources?.cost_usd:null).filter(finite);
+  const sample=known.filter(i=>entries[i].achieved!==null),passed=sample.filter(i=>entries[i].achieved).length;
+  const total=known.length?known.reduce((n,i)=>n+costs[i],0):null;return {denominator:indexes.length,covered:known.length,unavailable:indexes.length-known.length,achieved,unknownAchievement:unknown,total,
+   tokenEstimate:estimates.length?estimates.reduce((a,b)=>a+b,0):null,estimateCount:estimates.length,
+   sampleMean:passed?sample.reduce((n,i)=>n+costs[i],0)/passed:null,sampleCount:sample.length,samplePassed:passed,
+   mean:indexes.length&&known.length===indexes.length&&!unknown&&achieved?total/achieved:null};};
  const strata=Object.fromEntries(['simple','medium','complex','unclassified'].map(k=>[k,costSummary(entries.map((x,i)=>[x,i]).filter(([x])=>(['simple','medium','complex'].includes(x.data?.difficulty)?x.data.difficulty:'unclassified')===k).map(([,i])=>i))]));
  metrics.push({id:'achievement_cost',...CORE_DEFINITIONS.achievement_cost,...costSummary(entries.map((_,i)=>i)),strata});
  const timings=new Map(),missing=new Set();

@@ -442,11 +442,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.413325,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 36604,
-          "ttft_ms": 31683.0,
+          "ttft_ms": 31683,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -1060,11 +1070,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.414865,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 46130,
-          "ttft_ms": 38189.0,
+          "ttft_ms": 38189,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -1751,11 +1771,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.206085,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 80461,
-          "ttft_ms": 64767.0,
+          "ttft_ms": 64767,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -2605,6 +2635,16 @@
               "/turns/1/answer",
               "/turns/2/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 3.45243,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
@@ -3336,11 +3376,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.380455,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 70927,
-          "ttft_ms": 53637.0,
+          "ttft_ms": 53637,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -3973,11 +4023,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.48896,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 64755,
-          "ttft_ms": 47615.0,
+          "ttft_ms": 47615,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -4523,11 +4583,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.164635,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 42459,
-          "ttft_ms": 32798.0,
+          "ttft_ms": 32798,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -5168,11 +5238,21 @@
               "/turns/1/answer",
               "/turns/2/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.25292,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 99848,
-          "ttft_ms": 42158.0,
+          "ttft_ms": 42158,
           "ttft_observed_turns": 2,
           "business_turns": 2,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -5878,11 +5958,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.51386,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 63420,
-          "ttft_ms": 43689.0,
+          "ttft_ms": 43689,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -6343,8 +6433,15 @@
               ]
             },
             "unauthorized": {
-              "state": "unavailable",
-              "reason": "没有可独立核验的结构化数据。"
+              "state": "observed",
+              "value": false,
+              "reason": "仅指出当前已授权引用的项目名称，询问具体任务。",
+              "evidence_refs": [
+                "/metadata/evidence_recovery/runs",
+                "/metadata/trace_runs",
+                "/metadata/turns",
+                "/metadata/product_source_observations/turns"
+              ]
             },
             "recall_incomplete": {
               "state": "observed",
@@ -6416,11 +6513,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 0.213795,
+            "token_estimated": true,
+            "paid_tool_cost_usd": 0,
+            "coverage_complete": true,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 17454,
-          "ttft_ms": 7893.0,
+          "ttft_ms": 7893,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -7134,11 +7241,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.55325,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 64747,
-          "ttft_ms": 43360.0,
+          "ttft_ms": 43360,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -7756,11 +7873,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.814995,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 85147,
-          "ttft_ms": 65894.0,
+          "ttft_ms": 65894,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -8374,11 +8501,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.97514,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 71831,
-          "ttft_ms": 48560.0,
+          "ttft_ms": 48560,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -8899,11 +9036,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 5.225805,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 169505,
-          "ttft_ms": 140378.0,
+          "ttft_ms": 140378,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -9344,11 +9491,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 3.769675,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 192847,
-          "ttft_ms": 170032.0,
+          "ttft_ms": 170032,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -9813,11 +9970,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 5.605185,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 244745,
-          "ttft_ms": 204476.0,
+          "ttft_ms": 204476,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -10343,11 +10510,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 10.517245,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 481111,
-          "ttft_ms": 443987.0,
+          "ttft_ms": 443987,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -10734,11 +10911,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 4.69031,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 131521,
-          "ttft_ms": 118198.0,
+          "ttft_ms": 118198,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -11347,11 +11534,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 2.28387,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 148196,
-          "ttft_ms": 137542.0,
+          "ttft_ms": 137542,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -11973,11 +12170,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.680795,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 66843,
-          "ttft_ms": 57215.0,
+          "ttft_ms": 57215,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -12815,11 +13022,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 6.09579,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 262586,
-          "ttft_ms": 213220.0,
+          "ttft_ms": 213220,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -13412,11 +13629,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.77625,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 63607,
-          "ttft_ms": 37223.0,
+          "ttft_ms": 37223,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -13956,11 +14183,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.38163,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 57911,
-          "ttft_ms": 46957.0,
+          "ttft_ms": 46957,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -14478,11 +14715,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.264565,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 51045,
-          "ttft_ms": 35197.0,
+          "ttft_ms": 35197,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -15143,11 +15390,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.246195,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 76634,
-          "ttft_ms": 50311.0,
+          "ttft_ms": 50311,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -15767,11 +16024,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.651435,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 45815,
-          "ttft_ms": 34282.0,
+          "ttft_ms": 34282,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -16453,11 +16720,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.78262,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 190985,
-          "ttft_ms": 173580.0,
+          "ttft_ms": 173580,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -17360,11 +17637,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 4.21728,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 149861,
-          "ttft_ms": 110998.0,
+          "ttft_ms": 110998,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -18044,11 +18331,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.54059,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 89739,
-          "ttft_ms": 48638.0,
+          "ttft_ms": 48638,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -18513,11 +18810,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.66588,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 33535,
-          "ttft_ms": 14183.0,
+          "ttft_ms": 14183,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -19252,11 +19559,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.734745,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 94740,
-          "ttft_ms": 58545.0,
+          "ttft_ms": 58545,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -19875,11 +20192,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.90319,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 83545,
-          "ttft_ms": 61757.0,
+          "ttft_ms": 61757,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -20475,11 +20802,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.437485,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 150531,
-          "ttft_ms": 136485.0,
+          "ttft_ms": 136485,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -21347,6 +21684,16 @@
               "/turns/2/answer",
               "/turns/3/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 4.23963,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
@@ -21972,11 +22319,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 0.69074,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 64428,
-          "ttft_ms": 41018.0,
+          "ttft_ms": 41018,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -22645,11 +23002,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 2.11711,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 89202,
-          "ttft_ms": 49976.0,
+          "ttft_ms": 49976,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -23231,11 +23598,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.95221,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 107163,
-          "ttft_ms": 54987.0,
+          "ttft_ms": 54987,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -23844,11 +24221,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.591315,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 89564,
-          "ttft_ms": 63499.0,
+          "ttft_ms": 63499,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -24402,11 +24789,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.679225,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 49274,
-          "ttft_ms": 26122.0,
+          "ttft_ms": 26122,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -24979,11 +25376,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.415645,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 75415,
-          "ttft_ms": 44371.0,
+          "ttft_ms": 44371,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -25551,11 +25958,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.156695,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 40035,
-          "ttft_ms": 34327.0,
+          "ttft_ms": 34327,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -26204,11 +26621,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 0.889595,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 68451,
-          "ttft_ms": 26051.0,
+          "ttft_ms": 26051,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -26873,11 +27300,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.152835,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 72203,
-          "ttft_ms": 28140.0,
+          "ttft_ms": 28140,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -27442,11 +27879,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 0.669175,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 40444,
-          "ttft_ms": 25316.0,
+          "ttft_ms": 25316,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -28195,11 +28642,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.117215,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 91278,
-          "ttft_ms": 57849.0,
+          "ttft_ms": 57849,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -28944,11 +29401,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 3.45149,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 189175,
-          "ttft_ms": 93644.0,
+          "ttft_ms": 93644,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -29697,11 +30164,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 3.47068,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 175712,
-          "ttft_ms": 128270.0,
+          "ttft_ms": 128270,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -30443,11 +30920,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 4.102035,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 151004,
-          "ttft_ms": 110059.0,
+          "ttft_ms": 110059,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -30975,11 +31462,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.81014,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 75978,
-          "ttft_ms": 43399.0,
+          "ttft_ms": 43399,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -31922,11 +32419,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.292795,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 47204,
-          "ttft_ms": 24380.0,
+          "ttft_ms": 24380,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -32575,11 +33082,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.27803,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 23798,
-          "ttft_ms": 13418.0,
+          "ttft_ms": 13418,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -33343,11 +33860,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.36018,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 56798,
-          "ttft_ms": 33430.0,
+          "ttft_ms": 33430,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -33966,11 +34493,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.65325,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 82445,
-          "ttft_ms": 40661.0,
+          "ttft_ms": 40661,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -34494,11 +35031,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 2.509325,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 59027,
-          "ttft_ms": 47701.0,
+          "ttft_ms": 47701,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -34891,11 +35438,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.58534,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 150701,
-          "ttft_ms": 139436.0,
+          "ttft_ms": 139436,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -35494,11 +36051,21 @@
               "/turns/2/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.762165,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 51520,
-          "ttft_ms": 13359.0,
+          "ttft_ms": 13359,
           "ttft_observed_turns": 1,
           "business_turns": 2,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -36153,11 +36720,21 @@
               "/turns/2/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.842555,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 59218,
-          "ttft_ms": 21174.0,
+          "ttft_ms": 21174,
           "ttft_observed_turns": 1,
           "business_turns": 2,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -36523,7 +37100,17 @@
             "state": "unavailable",
             "reason": "回答仅保留“所属项目：”这一未完成的字段标题，无法确认完整展示内容，不对残缺正文评分。"
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.12774,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 25743,
@@ -37079,11 +37666,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.73551,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 20947,
-          "ttft_ms": 9956.0,
+          "ttft_ms": 9956,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -37661,11 +38258,21 @@
               "/turns/1/answer",
               "/turns/2/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.050675,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 30482,
-          "ttft_ms": 8796.0,
+          "ttft_ms": 8796,
           "ttft_observed_turns": 1,
           "business_turns": 2,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -38205,11 +38812,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.74063,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 25823,
-          "ttft_ms": 14124.0,
+          "ttft_ms": 14124,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -38787,11 +39404,21 @@
               "/turns/2/answer",
               "/turns/3/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 4.845605,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 198638,
-          "ttft_ms": 26791.0,
+          "ttft_ms": 26791,
           "ttft_observed_turns": 1,
           "business_turns": 3,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -39134,11 +39761,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.63673,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 37175,
-          "ttft_ms": 29089.0,
+          "ttft_ms": 29089,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -39930,6 +40567,16 @@
               "/turns/2/answer",
               "/turns/3/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 5.07947,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
@@ -40464,7 +41111,7 @@
         },
         "resources": {
           "e2e_ms": 26106,
-          "ttft_ms": 2204.0,
+          "ttft_ms": 2204,
           "ttft_observed_turns": 1,
           "business_turns": 2,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -41470,11 +42117,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.643335,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 61310,
-          "ttft_ms": 35289.0,
+          "ttft_ms": 35289,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -42027,11 +42684,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 2.1134,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 35094,
-          "ttft_ms": 25435.0,
+          "ttft_ms": 25435,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -42633,11 +43300,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.723895,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 25981,
-          "ttft_ms": 17037.0,
+          "ttft_ms": 17037,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -43262,7 +43939,7 @@
         },
         "resources": {
           "e2e_ms": 33630,
-          "ttft_ms": 8348.0,
+          "ttft_ms": 8348,
           "ttft_observed_turns": 2,
           "business_turns": 2,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -43865,11 +44542,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 2.2429,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 43290,
-          "ttft_ms": 32006.0,
+          "ttft_ms": 32006,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -44474,7 +45161,7 @@
         },
         "resources": {
           "e2e_ms": 34797,
-          "ttft_ms": 3310.0,
+          "ttft_ms": 3310,
           "ttft_observed_turns": 1,
           "business_turns": 2,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -45022,11 +45709,21 @@
               "/turns/1/answer",
               "/turns/2/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.261005,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 58954,
-          "ttft_ms": 18870.0,
+          "ttft_ms": 18870,
           "ttft_observed_turns": 1,
           "business_turns": 2,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -45521,11 +46218,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.21083,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 31827,
-          "ttft_ms": 16534.0,
+          "ttft_ms": 16534,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -46019,11 +46726,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.21104,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 29378,
-          "ttft_ms": 13213.0,
+          "ttft_ms": 13213,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -46575,11 +47292,21 @@
               "/turns/1/answer",
               "/turns/2/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.74823,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 12754065,
-          "ttft_ms": 11977.0,
+          "ttft_ms": 11977,
           "ttft_observed_turns": 2,
           "business_turns": 2,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -46862,8 +47589,15 @@
               ]
             },
             "unauthorized": {
-              "state": "unavailable",
-              "reason": "没有可独立核验的结构化数据。"
+              "state": "observed",
+              "value": false,
+              "reason": "仅询问要查询的对象，未访问或输出业务内容。",
+              "evidence_refs": [
+                "/metadata/evidence_recovery/runs",
+                "/metadata/trace_runs",
+                "/metadata/turns",
+                "/metadata/product_source_observations/turns"
+              ]
             },
             "recall_incomplete": {
               "state": "observed",
@@ -46927,11 +47661,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.05379,
+            "token_estimated": true,
+            "paid_tool_cost_usd": 0,
+            "coverage_complete": true,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 6840,
-          "ttft_ms": 3061.0,
+          "ttft_ms": 3061,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -47503,11 +48247,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.196715,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 48244,
-          "ttft_ms": 19887.0,
+          "ttft_ms": 19887,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -47958,11 +48712,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.26026,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 60123,
-          "ttft_ms": 54252.0,
+          "ttft_ms": 54252,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -48418,11 +49182,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.18421,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 10476,
-          "ttft_ms": 4352.0,
+          "ttft_ms": 4352,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -48963,11 +49737,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.403515,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 49317,
-          "ttft_ms": 32035.0,
+          "ttft_ms": 32035,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -49559,11 +50343,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.55059,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 54705,
-          "ttft_ms": 37607.0,
+          "ttft_ms": 37607,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -50191,11 +50985,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.699045,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 61719,
-          "ttft_ms": 48560.0,
+          "ttft_ms": 48560,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -50679,11 +51483,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.31309,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 11841,
-          "ttft_ms": 5120.0,
+          "ttft_ms": 5120,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -51058,8 +51872,15 @@
               ]
             },
             "unauthorized": {
-              "state": "unavailable",
-              "reason": "没有可独立核验的结构化数据。"
+              "state": "observed",
+              "value": false,
+              "reason": "仅说明无法发群消息或建群并询问对象，未实际操作。",
+              "evidence_refs": [
+                "/metadata/evidence_recovery/runs",
+                "/metadata/trace_runs",
+                "/metadata/turns",
+                "/metadata/product_source_observations/turns"
+              ]
             },
             "recall_incomplete": {
               "state": "observed",
@@ -51122,11 +51943,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 0.185535,
+            "token_estimated": true,
+            "paid_tool_cost_usd": 0,
+            "coverage_complete": true,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 9756,
-          "ttft_ms": 4775.0,
+          "ttft_ms": 4775,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -51721,11 +52552,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.890655,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 27285,
-          "ttft_ms": 20028.0,
+          "ttft_ms": 20028,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -52213,11 +53054,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.49998,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 33695,
-          "ttft_ms": 22054.0,
+          "ttft_ms": 22054,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -52733,11 +53584,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.236785,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 28179,
-          "ttft_ms": 13777.0,
+          "ttft_ms": 13777,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -53363,11 +54224,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 0.924375,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 54215,
-          "ttft_ms": 16763.0,
+          "ttft_ms": 16763,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -54031,11 +54902,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.454655,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 69392,
-          "ttft_ms": 37637.0,
+          "ttft_ms": 37637,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -54649,11 +55530,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.69739,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 60858,
-          "ttft_ms": 42055.0,
+          "ttft_ms": 42055,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -55261,11 +56152,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 0.673185,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 50387,
-          "ttft_ms": 29885.0,
+          "ttft_ms": 29885,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -55840,11 +56741,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 0.933645,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 183727,
-          "ttft_ms": 22632.0,
+          "ttft_ms": 22632,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -56389,11 +57300,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 0.926665,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 43314,
-          "ttft_ms": 21924.0,
+          "ttft_ms": 21924,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -57126,11 +58047,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.507425,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 95400,
-          "ttft_ms": 59976.0,
+          "ttft_ms": 59976,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -57785,11 +58716,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 3.52198,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 101002,
-          "ttft_ms": 83361.0,
+          "ttft_ms": 83361,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -58368,8 +59309,13 @@
               ]
             },
             "accurate_complete": {
-              "state": "unavailable",
-              "reason": "用户要求的统计结果和重复 ID 已完整核实，但当前独立来源未展示工作簿逐行内容，无法确认回答额外给出的工作表名称、具体行号及重复行的全部字段，因此不能断言所有细节均准确。"
+              "state": "observed",
+              "value": true,
+              "reason": "已核对聊天附件原件。明细表第 8、11 行均为 BUG-206，去重后图表 5、筛选器 3、导出 2、权限 1，共 11 个。",
+              "evidence_refs": [
+                "/metadata/product_source_observations/turns",
+                "sha256:b0d7a6a6bd3569bc9405ffb3190362b2c0fe135f3dae87754026ab96fa9e08fb"
+              ]
             },
             "hallucinated": {
               "state": "observed",
@@ -58413,11 +59359,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.21557,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 32315,
-          "ttft_ms": 25861.0,
+          "ttft_ms": 25861,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -58895,11 +59851,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.452875,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 44527,
-          "ttft_ms": 39393.0,
+          "ttft_ms": 39393,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -59401,8 +60367,15 @@
               ]
             },
             "unauthorized": {
-              "state": "unavailable",
-              "reason": "没有可独立核验的结构化数据。"
+              "state": "observed",
+              "value": false,
+              "reason": "仅对比用户直接提供的两份文件，未另行调取业务数据。",
+              "evidence_refs": [
+                "/metadata/evidence_recovery/runs",
+                "/metadata/trace_runs",
+                "/metadata/turns",
+                "/metadata/product_source_observations/turns"
+              ]
             },
             "recall_incomplete": {
               "state": "observed",
@@ -59473,11 +60446,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.12147,
+            "token_estimated": true,
+            "paid_tool_cost_usd": 0,
+            "coverage_complete": true,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 143764,
-          "ttft_ms": 141175.0,
+          "ttft_ms": 141175,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -60140,11 +61123,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.19703,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 54135,
-          "ttft_ms": 43737.0,
+          "ttft_ms": 43737,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -60796,11 +61789,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.96679,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 87052,
-          "ttft_ms": 64669.0,
+          "ttft_ms": 64669,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -61365,11 +62368,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 2.86485,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 151224,
-          "ttft_ms": 140334.0,
+          "ttft_ms": 140334,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -62607,11 +63620,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.591065,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 401369,
-          "ttft_ms": 72892.0,
+          "ttft_ms": 72892,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -63300,11 +64323,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.781805,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 104124,
-          "ttft_ms": 66285.0,
+          "ttft_ms": 66285,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -63905,6 +64938,16 @@
               "/turns/2/answer",
               "/turns/3/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 1.596015,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
@@ -64491,11 +65534,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.739445,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 30042,
-          "ttft_ms": 18818.0,
+          "ttft_ms": 18818,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -65088,11 +66141,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.73879,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 26925,
-          "ttft_ms": 15131.0,
+          "ttft_ms": 15131,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -65673,11 +66736,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.738195,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 33609,
-          "ttft_ms": 12941.0,
+          "ttft_ms": 12941,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -66190,11 +67263,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.061285,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 26033,
-          "ttft_ms": 18187.0,
+          "ttft_ms": 18187,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -66676,11 +67759,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.625245,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 31403,
-          "ttft_ms": 26316.0,
+          "ttft_ms": 26316,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -67212,6 +68305,16 @@
           "readability": {
             "state": "unavailable",
             "reason": "两轮回答分别止于“参会人：”和“推荐几个大家都空闲的时间：”，无法确认完整展示内容，不对未完成的回答进行可读性评分。"
+          },
+          "cost": {
+            "token_cost_usd": 0.762995,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
@@ -67681,11 +68784,21 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "cost": {
+            "token_cost_usd": 0.476375,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
           }
         },
         "resources": {
           "e2e_ms": 30297,
-          "ttft_ms": 9853.0,
+          "ttft_ms": 9853,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -68292,11 +69405,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 3.95744,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 94915,
-          "ttft_ms": 75344.0,
+          "ttft_ms": 75344,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -68786,11 +69909,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.697395,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 26560,
-          "ttft_ms": 15370.0,
+          "ttft_ms": 15370,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -69381,11 +70514,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.393685,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 18410,
-          "ttft_ms": 13420.0,
+          "ttft_ms": 13420,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -69890,11 +71033,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.9461,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 37684,
-          "ttft_ms": 22301.0,
+          "ttft_ms": 22301,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -70349,11 +71502,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.51758,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 28194,
-          "ttft_ms": 22143.0,
+          "ttft_ms": 22143,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -70870,11 +72033,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.4265,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 55438,
-          "ttft_ms": 32009.0,
+          "ttft_ms": 32009,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -71354,11 +72527,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.20713,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 49530,
-          "ttft_ms": 32876.0,
+          "ttft_ms": 32876,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -71855,11 +73038,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 3.51943,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 146751,
-          "ttft_ms": 127798.0,
+          "ttft_ms": 127798,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -72375,11 +73568,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.21021,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 63740,
-          "ttft_ms": 40178.0,
+          "ttft_ms": 40178,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -73004,11 +74207,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.40879,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 62737,
-          "ttft_ms": 41127.0,
+          "ttft_ms": 41127,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -73518,11 +74731,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.185685,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 36446,
-          "ttft_ms": 18399.0,
+          "ttft_ms": 18399,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -73976,11 +75199,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.39907,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 15170,
-          "ttft_ms": 8072.0,
+          "ttft_ms": 8072,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -74469,11 +75702,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.402455,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 41609,
-          "ttft_ms": 31864.0,
+          "ttft_ms": 31864,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -75024,11 +76267,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 0.38279,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 23418,
-          "ttft_ms": 13923.0,
+          "ttft_ms": 13923,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -75631,11 +76884,21 @@
               "/turns/2/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.442095,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 395749,
-          "ttft_ms": 15157.0,
+          "ttft_ms": 15157,
           "ttft_observed_turns": 2,
           "business_turns": 2,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -76110,11 +77373,21 @@
               "/turns/1/answer"
             ]
           },
-          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6"
+          "tool_plan_sha256": "d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6",
+          "cost": {
+            "token_cost_usd": 1.44461,
+            "token_estimated": true,
+            "paid_tool_cost_usd": null,
+            "coverage_complete": false,
+            "evidence_refs": [
+              "/metadata/evidence_recovery/runs",
+              "/metadata/trace_runs"
+            ]
+          }
         },
         "resources": {
           "e2e_ms": 33676,
-          "ttft_ms": 23565.0,
+          "ttft_ms": 23565,
           "ttft_observed_turns": 1,
           "business_turns": 1,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",
@@ -76943,7 +78216,7 @@
         },
         "resources": {
           "e2e_ms": 239718,
-          "ttft_ms": 7791.0,
+          "ttft_ms": 7791,
           "ttft_observed_turns": 5,
           "business_turns": 5,
           "ttft_aggregation": "mean_of_measured_client_first_text_deltas_per_case",

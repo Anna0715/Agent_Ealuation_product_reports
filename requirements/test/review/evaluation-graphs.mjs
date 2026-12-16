@@ -123,18 +123,28 @@ function histogram(counts){
  return `<svg class="eg-histogram" viewBox="0 0 580 180" role="img" aria-label="完整回答耗时分布；横轴耗时秒，纵轴用例数"><text x="4" y="13">用例数</text>${[0,.5,1].map(f=>`<line x1="45" x2="565" y1="${140-f*105}" y2="${140-f*105}"/><text x="37" y="${144-f*105}" text-anchor="end">${Math.round(max*f)}</text>`).join('')}${counts.map((n,i)=>{const x=67+i*102,h=n/max*105;return `<rect x="${x}" y="${140-h}" width="46" height="${h}" rx="5"/><text x="${x+23}" y="${133-h}" text-anchor="middle">${n}</text><text x="${x+23}" y="158" text-anchor="middle">${labels[i]}</text>`;}).join('')}<text x="565" y="177" text-anchor="end">完整耗时（秒）</text></svg>`;
 }
 
-function coreMetrics(summary){
- const order=['achievement','completion','task_accuracy','task_hallucination','recall_incomplete','tool_recall','readability','task_unauthorized','stability_all','achievement_cost','request_p95'];
- const lookup=new Map(summary.metrics.map(m=>[m.id,m]));
- const cards=order.map(id=>{
-  const m=lookup.get(id);let text=pct(m.rate??null),note=`已确认 ${m.covered} / ${m.denominator}`;
-  if(id==='readability'){text=m.mean===null?'未采集':m.mean.toFixed(2)+' / 5分';note+=` · 人工抽查 ${m.manualCoverage===null?'未采集':pct(m.manualCoverage)}${m.manualSampleMet?'（已达10%）':'（未达10%）'}`;}
-  if(id==='achievement_cost'){text=usd(m.mean);note=`费用完整 ${m.covered} / ${m.denominator} · 已确认达标 ${m.achieved}`;}
-  if(id==='request_p95'){text=sec(m.ms);note=`已采集 ${m.covered} / ${m.denominator} 个请求`;}
-  if(m.unavailable)note+=' · 待补证 '+m.unavailable;
+export function coreMetrics(summary){
+ const cards=[...summary.metrics].sort((a,b)=>Number(!a.covered&&!a.estimateCount)-Number(!b.covered&&!b.estimateCount)).map(m=>{
+  const id=m.id,partial=m.unavailable||m.completionUnknown;
+  let text=m.rate!=null?pct(m.rate):m.sampleRate!=null?'样本 '+pct(m.sampleRate):'待补证';
+  let note='已核验 '+m.covered+' / '+m.denominator;
+  if(m.numerator!=null&&m.covered)note+=' · '+m.numerator+' / '+m.covered+' 计入分子';
+  if(id==='readability'){text=m.mean===null?'待评分':m.mean.toFixed(2)+' / 5分';note+=' · 人工抽查 '+(m.manualCoverage===null?'暂无':pct(m.manualCoverage))+(m.manualSampleMet?'（已达10%）':'（未达10%）');}
+  if(id==='stability_all'&&!m.covered){text='待重复执行';note='暂无满足重复次数的样本';}
+  if(id==='achievement_cost'){
+   text=m.mean!=null?usd(m.mean):m.sampleMean!=null?'样本 '+usd(m.sampleMean):m.tokenEstimate!=null?'Token 合计约 '+usd(m.tokenEstimate):'待核实费用';
+   note='完整费用 '+m.covered+' / '+m.denominator+' · 已确认达标 '+m.achieved;
+   if(m.sampleMean!=null&&m.mean==null)note+=' · 样本 '+m.sampleCount+' 条，达标 '+m.samplePassed;
+   if(m.tokenEstimate!=null&&m.mean==null)note+=' · '+m.estimateCount+' 条 Token 估算合计 '+usd(m.tokenEstimate)+'，不含工具费';
+  }
+  if(id==='request_p95'){text=m.ms==null?'待计时':sec(m.ms);note='计时 '+m.covered+' / '+m.denominator+' 个请求';}
+  if(!m.denominator&&!m.completionUnknown)text='暂无适用样本';
+  const state=!m.covered&&!m.estimateCount?'未采集':partial||m.unknownAchievement?'部分采集':'已采集';
+  note=state+' · '+note;
+  if(m.unavailable&&id!=='stability_all')note+=' · 待补证 '+m.unavailable;
   if(m.completionUnknown)note+=' · 完成状态待确认 '+m.completionUnknown;
-  if(m.rate===null&&m.lower!==null&&m.lower!==undefined)note+=' · 已确认范围 '+pct(m.lower)+'–'+pct(m.upper);
-  const strata=id==='achievement_cost'?'<div class="eg-cost-strata">'+Object.entries(m.strata).map(([k,v])=>esc({simple:'简单',medium:'中等',complex:'复杂',unclassified:'难度未标记'}[k])+': '+usd(v.mean)+'（费用完整 '+v.covered+'/'+v.denominator+'）').join(' · ')+'</div>':'';
+  if(m.rate===null&&m.lower!=null&&m.covered)note+=' · 全量范围 '+pct(m.lower)+'–'+pct(m.upper);
+  const strata=id==='achievement_cost'?'<div class="eg-cost-strata">'+Object.entries(m.strata).filter(([,v])=>v.denominator).map(([k,v])=>esc({simple:'简单',medium:'中等',complex:'复杂',unclassified:'难度未标记'}[k])+' '+(v.mean!=null?usd(v.mean):v.sampleMean!=null?'样本 '+usd(v.sampleMean):'待核实')+'（费用完整 '+v.covered+'/'+v.denominator+'）').join(' · ')+'</div>':'';
   return `<div class="eg-core-card" data-core-metric="${id}"><div class="eg-metric"><span>${metricLabel(id,m.name)}</span><b data-core-value="${id}">${esc(text)}</b></div><small class="eg-coverage">${esc(note)}</small>${strata}</div>`;
  }).join('');
  if(!cards)return '';
