@@ -1,4 +1,7 @@
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const drillURL=new URL('./evaluation-metrics.mjs',import.meta.url);
+drillURL.search=new URL(import.meta.url).search;
+const {drilldown}=await import(drillURL);
 export function installModelSelector({catalog,getRows,openReview,matchesFailure,env,BusinessFilter,sections}){
  if(catalog?.contract!=='agent_evaluation.model_reports.v1'||!catalog.profiles?.length)return null;
  const profiles=catalog.profiles,keys=new Set(profiles.map(p=>p.id)),requested=[...new Set((new URL(location.href).searchParams.get('models')||'').split(',').filter(Boolean))];
@@ -11,11 +14,11 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
   const values=[...new Set((new URL(location.href).searchParams.get('models')||'').split(',').filter(Boolean))];
   unavailable=values.some(value=>!keys.has(value));selected=values.filter(value=>keys.has(value));
   if(!selected.length)selected=[catalog.default_model||profiles[0].id];refresh();
-  if(browser)syncFiltersFromUrl();
+  if(browser){search.value='';browser.status='';syncFiltersFromUrl();}
  }
  picker.addEventListener('change',e=>{if(e.target.type!=='checkbox')return;
   const next=[...picker.querySelectorAll('input:checked')].map(n=>n.value);if(!next.length){refresh();return;}selected=next;unavailable=false;
-  const u=new URL(location.href);u.searchParams.set('models',selected.join(','));for(const key of ['view','metric','metricFailures','resultStatus','modelCase','requirements','cases','severity','classification','resolution','transition'])u.searchParams.delete(key);u.hash=document.body.hasAttribute('data-business-overview')?'':'charts';history.replaceState(history.state,'',u);refresh();if(browser){search.value='';syncFiltersFromUrl();}window.dispatchEvent(new Event('agent-model-selection'));
+  const u=new URL(location.href);u.searchParams.set('models',selected.join(','));for(const key of ['view','metric','metricFailures','drill','part','resultStatus','modelCase','requirements','cases','severity','classification','resolution','transition'])u.searchParams.delete(key);u.hash=document.body.hasAttribute('data-business-overview')?'':'charts';history.replaceState(history.state,'',u);refresh();if(browser){search.value='';syncFiltersFromUrl();}window.dispatchEvent(new Event('agent-model-selection'));
  });
  document.addEventListener('pointerdown',e=>{if(!picker.contains(e.target))picker.open=false;});picker.addEventListener('keydown',e=>{if(e.key==='Escape'){picker.open=false;picker.querySelector('summary').focus();}});
  const browserRoot=document.createElement('div');browserRoot.id='agent-model-result-browser';let browser=null,renderKey='',renderRows=null;
@@ -39,6 +42,12 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
  const scopedCache=new Map();
  const scopedModelRows=id=>{const rows=getRows(id),section=sectionId(),cached=scopedCache.get(id);if(cached?.rows===rows&&cached.section===section)return cached.result;const result=section?rows.filter(row=>sections?.models?.[id]?.[row.case_id]===section):rows;scopedCache.set(id,{rows,section,result});return result;};
  const filterValues=()=>new URL(location.href).searchParams;
+ const scopeBar=document.createElement('label');
+ scopeBar.className='metric-scope';scopeBar.hidden=true;controls.prepend(scopeBar);
+ scopeBar.onchange=e=>{
+  const url=new URL(location.href);url.searchParams.set('part',e.target.value);url.searchParams.delete('modelCase');
+  history.pushState(history.state,'',url);browser.status='';renderBrowser(true);
+ };
  const saveList=(key,values)=>{const url=new URL(location.href);if(values.length)url.searchParams.set(key,values.join(','));else url.searchParams.delete(key);history.replaceState(history.state,'',url);renderBrowser(true);};
  function syncFiltersFromUrl(){
   const params=filterValues();businessFilter?.setSelected((params.get('requirements')||'').split(',').filter(Boolean));caseFilter?.setSelected((params.get('cases')||'').split(',').filter(Boolean));
@@ -48,7 +57,7 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
  search.oninput=()=>renderBrowser(true);
  controls.querySelector('[data-clear-section]').onclick=()=>{const url=new URL(location.href);url.searchParams.delete('section');history.replaceState(history.state,'',url);renderBrowser(true);window.dispatchEvent(new Event('agent-model-selection'));};
  controls.addEventListener('change',event=>{const input=event.target.closest('[data-model-filter]');if(!input)return;const url=new URL(location.href);if(input.value)url.searchParams.set(input.dataset.modelFilter,input.value);else url.searchParams.delete(input.dataset.modelFilter);history.replaceState(history.state,'',url);renderBrowser(true);});
- controls.querySelector('[data-model-clear]').onclick=()=>{search.value='';businessFilter?.setSelected([]);caseFilter?.reset();if(browser)browser.status='';const url=new URL(location.href);for(const key of ['metric','metricFailures','resultStatus','requirements','cases','severity','classification','resolution','transition'])url.searchParams.delete(key);history.replaceState(history.state,'',url);syncFiltersFromUrl();renderBrowser(true);};
+ controls.querySelector('[data-model-clear]').onclick=()=>{search.value='';businessFilter?.setSelected([]);caseFilter?.reset();if(browser)browser.status='';const url=new URL(location.href);for(const key of ['metric','metricFailures','drill','part','resultStatus','requirements','cases','severity','classification','resolution','transition'])url.searchParams.delete(key);history.replaceState(history.state,'',url);syncFiltersFromUrl();renderBrowser(true);};
  function renderBrowser(force=false){
   if(!browser){const api=window.AgentTestBrowser;
    businessFilter=new BusinessFilter(controls.querySelector('[data-model-business]'),scopedModelRows(selected[0]),values=>saveList('requirements',values));
@@ -87,7 +96,22 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
   if(!force&&signature===renderKey&&renderRows===rows)return;renderKey=signature;renderRows=rows;
   const status=r=>r.current_status||r.status;
   const failed=r=>['fail','broken','pending_fix'].includes(status(r));
-  const scoped=rows.filter(r=>(!businessFilter.selected.size||businessFilter.selected.has(r.requirement))&&(!caseFilter.selected.size||caseFilter.selected.has(r.case_id))&&(!params.get('severity')||(r.priority==='P0'?'critical':'normal')===params.get('severity'))&&(!params.get('classification')||params.get('classification')==='Product errors'&&failed(r))&&(!params.get('resolution')||params.get('resolution')==='unresolved'&&failed(r))&&(!params.get('transition')||(r.transition?.kind===params.get('transition')&&r.transition.latest_status===status(r)))&&(!metric||matchesFailure(r,metric)));
+  const drill=params.get('drill');
+  scopeBar.hidden=!drill;
+  let allowed=null;
+  if(drill){
+   const d=drilldown(rows,drill)||{label:'指标已失效',all:[]};
+   const negative=['task_unauthorized','task_hallucination','recall_incomplete'].includes(drill);
+   const options={yes:d.detail||!d.no?'已采集样本':negative?'发生异常':'计入分子',no:negative?'未发生异常':'未达标',missing:'待补证',all:'全部适用'};
+   const requested=params.get('part');
+   const part=Object.hasOwn(options,requested)&&Array.isArray(d[requested])?requested:
+    d.detail&&d.no.length?'no':d.yes?.length?'yes':d.missing?.length?'missing':'all';
+   allowed=new Set(d[part]);
+   const select=document.createElement('select');select.setAttribute('aria-label','指标用例范围');
+   for(const [k,label] of Object.entries(options))if(Array.isArray(d[k]))select.add(new Option(label+' ('+d[k].length+')',k));
+   select.value=part;scopeBar.replaceChildren(document.createTextNode(d.label),select);
+  }
+  const scoped=rows.filter(r=>(!allowed||allowed.has(r.case_id))&&(!businessFilter.selected.size||businessFilter.selected.has(r.requirement))&&(!caseFilter.selected.size||caseFilter.selected.has(r.case_id))&&(!params.get('severity')||(r.priority==='P0'?'critical':'normal')===params.get('severity'))&&(!params.get('classification')||params.get('classification')==='Product errors'&&failed(r))&&(!params.get('resolution')||params.get('resolution')==='unresolved'&&failed(r))&&(!params.get('transition')||(r.transition?.kind===params.get('transition')&&r.transition.latest_status===status(r)))&&(!metric||matchesFailure(r,metric)));
   const matches=scoped.filter(r=>!q||[r.case_id,r.title,r.scenario,r.reason,r.current_reason].join(' ').toLowerCase().includes(q));
   browser.update(matches,scoped);decorateSummary();const id=params.get('modelCase');if(id&&!browser.selected)browser.select(id,false);
  }

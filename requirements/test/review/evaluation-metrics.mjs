@@ -76,3 +76,38 @@ export function summarize(rows){
          resources:{input_tokens:resourceSummary('input_tokens'),output_tokens:resourceSummary('output_tokens'),ttft_ms:resourceSummary('ttft_ms'),cost_usd:resourceSummary('cost_usd'),per_success_usd:fees}};
 }
 function rowEvidence(row){return bound(row)&&row.evaluation_metrics?.resource_evidence_refs?.length;}
+
+export function drilldown(rows,key){
+ const valid=rows.filter(eligible), ids=list=>list.map(r=>r.case_id);
+ const sample=(label,test,pool=valid)=>({label,all:ids(pool),yes:ids(pool.filter(test)),missing:ids(pool.filter(r=>!test(r)))});
+ const single=(label,list)=>({label,all:ids(list)});
+ if(key==='valid')return single('计入统计',valid);
+ if(key==='pass')return single('通过',valid.filter(r=>!failure(r)));
+ if(key==='fail')return single('失败 / 待修复',valid.filter(failure));
+ if(key==='overall')return {label:'评测通过率',all:ids(valid),yes:ids(valid.filter(r=>!failure(r))),no:ids(valid.filter(failure))};
+ const resources=new Map([['input_tokens','输入 Token 总计'],['output_tokens','输出 Token 总计'],['cost_usd','平均单次用例成本'],['ttft_ms','平均首字延迟'],['per_success_usd','每成功任务成本（旧口径）']]);
+ if(resources.has(key))return sample(resources.get(key),r=>rowEvidence(r)&&number(r.evaluation_metrics.resources?.[key==='per_success_usd'?'cost_usd':key])!==null);
+ const latency=['平均完整耗时','P50 完整耗时','P95 完整耗时'];
+ if(/^latency[0-2]$/.test(key))return sample(latency[Number(key.at(-1))],r=>number(r.latency_ms)>0);
+ if(/^bin[0-4]$/.test(key)){
+  const i=Number(key.at(-1)),edges=[0,30000,60000,120000,300000,Infinity];
+  return single('耗时分布 '+['<30','30–60','60–120','120–300','≥300'][i]+' 秒',valid.filter(r=>number(r.latency_ms)>0&&r.latency_ms>=edges[i]&&r.latency_ms<edges[i+1]));
+ }
+ if(key.startsWith('detail.')){
+  const id=key.slice(7),dim=GROUPS.flatMap(g=>g[2]).find(x=>x[0]===id);
+  if(!dim&&id!=='timeout')return null;
+  const pool=valid.filter(r=>!bound(r)||r.evaluation_metrics.dimensions?.[id]?.state!=='not_applicable');
+  const result=sample(dim?.[1]||'超时率',r=>observation(r,id),pool);
+  result.no=ids(pool.filter(r=>observation(r,id)?.status==='fail'));
+  result.detail=true;
+  return result;
+ }
+ const tasks=summarizeTasks(rows,{metricBinding,observation});
+ if(key==='executed')return single('真实执行',rows.filter(r=>tasks.scopes.get('completion').all.includes(r.case_id)));
+ if(key==='uncertain')return {label:'完成状态待确认',all:tasks.scopes.get('completion').missing};
+ const metric=tasks.metrics.find(m=>m.id===key);
+ if(!metric)return null;
+ const scope={...tasks.scopes.get(key),label:metric.name};
+ if(metric.numerator==null)delete scope.no;
+ return scope;
+}

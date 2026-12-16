@@ -129,3 +129,7 @@ body.agent-evaluation-charts [data-agent-native-charts]{display:none!important}
 @container(max-width:590px){.pm-bottom .pm-group:last-child .pm-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.pm-card{padding:12px}.pm-totals{gap:4px}.pm-totals>div{padding:6px}.pm-number b{font-size:25px}.pm-star .pm-number b{font-size:40px}}
 @container(max-width:390px){.pm-cards,.pm-bottom .pm-group:last-child .pm-cards{grid-template-columns:1fr}.pm-star{grid-column:auto}.pm-key{gap:7px}.pm-card{min-height:124px}}
 @media(max-width:700px){.pm-board{padding:12px}}
+[data-drill]{cursor:pointer}
+[data-drill]:is(:hover,:focus-visible){outline:2px solid #8767cf;outline-offset:-2px}
+.metric-scope:not([hidden]){display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;padding:6px 0;flex-basis:100%}
+.metric-scope select{max-width:100%;font:inherit;color:inherit;background:var(--eg-panel,white);border:1px solid #ced5e0;border-radius:4px;padding:4px}

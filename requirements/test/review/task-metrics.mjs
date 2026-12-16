@@ -80,5 +80,24 @@ export function summarizeTasks(rows,{metricBinding,observation}){
   if(!Number.isFinite(ms)||ms<0){missing.add(id);continue;}if(timings.has(id)&&timings.get(id)!==ms){missing.add(id);timings.delete(id);}else if(!missing.has(id))timings.set(id,ms);
  }}
  metrics.push({id:'request_p95',...CORE_DEFINITIONS.request_p95,ms:percentile([...timings.values()],.95),covered:timings.size,unavailable:missing.size,denominator:timings.size+missing.size});
- return {executed:entries.length,completed:completed.length,completionUnknown:unknownCompletion,excluded:rows.length-entries.length,metrics};
+ const scopes=new Map();
+ const ids=items=>items.map(x=>(x.row||x).case_id);
+ const group=(key,items,test)=>{
+  const values=items.map(test);
+  scopes.set(key,{all:ids(items),yes:ids(items.filter((_,i)=>values[i]===true)),no:ids(items.filter((_,i)=>values[i]===false)),missing:ids(items.filter((_,i)=>typeof values[i]!=='boolean'))});
+ };
+ group('achievement',entries,x=>x.achieved);
+ group('completion',entries,x=>x.complete);
+ group('task_unauthorized',entries,x=>x.unauthorized);
+ for(const [key,field] of [['task_accuracy','accurate'],['task_hallucination','hallucinated'],['recall_incomplete','recallIncomplete'],['tool_recall','toolComplete']])group(key,completed,x=>x[field]);
+ group('stability_all',stablePopulation,(_,i)=>stability[i]);
+ const byRow=new Map(entries.map(x=>[x.row,x.data]));
+ group('timeliness',freshness,row=>check(byRow.get(row),'timeliness'));
+ const scored=new Set(scores.map(x=>x.x));
+ group('readability',completed,x=>scored.has(x)||null);
+ group('achievement_cost',entries,(x,i)=>costs[i]!==null&&x.achieved!==null||null);
+ const timed=x=>x.row.review_observation.requests.map(r=>[x.row.source_environment||x.row.environment,x.row.model,r].join(':'));
+ group('request_p95',entries,x=>timed(x).some(id=>timings.has(id))||null);
+ scopes.get('request_p95').missing=ids(entries.filter(x=>timed(x).some(id=>missing.has(id))));
+ return {executed:entries.length,completed:completed.length,completionUnknown:unknownCompletion,excluded:rows.length-entries.length,metrics,scopes};
 }
