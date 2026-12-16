@@ -104,7 +104,16 @@
   class ResultBrowser {
     constructor(options){
       this.options=options;this.root=options.root;this.root.classList.add('rb-root');this.rows=[];this.all=[];this.visible=[];this.selected='';this.tab='overview';this.status='';this.sort='id';this.open=new Set();this.closed=new Set();this.revision=0;this.markup=new Map();
-      this.root.innerHTML=`<section class="rb-left" aria-label="用例分组与筛选"><div class="rb-summary"></div><div class="rb-controls"></div><div class="rb-list-toolbar"><div class="rb-statuses" aria-label="结果快捷筛选"></div><div class="rb-sort" role="group" aria-label="用例排序"><select aria-label="排序字段"><option value="id">默认顺序</option><option value="duration">耗时</option><option value="time">执行时间</option>${options.readabilityScore?'<option value="score">可读性分数</option>':''}</select><button type="button" data-direction="asc" title="升序" aria-label="升序" aria-pressed="true"><!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-arrow-up" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /> </svg></button><button type="button" data-direction="desc" title="降序" aria-label="降序" aria-pressed="false"><!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-arrow-down" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /> </svg></button></div></div><div class="rb-tree" aria-label="分组用例"></div><div class="rb-list-caption" role="status"></div></section><section class="rb-right" aria-label="用例详情"><div class="rb-empty">请选择左侧用例查看详情</div><article class="rb-detail" hidden><header class="rb-detail-header"><div class="rb-detail-path"></div><div class="rb-stepper"><button type="button" data-rb-step="-1" aria-label="上一个用例">⌃</button><span class="rb-position"></span><button type="button" data-rb-step="1" aria-label="下一个用例">⌄</button><button type="button" data-rb-close aria-label="关闭用例详情">×</button></div><h2 class="rb-detail-title"></h2><div class="rb-detail-meta"></div></header><div class="rb-tabs" role="tablist" aria-label="用例详情页签">${[['overview','概览'],['history','历史'],['retries','重试'],['attachments','附件'],['environments','环境']].map(([id,label])=>`<button type="button" role="tab" data-rb-tab="${id}" aria-selected="${id==='overview'}">${label}</button>`).join('')}</div><div class="rb-tab-content" role="tabpanel"></div></article></section>`;
+      const fields=[['id','默认顺序'],['duration','耗时'],['time','执行时间']];
+      if(options.readabilityScore)fields.push(['score','可读性分数']);
+      const arrows={asc:`<svg aria-hidden="true" class="lucide lucide-arrow-up" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /> </svg>`,desc:`<svg aria-hidden="true" class="lucide lucide-arrow-down" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /> </svg>`};
+      const sortRows=fields.map(([field,label])=>`
+        <div class="rb-sort-row" data-field="${field}">
+          <button type="button" class="rb-sort-label">${label}</button>
+          <button type="button" data-direction="asc" aria-label="${label}升序" title="升序">${arrows.asc}</button>
+          <button type="button" data-direction="desc" aria-label="${label}降序" title="降序">${arrows.desc}</button>
+        </div>`).join('');
+      this.root.innerHTML=`<section class="rb-left" aria-label="用例分组与筛选"><div class="rb-summary"></div><div class="rb-controls"></div><div class="rb-list-toolbar"><div class="rb-statuses" aria-label="结果快捷筛选"></div><div class="rb-sort"><button type="button" class="rb-sort-trigger"></button><div class="rb-sort-menu" popover="auto" role="group" aria-label="用例排序">${sortRows}</div></div></div><div class="rb-tree" aria-label="分组用例"></div><div class="rb-list-caption" role="status"></div></section><section class="rb-right" aria-label="用例详情"><div class="rb-empty">请选择左侧用例查看详情</div><article class="rb-detail" hidden><header class="rb-detail-header"><div class="rb-detail-path"></div><div class="rb-stepper"><button type="button" data-rb-step="-1" aria-label="上一个用例">⌃</button><span class="rb-position"></span><button type="button" data-rb-step="1" aria-label="下一个用例">⌄</button><button type="button" data-rb-close aria-label="关闭用例详情">×</button></div><h2 class="rb-detail-title"></h2><div class="rb-detail-meta"></div></header><div class="rb-tabs" role="tablist" aria-label="用例详情页签">${[['overview','概览'],['history','历史'],['retries','重试'],['attachments','附件'],['environments','环境']].map(([id,label])=>`<button type="button" role="tab" data-rb-tab="${id}" aria-selected="${id==='overview'}">${label}</button>`).join('')}</div><div class="rb-tab-content" role="tabpanel"></div></article></section>`;
       if(options.controls)this.setControls(options.controls);
       this.root.addEventListener('click',e=>{
         const toggle=e.target.closest('[data-rb-group]');if(toggle){const key=toggle.dataset.rbGroup;if(this.isOpen(key,Number(toggle.dataset.depth))){this.open.delete(key);this.closed.add(key);}else{this.closed.delete(key);this.open.add(key);}this.renderTree();return;}
@@ -114,13 +123,39 @@
         const step=e.target.closest('[data-rb-step]');if(step){const i=this.visible.findIndex(r=>r.case_id===this.selected);const row=this.visible[i+Number(step.dataset.rbStep)];if(row)this.select(row.case_id);return;}
         if(e.target.closest('[data-rb-close]'))this.select('');
       });
-      const sortField=this.root.querySelector('.rb-sort select');
-      const directions=this.root.querySelectorAll('.rb-sort [data-direction]');
+      const trigger=this.root.querySelector('.rb-sort-trigger');
+      const menu=this.root.querySelector('.rb-sort-menu');
+      trigger.popoverTargetElement=menu;
+      menu.onbeforetoggle=e=>{
+        if(e.newState!=='open')return;
+        const rect=trigger.getBoundingClientRect();
+        menu.style.right=Math.max(6,innerWidth-rect.right)+'px';
+        const above=innerHeight-rect.bottom<fields.length*34+20&&rect.top>innerHeight-rect.bottom;
+        menu.style.top=above?'auto':rect.bottom+4+'px';
+        menu.style.bottom=above?innerHeight-rect.top+4+'px':'auto';
+      };
+
       this.direction='asc';
-      sortField.onchange=()=>{this.sort=sortField.value;this.renderList();};
-      for(const button of directions)button.onclick=()=>{
-        this.direction=button.dataset.direction;
-        for(const item of directions)item.setAttribute('aria-pressed',String(item===button));
+
+
+
+      const syncSort=()=>{
+        const label=fields.find(([key])=>key===this.sort)[1];
+        trigger.textContent=label+' '+(this.direction==='asc'?'↑':'↓')+' ▾';
+        for(const item of menu.querySelectorAll('[data-direction]')){
+          const active=item.closest('[data-field]').dataset.field===this.sort&&item.dataset.direction===this.direction;
+          item.setAttribute('aria-pressed',String(active));
+        }
+      };
+      syncSort();
+      menu.onclick=e=>{
+        const button=e.target.closest('button');
+        if(!button)return;
+        this.sort=button.closest('[data-field]').dataset.field;
+        this.direction=button.dataset.direction||this.direction;
+        syncSort();
+        menu.hidePopover();
+        trigger.focus({preventScroll:true});
         this.renderList();
       };
       this.root.querySelector('.rb-tree').addEventListener('keydown',e=>{
