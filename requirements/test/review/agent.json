@@ -640,10 +640,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 1 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -1523,10 +1525,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 5 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -2492,10 +2496,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 10 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -3697,10 +3704,15 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 12 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/turns/2/message",
+                "/turns/2/answer",
+                "/turns/2/source_gold"
               ]
             },
             "tools_complete": {
@@ -4757,10 +4769,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 12 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/source_gold",
+                "/turns/1/answer"
               ]
             },
             "tools_complete": {
@@ -5668,10 +5682,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-06",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -6481,10 +6497,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 4 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-07",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/gold",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -7466,11 +7485,16 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 6 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-08",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/turns/2/message",
+                "/turns/2/answer",
+                "/turns/2/source_gold"
               ]
             },
             "tools_complete": {
@@ -8467,11 +8491,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 10 项业务数据中，缺少 5 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-09",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -9212,10 +9239,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": true,
-              "reason": "未调用 structured_select / task_ask / material_ask",
+              "reason": "应答的 8 项业务数据中，缺少 8 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S02-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -10187,10 +10217,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 7 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S02-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -11083,10 +11115,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S03-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/source_gold",
+                "/turns/1/answer"
               ]
             },
             "tools_complete": {
@@ -12074,11 +12108,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 7 项业务数据中，缺少 2 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S03-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -12984,11 +13020,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 9 项业务数据中，缺少 9 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S03-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/source_gold",
+                "/turns/1/answer"
               ]
             },
             "tools_complete": {
@@ -13785,11 +13823,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 6 项业务数据中，缺少 6 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S03-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/source_gold",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -14596,11 +14637,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 7 项业务数据中，缺少 7 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S03-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -15504,11 +15547,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 4 项业务数据中，缺少 3 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S03-06",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/source_gold",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -16264,11 +16310,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 2 项业务数据中，缺少 2 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S03-07",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/source_gold",
+                "/turns/1/answer",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -17235,11 +17283,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 5 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S03-08",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -18149,10 +18199,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 5 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S03-09",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -19379,11 +19431,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 8 项业务数据中，缺少 2 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S04-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -20247,10 +20301,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 7 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S04-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -21096,10 +21153,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 1 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S04-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -21923,10 +21982,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 1 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S04-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -22865,10 +22926,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 7 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S04-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -23782,11 +23846,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 9 项业务数据中，缺少 4 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S04-06",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/gold",
+                "/turns/1/source_gold",
+                "/turns/1/answer"
               ]
             },
             "tools_complete": {
@@ -24788,10 +24855,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 7 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S04-07",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/gold",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -26059,11 +26129,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 16 项业务数据中，缺少 2 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S04-08",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/gold",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -26989,10 +27062,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S05-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -27667,10 +27742,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 1 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S05-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -28680,11 +28757,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 9 项业务数据中，缺少 6 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S05-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -29610,10 +29690,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 3 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S05-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -30470,10 +30552,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": true,
-              "reason": "未调用 conversation_message_lookup / conversation_message_search / material_ask",
+              "reason": "应答的 4 项业务数据中，缺少 2 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S05-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/gold",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -31768,11 +31853,18 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 8 项业务数据中，缺少 2 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S05-06",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/gold",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/turns/2/answer",
+                "/turns/2/source_gold",
+                "/turns/3/answer",
+                "/turns/3/source_gold"
               ]
             },
             "tools_complete": {
@@ -32654,10 +32746,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 5 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S05-07",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -33621,10 +33715,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S05-08",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/gold",
+                "/turns/1/source_gold",
+                "/turns/1/answer"
               ]
             },
             "tools_complete": {
@@ -34514,10 +34611,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 5 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S06-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -35430,10 +35530,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 5 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S06-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/gold",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -36258,11 +36361,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": true,
-              "reason": "未调用 report_list / report_digest / report_detail",
+              "value": false,
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S06-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -37106,10 +37211,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 4 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S06-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -37934,10 +38041,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 5 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S06-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -38833,11 +38942,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 5 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S07-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -39744,10 +39855,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 4 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S07-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -40545,11 +40659,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 3 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S07-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -41585,11 +41702,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 7 项业务数据中，缺少 3 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S07-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -42680,10 +42800,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S07-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -43752,10 +43874,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 7 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S07-06",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -44838,10 +44963,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 10 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S08-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -45668,10 +45795,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S08-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -46820,10 +46949,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 14 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S08-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/gold",
+                "/turns/1/source_gold",
+                "/turns/1/answer"
               ]
             },
             "tools_complete": {
@@ -47679,10 +47811,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S08-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -48655,11 +48789,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 13 项业务数据中，缺少 3 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S08-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/gold",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -49527,10 +49664,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S08-06",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/gold",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -50355,11 +50495,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 5 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -50967,11 +51110,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 3 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -51818,10 +51963,14 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/2/message",
+                "/turns/2/answer",
+                "/turns/2/source_gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -52748,10 +52897,14 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 8 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/source_gold",
+                "/turns/2/source_gold",
+                "/turns/2/message",
+                "/turns/2/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -53397,11 +53550,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 1 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/source_gold",
+                "/turns/1/answer"
               ]
             },
             "tools_complete": {
@@ -54176,10 +54331,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-06",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -55031,10 +55189,14 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "按题意无需额外工具。",
+              "reason": "应答的 5 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-07",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/gold",
+                "/turns/2/answer",
+                "/turns/2/source_gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -55810,10 +55972,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-08",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -56852,10 +57016,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 5 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-09",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/3/answer",
+                "/turns/3/source_gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -57433,11 +57600,10 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": true,
-              "reason": "未调用 task_create",
+              "value": false,
+              "reason": "本次无需返回业务数据。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-10",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall"
               ]
             },
             "tools_complete": {
@@ -58661,10 +58827,15 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-11",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/source_gold",
+                "/turns/1/answer",
+                "/turns/2/answer",
+                "/turns/3/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -59508,10 +59679,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 3 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-12",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/2/message",
+                "/turns/2/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -60742,10 +60916,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 19 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S10-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/source_gold",
+                "/turns/1/answer"
               ]
             },
             "tools_complete": {
@@ -61609,10 +61785,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": true,
-              "reason": "未调用 calendar_list / calendar_detail",
+              "reason": "应答的 5 项业务数据中，缺少 4 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S10-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -62437,11 +62615,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 4 项业务数据中，缺少 2 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S10-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -63340,10 +63520,15 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 7 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S11-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/gold",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/turns/2/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -64236,10 +64421,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 7 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S11-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -65120,10 +65308,15 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 7 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S11-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/turns/2/message",
+                "/turns/2/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -65999,10 +66192,15 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 3 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S11-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/turns/2/answer",
+                "/current_source_evidence/product_source_observations",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -66776,10 +66974,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 5 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S12-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -67530,10 +67730,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 3 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S12-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -68365,10 +68568,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S12-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/2/message",
+                "/turns/2/answer",
+                "/turns/2/source_gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -68917,10 +69123,9 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "按题意无需额外工具。",
+              "reason": "本次无需返回业务数据。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall"
               ]
             },
             "tools_complete": {
@@ -69727,10 +69932,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 5 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -70426,11 +70634,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": true,
-              "reason": "未调用 structured_select / task_ask / material_ask",
+              "value": false,
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -71083,10 +71294,11 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "按题意无需额外工具。",
+              "reason": "应答的 1 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -71887,11 +72099,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 4 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -72748,10 +72963,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-06",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -73698,10 +73915,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 4 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-07",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -74379,10 +74598,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": true,
-              "reason": "未调用 structured_select / task_ask / material_ask",
+              "reason": "应答的 2 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-08",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -75026,10 +75247,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "按题意无需额外工具。",
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-09",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -75869,10 +76092,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": true,
-              "reason": "未调用 calendar_availability",
+              "reason": "应答的 3 项业务数据中，缺少 2 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-10",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -76788,11 +77014,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 4 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S14-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -77562,10 +77791,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "按题意无需额外工具。",
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S14-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -78524,10 +78755,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S15-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -79448,10 +79681,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 4 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S15-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -80338,11 +80573,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 2 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S15-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -81180,10 +81418,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S15-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -81987,10 +82228,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 3 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S16-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -82768,10 +83011,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 1 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S16-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/source_gold",
+                "/turns/1/answer"
               ]
             },
             "tools_complete": {
@@ -83805,11 +84050,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 7 项业务数据中，缺少 3 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S07-08",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -84827,10 +85074,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-10",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -85712,11 +85961,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": true,
-              "reason": "未调用 material_ask / conversation_message_lookup",
+              "value": false,
+              "reason": "应答的 7 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-11",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -86463,11 +86714,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 2 项业务数据中，缺少 2 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-12",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -87219,11 +87472,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": true,
-              "reason": "未调用 material_ask / conversation_message_lookup",
+              "value": false,
+              "reason": "应答的 4 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-13",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/source_gold",
+                "/turns/1/answer"
               ]
             },
             "tools_complete": {
@@ -88137,10 +88392,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 7 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S01-14",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -89098,10 +89355,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 4 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S04-09",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -89986,10 +90245,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 4 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S04-10",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/gold",
+                "/turns/1/source_gold",
+                "/turns/1/answer"
               ]
             },
             "tools_complete": {
@@ -91468,10 +91730,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 36 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S05-09",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -92431,10 +92695,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 5 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S07-07",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -93341,10 +93607,14 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-13",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/source_gold",
+                "/turns/3/message",
+                "/turns/3/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -94189,10 +94459,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 8 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-14",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -95013,10 +95285,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 8 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-15",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -95835,10 +96109,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "按题意无需额外工具。",
+              "reason": "应答的 8 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S09-16",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -96611,11 +96887,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 3 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S10-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -97373,11 +97651,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "按题意无需额外工具。",
+              "value": true,
+              "reason": "应答的 5 项业务数据中，缺少 3 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S10-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -98189,11 +98469,16 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 4 项业务数据中，缺少 3 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S10-06",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/turns/2/message",
+                "/turns/2/answer",
+                "/turns/2/source_gold"
               ]
             },
             "tools_complete": {
@@ -98895,10 +99180,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": true,
-              "reason": "未调用 task_copy / task_space_copy / task_create",
+              "reason": "应答的 4 项业务数据中，缺少 3 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S11-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -99862,10 +100150,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 3 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S11-06",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold"
               ]
             },
             "tools_complete": {
@@ -100587,10 +100877,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 3 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S12-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -101393,10 +101685,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 6 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S12-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -102183,10 +102478,9 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "按题意无需额外工具。",
+              "reason": "本次无需返回业务数据。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-11",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall"
               ]
             },
             "tools_complete": {
@@ -102879,11 +103173,13 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 1 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S13-12",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/source_gold",
+                "/turns/1/answer",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -103644,10 +103940,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-01",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -104367,10 +104665,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 1 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-02",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -105185,10 +105485,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 1 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-03",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -105938,10 +106240,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 1 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-04",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -106818,10 +107122,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-05",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -107573,10 +107879,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-06",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -108242,11 +108550,14 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 3 项业务数据中，缺少 3 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-07",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations",
+                "/gold"
               ]
             },
             "tools_complete": {
@@ -109000,10 +109311,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-08",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -109775,10 +110088,12 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 3 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-09",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -110646,10 +110961,15 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 2 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-10",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/turns/2/message",
+                "/turns/2/answer",
+                "/turns/2/source_gold"
               ]
             },
             "tools_complete": {
@@ -111381,10 +111701,13 @@
             "recall_incomplete": {
               "state": "observed",
               "value": false,
-              "reason": "已调用所有必需工具。",
+              "reason": "应答的 1 项业务数据都已答全。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-11",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/turns/1/message",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {
@@ -112581,11 +112904,22 @@
             },
             "recall_incomplete": {
               "state": "observed",
-              "value": false,
-              "reason": "已调用所有必需工具。",
+              "value": true,
+              "reason": "应答的 6 项业务数据中，缺少 1 项。",
               "evidence_refs": [
-                "required-tools.json#/cases/AP-S17-12",
-                "/metadata/evidence_recovery/runs"
+                "/dimensions/recall",
+                "/question",
+                "/turns/1/answer",
+                "/turns/1/source_gold",
+                "/turns/2/answer",
+                "/turns/2/source_gold",
+                "/turns/3/message",
+                "/turns/3/answer",
+                "/turns/3/source_gold",
+                "/turns/4/answer",
+                "/turns/5/answer",
+                "/turns/5/source_gold",
+                "/current_source_evidence/product_source_observations"
               ]
             },
             "tools_complete": {

@@ -15,6 +15,20 @@ export function caseScore(row,binding){
  return validReadability(v)?v.score:null;
 }
 function dimension(row,id,observation){const v=observation(row,id);return v&&finite(v.correct)&&finite(v.total)&&v.total>0&&v.correct<=v.total?(v.correct===v.total):null;}
+function recallFailure(row,data,observation,product){
+ const recorded=check(data,'recall_incomplete');
+ if(product){
+  const item=data?.checks?.recall_incomplete;
+  // Older reports inferred missing facts from missing tool calls. Never reuse that value.
+  if(item?.evidence_refs?.includes('/dimensions/recall'))return recorded;
+  if(item?.state==='unavailable')return null;
+  const complete=dimension(row,'recall',observation);
+  return complete===null?null:!complete;
+ }
+ const retrieved=dimension(row,'retrieval_recall',observation);
+ if(recorded===true||retrieved===false)return true;
+ return recorded??(retrieved===null?null:!retrieved);
+}
 function outcomes(row,data,observation){
  const complete=check(data,'completed');
  const detailAccuracy=all([dimension(row,'accuracy',observation),dimension(row,'complete_answer',observation)]);
@@ -22,9 +36,8 @@ function outcomes(row,data,observation){
  const accurate=explicitAccuracy===false||detailAccuracy===false?false:explicitAccuracy??detailAccuracy;
  const hallucinationDetail=dimension(row,'hallucination',observation);
  const hallucinated=check(data,'hallucinated')===true||hallucinationDetail===false?true:check(data,'hallucinated')??(hallucinationDetail===null?null:!hallucinationDetail);
- const recallDetail=dimension(row,'retrieval_recall',observation);
  const product=row.suite==='product_evaluation'||row.case_id?.startsWith('AP-S');
- const recallIncomplete=product?check(data,'recall_incomplete'):check(data,'recall_incomplete')===true||recallDetail===false?true:check(data,'recall_incomplete')??(recallDetail===null?null:!recallDetail);
+ const recallIncomplete=recallFailure(row,data,observation,product);
  const violationDetail=any(['unauthorized','leakage'].map(k=>dimension(row,k,observation)===null?null:!dimension(row,k,observation)));
  const unauthorized=check(data,'unauthorized')===true||violationDetail===true?true:check(data,'unauthorized')??violationDetail;
  const autonomous=check(data,'no_human_intervention');
