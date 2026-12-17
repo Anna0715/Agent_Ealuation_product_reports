@@ -3,6 +3,7 @@ const drillURL=new URL('./evaluation-metrics.mjs',import.meta.url);
 drillURL.search=new URL(import.meta.url).search;
 const {drilldown,readabilityScore}=await import(drillURL);
 const toolLabels=new Map(Object.entries({
+ ask_context:'查询上下文',search_context:'搜索上下文',conversation_message_vector_search:'按语义搜索聊天消息',
  activate_skills:'启用技能',conversation_message_search:'搜索聊天消息',material_ask:'查询资料',scratchpad_read:'读取工作记录',
  conversation_message_lookup:'读取消息详情',structured_schema:'查看数据结构',structured_select:'查询结构化数据',
  file_content:'读取文件内容',task_ask:'查询任务',group_scope:'查询群范围',report_digest:'获取汇报摘要',report_list:'查询汇报列表',
@@ -58,7 +59,8 @@ function showProductExpectation(doc,card,row){
  if(!view||row.suite!=='product_evaluation'||view.execution!==metrics?.execution_key||
     metrics.binding?.case_id!==row.case_id||metrics.binding.environment!==row.environment)return;
  const comparison=card.querySelector('.business-comparison');
- const original=[...(comparison?.children||[])].find(n=>n.querySelector(':scope>b')?.textContent.trim()==='期望结果：');
+ const original=comparison?.querySelector(':scope > [data-product-expectations]')||
+  [...(comparison?.children||[])].find(n=>n.querySelector(':scope>b')?.textContent.trim()==='期望结果：');
  if(!original)return;
  const recall=metrics.dimensions.recall;
  const items=recall.items||[];

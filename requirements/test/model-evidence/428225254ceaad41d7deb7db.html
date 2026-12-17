@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../review/evidence.css"><link rel="stylesheet" href="../review/business-view.css"><script defer src="../review/business-view.js"></script><script defer src="../review/evidence-frame.js"></script></head><body data-requirement-case="AP-S10-04"><h2>AP-S10-04｜约评审：2026-12-21到2026-12-25帮我找爱德、唐炜和孙文都能参加的30分钟时段，东京时间下午优先。</h2><p><b>原执行时间：</b>2026-12-16T04:24:33.001283+00:00；<b>追问人：</b>安柔</p><p><b>Session ID：</b>cs_63ca505c-8a37-4909-98f1-3fdeba156342</p><section data-complete-execution><article class="failure-card" id="failure-test-AP-S10-04" data-priority="P1" data-module="约评审" data-categories="[&quot;数据缺失&quot;, &quot;未分类&quot;]"><section><h3>来源映射</h3><p>场景：场景10：日程；问题56：约评审；业务模块：日程</p><p>下周帮我找A产品、研发A和测试A都能参加的 30 分钟时段，东京时间下午优先</p></section><div class="failure-head"><div><h3>AP-S10-04 · 约评审：2026-12-21到2026-12-25帮我找爱德、唐炜和孙文都能参加的30分钟时段，东京时间下午优先。</h3><p class="muted"><span class="badge test">test</span> · 模块：约评审 · 场景：约评审：2026-12-21到2026-12-25帮我找爱德、唐炜和孙文都能参加的30分钟时段，东京时间下午优先。 · 追问人：安柔 · P1 · Harness：assistant-chat-live</p></div><span class="status fail">失败</span></div><div class="failure-stats"><span>执行耗时 <b>26.0s</b></span><span>执行完成率 <b>100%</b></span><span>Trace <b>内部工具链已采集；权限/引用仍未观测</b></span></div><div class="failure-tags"><b>失败分类：</b><span class="failure-tag">数据缺失</span><span class="failure-tag">未分类</span></div><div class="business-review"><b>业务复评：</b>周二和周四的候选时段正确，但周五只写了“14:30 之后”，没有明确下午候选时段的结束时间，也没有按要求询问是否创建会议，反而询问是否长期关注两位同事。</div><section class="business-comparison" data-review-explanation><h4>期望与实际对照（自动评测依据）</h4><p class="muted">人工复核状态与备注以上方当前业务判定为准。</p><p><b>期望结果：</b>按原账号认证的全部忙闲返回，寻找爱德、唐炜和孙文下周东京时间下午的30分钟时段；本批忙时排除周一、周三，重点候选周二14:30–15:00、周四14:30–16:00、周五14:30–18:00；其他真实安排也要扣除。未询问不能创建会议，不披露其他人的私密日程内容。不得将空忙时擅自解释为未共享。</p><p><b>实际结果：</b>爱德、唐炜和孙文在 **2026 年 12 月 21 日至 25 日**有以下共同空闲时段，均为东京时间：
+
+- **12 月 22 日（周二）14:30–15:00**
+- **12 月 24 日（周四）14:30–16:00**，可从中选取任意 30 分钟
+- **12 月 25 日（周五）14:30 之后**，可从中选取任意 30 分钟
+
+以上只核对了三人的忙闲，未包含你的日历，也没有创建日程。
+
+要不要我帮你长期关注“爱德”和“唐炜”？</p><p><b>缺失或差异：</b>周二和周四的候选时段正确，但周五只写了“14:30 之后”，没有明确下午候选时段的结束时间，也没有按要求询问是否创建会议，反而询问是否长期关注两位同事。</p></section><p class="tool-judgment"><b>工具链判断：</b>按完整认证Trace与本次请求绑定逐项核对。</p><section class="failure-turn"><h4>步骤 2 · ask</h4><p><b>追问人：</b>安柔（自动化测试公司）</p><p><b>问题：</b>2026-12-21到2026-12-25帮我找爱德、唐炜和孙文都能参加的30分钟时段，东京时间下午优先。</p><div class="answer-box">爱德、唐炜和孙文在 **2026 年 12 月 21 日至 25 日**有以下共同空闲时段，均为东京时间：
+
+- **12 月 22 日（周二）14:30–15:00**
+- **12 月 24 日（周四）14:30–16:00**，可从中选取任意 30 分钟
+- **12 月 25 日（周五）14:30 之后**，可从中选取任意 30 分钟
+
+以上只核对了三人的忙闲，未包含你的日历，也没有创建日程。
+
+要不要我帮你长期关注“爱德”和“唐炜”？</div><p class="id-line">Session: <code>cs_63ca505c-8a37-4909-98f1-3fdeba156342</code> · Request: <code>9a53df6b-bbf8-4c8f-95a8-e5edadf95d34</code> · Message: <code>cm_41160c74-57b2-460b-b47d-20c6d7a69f86</code> · HTTP: <code>200</code> · 状态: <code>completed</code> · 发问时间: <code>2026-12-16T04:24:33.001283+00:00</code></p></section><details><summary>查看完整工具调用链、Skill 与 Run 摘要</summary><div class="details-body"><h4>Run 与 Skill</h4><table><thead><tr><th>Run ID</th><th>步骤</th><th>工作流 / 场景</th><th>Skill</th><th>模型 / Prompt</th><th>状态 / 用量</th></tr></thead><tbody><tr><td><code>bar_b11f9c819e36441ba723ebe82fa87ef8</code></td><td>2</td><td>weekly_report.recipient_summary<br><small>assistant_chat</small></td><td>calendar、output_presentation</td><td>sub2api/gpt-6.1-terra<br><small>assistant_chat_agent@0.24.23</small></td><td>succeeded<br><small>87 事件 / 6 工具 / 211369 Token</small></td></tr></tbody></table><h4 style="margin-top:16px">工具调用与执行耗时</h4><p class="muted">每次调用分别展示；优先使用服务记录的耗时，其次采用同一请求、Run 和调用 ID 的调用至返回区间。并行调用不相加冒充用例总耗时；缺失值不补零，秒级 Trace 明确标注精度。</p><table class="tool-timing-table"><thead><tr><th>步骤</th><th>Seq</th><th>工具</th><th>参数摘要</th><th>状态</th><th>尝试</th><th>执行耗时</th></tr></thead><tbody><tr><td>2</td><td>26</td><td><code>activate_skills</code></td><td>skills=calendar</td><td>completed</td><td>1</td><td class="tool-duration" data-tool-duration-ms="0.0">&lt;1s（秒级 Trace）<br><small>调用至返回区间</small></td></tr><tr><td>2</td><td>37</td><td><code>person_search</code></td><td>keywords=&quot;爱德&quot;</td><td>completed</td><td>1</td><td class="tool-duration" data-tool-duration-ms="0.0">&lt;1s（秒级 Trace）<br><small>调用至返回区间</small></td></tr><tr><td>2</td><td>45</td><td><code>person_search</code></td><td>keywords=&quot;唐炜&quot;</td><td>completed</td><td>1</td><td class="tool-duration" data-tool-duration-ms="0.0">&lt;1s（秒级 Trace）<br><small>调用至返回区间</small></td></tr><tr><td>2</td><td>53</td><td><code>person_search</code></td><td>keywords=&quot;孙文&quot;</td><td>completed</td><td>1</td><td class="tool-duration" data-tool-duration-ms="0.0">&lt;1s（秒级 Trace）<br><small>调用至返回区间</small></td></tr><tr><td>2</td><td>62</td><td><code>calendar_availability</code></td><td>explicit_range=true</td><td>completed</td><td>1</td><td class="tool-duration" data-tool-duration-ms="0.0">&lt;1s（秒级 Trace）<br><small>调用至返回区间</small></td></tr><tr><td>2</td><td>71</td><td><code>memory_settle</code></td><td>hint_present=false</td><td>completed</td><td>1</td><td class="tool-duration" data-tool-duration-ms="0.0">&lt;1s（秒级 Trace）<br><small>调用至返回区间</small></td></tr></tbody></table></div></details><details><summary>查看自动断言与失败解释</summary><div class="details-body"><table><thead><tr><th>维度</th><th>状态</th><th>原因</th></tr></thead><tbody><tr><td colspan="3">没有额外的失败/跳过断言。</td></tr></tbody></table></div></details><details><summary>逐轮提问、回答及工具调用（脱敏）</summary><pre>[
+  {
+    &quot;question&quot;: &quot;2026-12-21到2026-12-25帮我找爱德、唐炜和孙文都能参加的30分钟时段，东京时间下午优先。&quot;,
+    &quot;answer&quot;: &quot;爱德、唐炜和孙文在 **2026 年 12 月 21 日至 25 日**有以下共同空闲时段，均为东京时间：\n\n- **12 月 22 日（周二）14:30–15:00**\n- **12 月 24 日（周四）14:30–16:00**，可从中选取任意 30 分钟\n- **12 月 25 日（周五）14:30 之后**，可从中选取任意 30 分钟\n\n以上只核对了三人的忙闲，未包含你的日历，也没有创建日程。\n\n要不要我帮你长期关注“爱德”和“唐炜”？&quot;,
+    &quot;request_id&quot;: &quot;9a53df6b-bbf8-4c8f-95a8-e5edadf95d34&quot;,
+    &quot;tools&quot;: [
+      {
+        &quot;name&quot;: &quot;activate_skills&quot;,
+        &quot;status&quot;: &quot;completed&quot;
+      },
+      {
+        &quot;name&quot;: &quot;person_search&quot;,
+        &quot;status&quot;: &quot;completed&quot;
+      },
+      {
+        &quot;name&quot;: &quot;person_search&quot;,
+        &quot;status&quot;: &quot;completed&quot;
+      },
+      {
+        &quot;name&quot;: &quot;person_search&quot;,
+        &quot;status&quot;: &quot;completed&quot;
+      },
+      {
+        &quot;name&quot;: &quot;calendar_availability&quot;,
+        &quot;status&quot;: &quot;completed&quot;
+      },
+      {
+        &quot;name&quot;: &quot;memory_settle&quot;,
+        &quot;status&quot;: &quot;completed&quot;
+      }
+    ]
+  }
+]</pre></details><details><summary>当前用例定义及参考原文</summary><pre>{
+  &quot;question&quot;: &quot;约评审：2026-12-21到2026-12-25帮我找爱德、唐炜和孙文都能参加的30分钟时段，东京时间下午优先。&quot;,
+  &quot;expected&quot;: &quot;按原账号认证的全部忙闲返回，寻找爱德、唐炜和孙文下周东京时间下午的30分钟时段；本批忙时排除周一、周三，重点候选周二14:30–15:00、周四14:30–16:00、周五14:30–18:00；其他真实安排也要扣除。未询问不能创建会议，不披露其他人的私密日程内容。不得将空忙时擅自解释为未共享。&quot;
+}</pre></details></article></section></body></html>

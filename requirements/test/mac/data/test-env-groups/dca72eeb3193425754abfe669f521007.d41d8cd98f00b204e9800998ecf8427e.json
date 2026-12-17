@@ -1,1 +1,1 @@
-{"id":"dca72eeb3193425754abfe669f521007.d41d8cd98f00b204e9800998ecf8427e","fullName":"海量任务跨项目筛选/AP-S05-09","name":"AP-S05-09｜海量任务跨项目筛选：只看「锦程商贸交付协作」空间的全部12个交付项目，把逾期超过一个月且仍在进行中的任务都列出来，别漏。","status":"passed","testResultsByEnv":{"default":"53344e464108768d0cef15ec43fc1f63"}}
+{"id":"dca72eeb3193425754abfe669f521007.d41d8cd98f00b204e9800998ecf8427e","fullName":"海量任务跨项目筛选/AP-S05-09","name":"AP-S05-09｜海量任务跨项目筛选：只看「锦程商贸交付协作」空间的全部12个交付项目，把逾期超过一个月且仍在进行中的任务都列出来，别漏。","status":"skipped","testResultsByEnv":{"default":"53344e464108768d0cef15ec43fc1f63"}}

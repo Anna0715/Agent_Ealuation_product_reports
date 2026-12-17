@@ -158,7 +158,7 @@ function currentCase(){const id=location.hash.slice(1).split('/')[0];return curr
 function openReview(row,status=''){
  const source=row?.review_source?.assets_url?row.review_source:row?.source||sources.find(s=>s.assets_url);
  if(!source?.assets_url){stateLabel.textContent='尚未执行，没有可复核的原始执行';return;}
- host.open({url:source.assets_url,reportId:source.identity.report_id,digest:source.identity.source_digest,caseId:row?.case_id||'',status,mode:row?'edit':'login'});
+ host.open({url:source.assets_url,reportId:source.identity.report_id,digest:source.identity.source_digest,caseId:row?.case_id||'',status,mode:row?'edit':'login',loginFirst:!!row&&!auth.authenticated});
 }
 login.onclick=()=>openReview(null);
 const inline=document.createElement('span');inline.className='requirement-current-select';
