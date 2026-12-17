@@ -51,6 +51,96 @@ function showToolFlow(doc,card,row){
  flow.append(note);
  table.before(flow);
 }
+// The product report carries a small, execution-bound projection of its sources.
+// Read the existing item judgments without updating metrics or manual verdicts.
+function showProductExpectation(doc,card,row){
+ const view=row.product_expectation,metrics=row.evaluation_metrics;
+ if(!view||row.suite!=='product_evaluation'||view.execution!==metrics?.execution_key||
+    metrics.binding?.case_id!==row.case_id||metrics.binding.environment!==row.environment)return;
+ const comparison=card.querySelector('.business-comparison');
+ const original=[...(comparison?.children||[])].find(n=>n.querySelector(':scope>b')?.textContent.trim()==='期望结果：');
+ if(!original)return;
+ const recall=metrics.dimensions.recall;
+ const items=recall.items||[];
+ const missing=items.filter(x=>x.matches===false);
+ const covered=items.filter(x=>x.matches===true);
+ const node=(tag,text,cls)=>{
+  const el=doc.createElement(tag);
+  if(cls)el.className=cls;
+  if(text)el.textContent=text;
+  return el;
+ };
+ const section=node('section',null,'product-expected');
+ section.setAttribute('aria-label','本次期望结果');
+ const head=node('div',null,'pe-heading');
+ head.append(node('strong','期望结果'));
+ if(items.length){
+  head.append(node('span','已覆盖 '+covered.length+' / '+items.length));
+  if(missing.length)head.append(node('span','未覆盖 '+missing.length+' 项','pe-missing'));
+ }
+ section.append(head);
+ const criterion=node('div',null,'pe-criterion');
+ criterion.append(node('b','判断标准'),node('span',view.criterion));
+ section.append(criterion);
+ const list=(parent,group,kind)=>{
+  const ol=node('ul',null,'pe-list');
+  for(const item of group){
+   const li=node('li');
+   li.append(node('span',kind==='miss'?'未覆盖':'已覆盖',kind==='miss'?'pe-missing':'pe-covered'),node('span',item.text));
+   ol.append(li);
+  }
+  parent.append(ol);
+ };
+ const fold=(parent,label)=>{
+  const details=node('details');
+  details.append(node('summary',label));
+  parent.append(details);
+  return details;
+ };
+ if(items.length){
+  section.append(node('b','应答要点与业务数据'));
+  if(missing.length)list(section,missing,'miss');
+  if(covered.length){
+   const parent=covered.length>6?fold(section,'已覆盖的 '+covered.length+' 项'):section;
+   list(parent,covered,'hit');
+  }
+ }else{
+  section.append(node('div','本例无需逐项列出业务数据。','pe-note'));
+ }
+ for(const gap of row.review_explanation?.coverage_gaps||[])section.append(node('div',gap,'pe-note'));
+ const sources=view.sources;
+ sources.forEach((s,i)=>{
+  if(s.document){
+   section.append(node('b','《开发者平台建设方案》'));
+   for(const line of s.document)section.append(node('div',line));
+  }
+  const round=sources.length>1?'第 '+(i+1)+' 轮 · ':'';
+  if(s.tasks?.length){
+   const detail=fold(section,round+'相关任务记录 · '+s.tasks.length+' 条（东京时间）');
+   for(const line of s.tasks)detail.append(node('div',line,'pe-task'));
+  }
+  section.append(node('div',round+'数据核对时间（东京） '+s.time+(s.updated?' · 变更后 '+s.updated:''),'pe-note'));
+ });
+ const style=node('style',`
+  .product-expected{margin:10px 0 12px;padding:10px 0;border-block:1px solid #dce4ec;line-height:1.65;overflow-wrap:anywhere;color:#243348}
+  .pe-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;font-size:13px;font-weight:600;color:#40516b}
+  .pe-heading strong{font-size:15px;color:#172742}
+  .pe-criterion{display:flex;align-items:baseline;gap:10px;margin:6px 0 10px}
+  .pe-criterion b,.pe-list li>span:first-child{flex:none}
+  .pe-list{list-style:none;margin:4px 0 8px;padding:0}
+  .pe-list li{display:flex;align-items:baseline;gap:10px;margin:0;padding:4px 0}
+  .pe-list li+li,.pe-task+.pe-task{border-top:1px solid #edf0f4}
+  .pe-list li>span:first-child{font-size:12px;font-weight:600}
+  .pe-covered{color:#176744}.pe-missing{color:#b42332}
+  .product-expected details{margin:5px 0;padding:0}
+  .product-expected summary{cursor:pointer;color:#375592;font-weight:600;padding:3px 0}
+  .pe-task{padding:4px 0}
+  .pe-note{margin-top:5px;font-size:12px;color:#54657a}
+  @media(max-width:450px){.pe-criterion{display:block}.pe-criterion b{display:block}.pe-list li{gap:7px}}
+ `);
+ doc.head.append(style);
+ original.replaceWith(section);
+}
 // Only compact the embedded view. Standalone evidence keeps its original context.
 export function compactEvidence(doc,row){
  const body=doc?.body;
@@ -77,6 +167,7 @@ export function compactEvidence(doc,row){
  if(elapsed?.textContent.startsWith('执行耗时')&&Number.isFinite(row.latency_ms))source.append(elapsed);
  if(source.children.length>1)card.append(source);
  showToolFlow(doc,card,row);
+ showProductExpectation(doc,card,row);
  const turns=[...card.querySelectorAll(':scope>.failure-turn')].filter(t=>/·\s*(ask|continue)\s*$/i.test(t.querySelector('h4')?.textContent||''));
  if(!turns.length)return;
  const style=doc.createElement('style');
