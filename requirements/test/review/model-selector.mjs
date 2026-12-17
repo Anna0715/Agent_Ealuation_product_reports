@@ -97,7 +97,54 @@ function showProductExpectation(doc,card,row){
   parent.append(details);
   return details;
  };
- if(items.length){
+ const sources=view.sources;
+ const raw=view.originals;
+ if(raw&&raw.links?.length===Math.max(1,items.length)){
+  const data=items.length?items:[{text:view.criterion,matches:null}];
+  const grouped=data.map((item,i)=>({item,index:i,...raw.links[i]}));
+  grouped.sort((a,b)=>Number(a.item.matches)-Number(b.item.matches));
+  const table=node('table',null,'pe-compare');
+  const tr=table.createTHead().insertRow();
+  for(const title of ['覆盖状态','原始业务数据','评测要点']){
+   const th=node('th',title);
+   th.scope='col';tr.append(th);
+  }
+  const tbody=table.createTBody();
+  const record=(cell,key)=>{
+   const v=raw.records[key],block=node('div',null,'pe-record');
+   block.dataset.source=key;
+   block.append(node('div',v.label,'pe-origin'));
+   if(v.text)block.append(node('div',v.text,'pe-verbatim'));
+   if(v.media&&/^[0-9a-f]{24}\.png$/.test(v.media)){
+    const link=node('a'),img=node('img');
+    link.href=new URL('./product-originals/'+v.media,import.meta.url).href;
+    link.target='_blank';link.rel='noopener noreferrer';
+    img.alt=v.label;img.src=link.href;img.loading='lazy';
+    link.append(img);block.append(link);
+   }
+   cell.append(block);
+  };
+  for(const {item,index,refs,shared} of grouped){
+   const tr=tbody.insertRow();
+   tr.dataset.point=index;
+   const flag=tr.insertCell();
+   flag.textContent=item.matches===null?'不适用':item.matches?'已覆盖':'未覆盖';
+   flag.className=item.matches===null?'':item.matches?'pe-covered':'pe-missing';
+   const cell=tr.insertCell();
+   const hasMany=refs.length>3;
+   if(shared)cell.append(node('div','共同依据 · '+refs.length+' 条','pe-origin'));
+   if(hasMany){
+    record(cell,refs[0]);
+    const more=fold(cell,'其余 '+(refs.length-1)+' 条原始记录');
+    for(const key of refs.slice(1))record(more,key);
+   }else for(const key of refs)record(cell,key);
+   const point=tr.insertCell();
+   point.append(node('span',item.text,'pe-point'));
+   if(raw.scope?.[index])point.append(node('div',raw.scope[index],'pe-note'));
+  }
+  section.append(table);
+  if(!items.length)section.append(node('div','本例无需逐项列出业务数据。','pe-note'));
+ }else if(items.length){
   section.append(node('b','应答要点与业务数据'));
   if(missing.length)list(section,missing,'miss');
   if(covered.length){
@@ -108,14 +155,13 @@ function showProductExpectation(doc,card,row){
   section.append(node('div','本例无需逐项列出业务数据。','pe-note'));
  }
  for(const gap of row.review_explanation?.coverage_gaps||[])section.append(node('div',gap,'pe-note'));
- const sources=view.sources;
  sources.forEach((s,i)=>{
-  if(s.document){
+  if(!raw&&s.document){
    section.append(node('b','《开发者平台建设方案》'));
    for(const line of s.document)section.append(node('div',line));
   }
   const round=sources.length>1?'第 '+(i+1)+' 轮 · ':'';
-  if(s.tasks?.length){
+  if(!raw&&s.tasks?.length){
    const detail=fold(section,round+'相关任务记录 · '+s.tasks.length+' 条（东京时间）');
    for(const line of s.tasks)detail.append(node('div',line,'pe-task'));
   }
@@ -136,6 +182,29 @@ function showProductExpectation(doc,card,row){
   .product-expected summary{cursor:pointer;color:#375592;font-weight:600;padding:3px 0}
   .pe-task{padding:4px 0}
   .pe-note{margin-top:5px;font-size:12px;color:#54657a}
+  table.pe-compare{width:100%;min-width:0;table-layout:fixed;border-collapse:collapse;margin:10px 0;font-size:14px}
+  .pe-compare th,.pe-compare td{vertical-align:top;text-align:left;white-space:normal;padding:10px 8px;border:0;border-bottom:1px solid #e1e6ec;line-height:1.6;overflow-wrap:anywhere}
+  .pe-compare th{background:#f4f6f9;color:#36485e;font-size:13px;font-weight:600}
+  .pe-compare th:first-child{width:66px}
+  .pe-compare th:nth-child(2){width:46%}
+  .pe-compare td:first-child{font-weight:600;white-space:nowrap;font-size:13px}
+  .pe-compare .pe-covered{color:#166844}.pe-compare .pe-missing{color:#b42332}
+  .pe-origin{color:#57677b;font-size:12px;margin-bottom:2px}
+  .pe-verbatim{white-space:pre-wrap}
+  .pe-record+.pe-record{margin-top:7px}
+  .pe-record img{display:block;max-width:100%;height:auto}
+  .pe-compare details{padding:0;border:0;margin:0}
+  .pe-compare summary{padding:0}
+  .pe-compare details[open] summary{margin-bottom:6px}
+  @media(max-width:520px){
+   .pe-compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+   table.pe-compare,.pe-compare tbody,.pe-compare tr,.pe-compare td{display:block;width:auto}
+   .pe-compare tr{padding:9px 0;border-top:1px solid #dce4ec}
+   .pe-compare td{border:0;padding:2px 0}
+   .pe-compare td:nth-child(2)::before,.pe-compare td:last-child::before{display:block;font-size:12px;font-weight:600;color:#495b70}
+   .pe-compare td:nth-child(2)::before{content:'原始业务数据'}
+   .pe-compare td:last-child::before{content:'评测要点';margin-top:4px}
+  }
   @media(max-width:450px){.pe-criterion{display:block}.pe-criterion b{display:block}.pe-list li{gap:7px}}
  `);
  doc.head.append(style);
