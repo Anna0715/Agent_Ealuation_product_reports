@@ -25,7 +25,7 @@
       const address=new URL(params.get('assets')||'',location.href);
       const product=location.pathname.startsWith('/Agent_Ealuation_product_reports/');
       const match=product
-        ? address.pathname.match(/^\/Agent_Ealuation_product_reports\/reports\/(test)\/(product-evaluation-[a-z0-9-]+)\/cloud-review\/current\/$/)
+        ? address.pathname.match(/^\/Agent_Ealuation_product_reports\/reports\/(test)\/(product-[a-z0-9]+(?:-[a-z0-9]+)*)\/cloud-review\/current\/$/)
         : address.pathname.match(/^\/Agent_Ealuation_tests_reports\/reports\/(test|pre)\/(review-[a-f0-9]{24})\/cloud-review\/current\/$/);
       if(address.origin!==location.origin||address.search||address.hash||!match||!/^review-[a-f0-9]{24}$/.test(reportId)||(!product&&match[2]!==reportId)||!/^[a-f0-9]{64}$/.test(digest||''))throw Error('复核页面来源无效，请从报告重新打开。');
       identity={environment:match[1],run_id:product?'agent-product-evaluation:'+match[2]:null};document.body.dataset.reportEnvironment=identity.environment;

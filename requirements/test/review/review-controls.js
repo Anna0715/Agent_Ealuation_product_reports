@@ -51,7 +51,7 @@
       const address=new URL(url,location.href);
       const product=location.pathname.startsWith('/Agent_Ealuation_product_reports/');
       const validPath=product
-        ? /^\/Agent_Ealuation_product_reports\/reports\/test\/product-evaluation-[a-z0-9-]+\/cloud-review\/current\/$/.test(address.pathname)
+        ? /^\/Agent_Ealuation_product_reports\/reports\/test\/product-[a-z0-9]+(?:-[a-z0-9]+)*\/cloud-review\/current\/$/.test(address.pathname)
         : /^\/Agent_Ealuation_tests_reports\/reports\/(test|pre)\/review-[a-f0-9]{24}\/cloud-review\/current\/$/.test(address.pathname);
       if(address.origin!==location.origin||!validPath||!/^review-[a-f0-9]{24}$/.test(reportId))throw Error('复核页面来源无效');
       const pendingEdit=mode==='edit'&&loginFirst?{url,reportId,digest,caseId,status,mode}:null;
