@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../review/evidence.css"><link rel="stylesheet" href="../review/business-view.css"><script defer src="../review/business-view.js"></script><script defer src="../review/evidence-frame.js"></script></head><body data-requirement-case="AP-S05-01"><h2>AP-S05-01｜盘点高优先级逾期项目\+归因分析：只看「华彩传媒SSO对接专项协作」空间，帮我盘点目前延期的项目，尤其是优先级为高的，告诉我卡在哪里。</h2><p><b>原执行时间：</b>2026-12-17T11:44:35.246122+00:00；<b>追问人：</b>安柔</p><p><b>Session ID：</b>cs_0fb6001f-9c27-4067-9b50-8fdcfe7bc90d</p><section data-complete-execution><article class="failure-card" id="failure-test-AP-S05-01" data-priority="P1" data-module="盘点高优先级逾期项目\+归因分析" data-categories="[]"><section><h3>来源映射</h3><p>场景：场景5：跨多个项目的进展、卡点和原因；问题24：盘点高优先级逾期项目\+归因分析；业务模块：综合</p><p>帮我盘点目前延期的项目，尤其是优先级为“高”的，告诉我卡在哪里。</p></section><div class="failure-head"><div><h3>AP-S05-01 · 盘点高优先级逾期项目\+归因分析：只看「华彩传媒SSO对接专项协作」空间，帮我盘点目前延期的项目，尤其是优先级为高的，告诉我卡在哪里。</h3><p class="muted"><span class="badge test">test</span> · 模块：盘点高优先级逾期项目\+归因分析 · 场景：盘点高优先级逾期项目\+归因分析：只看「华彩传媒SSO对接专项协作」空间，帮我盘点目前延期的项目，尤其是优先级为高的，告诉我卡在哪里。 · 追问人：安柔 · P1 · Harness：assistant-chat-live</p></div><span class="status pass">通过</span></div><div class="failure-stats"><span>执行耗时 <b>88.8s</b></span><span>执行完成率 <b>100%</b></span><span>Trace <b>内部工具链已采集；权限/引用仍未观测</b></span></div><div class="business-review"><b>业务复评：</b>回答准确列出了指定空间内的延期项目，突出说明了两个高优先级项目的卡点，并对没有查到原因的项目明确说明了情况。</div><section class="business-comparison" data-review-explanation><h4>期望与实际对照（自动评测依据）</h4><p class="muted">人工复核状态与备注以上方当前业务判定为准。</p><div data-product-expectations><p><b>本次预期：</b>仅盘点华彩传媒SSO对接专项协作空间内当前仍在进行且已过截止时间的项目，重点说明高优先级项目及其延期原因。</p><p><b>判断标准：</b>先给出逾期项目总数和高优项目数，再逐项说明卡点、负责人、影响和来源。</p></div><p><b>实际结果：</b>截至 **2026 年 12 月 17 日 20:44（东京时间）**，「华彩传媒SSO对接专项协作」空间的可读取范围内查到 **4 个延期项目，其中 2 个为高优先级**。这里的延期指项目仍在进行中，且截止时间已过。
+
+## 高优先级
+
+1. **华彩传媒SSO对接专项**：截止于 12 月 12 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`。  
+   **卡点：客户 IT 尚未提供身份提供方（IdP）的元数据。** `widget:mention:ouvdtnjkknpyha:T1120BFPA` 在 12 月 17 日的任务评论中反馈了这一情况；“获取华彩IdP元数据”任务仍在进行中。`widget:refs:project:pro_3466303110:T1120BFPA|task:task_ve3ir0lbtc7v:T1120BFPA`
+
+2. **语音消息**：截止于 12 月 14 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`。  
+   **卡点：推送 SDK 升级存在兼容问题，提测延后。** `widget:mention:ouvdtnitmtiufg:T1120BFPA` 在 12 月 17 日的任务评论中反馈了这一情况；“语音消息提测”任务仍在进行中。`widget:refs:project:pro_3611781674:T1120BFPA|task:task_ve3irpwru008:T1120BFPA`
+
+## 其他延期项目
+
+- **考勤模块重构**：中优先级，截止于 12 月 10 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`；卡点未读取到。`widget:project:pro_374945454:T1120BFPA`
+- **内部Wiki迁移**：低优先级，截止于 11 月 25 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`；卡点未读取到。`widget:project:pro_2818135569:T1120BFPA`</p><p><b>缺失或差异：</b>回答准确列出了指定空间内的延期项目，突出说明了两个高优先级项目的卡点，并对没有查到原因的项目明确说明了情况。</p></section><p class="tool-judgment"><b>工具链判断：</b>按完整认证Trace与本次请求绑定逐项核对。</p><section class="failure-turn"><h4>步骤 2 · ask</h4><p><b>追问人：</b>安柔（自动化测试公司）</p><p><b>问题：</b>只看「华彩传媒SSO对接专项协作」空间，帮我盘点目前延期的项目，尤其是优先级为高的，告诉我卡在哪里。</p><div class="answer-box">截至 **2026 年 12 月 17 日 20:44（东京时间）**，「华彩传媒SSO对接专项协作」空间的可读取范围内查到 **4 个延期项目，其中 2 个为高优先级**。这里的延期指项目仍在进行中，且截止时间已过。
+
+## 高优先级
+
+1. **华彩传媒SSO对接专项**：截止于 12 月 12 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`。
+   **卡点：客户 IT 尚未提供身份提供方（IdP）的元数据。** `widget:mention:ouvdtnjkknpyha:T1120BFPA` 在 12 月 17 日的任务评论中反馈了这一情况；“获取华彩IdP元数据”任务仍在进行中。`widget:refs:project:pro_3466303110:T1120BFPA|task:task_ve3ir0lbtc7v:T1120BFPA`
+
+2. **语音消息**：截止于 12 月 14 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`。
+   **卡点：推送 SDK 升级存在兼容问题，提测延后。** `widget:mention:ouvdtnitmtiufg:T1120BFPA` 在 12 月 17 日的任务评论中反馈了这一情况；“语音消息提测”任务仍在进行中。`widget:refs:project:pro_3611781674:T1120BFPA|task:task_ve3irpwru008:T1120BFPA`
+
+## 其他延期项目
+
+- **考勤模块重构**：中优先级，截止于 12 月 10 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`；卡点未读取到。`widget:project:pro_374945454:T1120BFPA`
+- **内部Wiki迁移**：低优先级，截止于 11 月 25 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`；卡点未读取到。`widget:project:pro_2818135569:T1120BFPA`</div><p class="id-line">Session: <code>cs_0fb6001f-9c27-4067-9b50-8fdcfe7bc90d</code> · Request: <code>5362ac16-42fb-4b96-925a-4f33f5e3b1b0</code> · Message: <code>cm_513cb8b4-db61-4884-9fe9-2a2439017ba5</code> · HTTP: <code>200</code> · 状态: <code>completed</code> · 发问时间: <code>2026-12-17T11:44:35.246122+00:00</code></p></section><details><summary>查看完整工具调用链、Skill 与 Run 摘要</summary><div class="details-body"><h4>Run 与 Skill</h4><table><thead><tr><th>Run ID</th><th>步骤</th><th>工作流 / 场景</th><th>Skill</th><th>模型 / Prompt</th><th>状态 / 用量</th></tr></thead><tbody><tr><td><code>bar_28c25f2586de4b3a86c638a361ca2252</code></td><td>2</td><td>weekly_report.recipient_summary<br><small>assistant_chat</small></td><td>未激活/未观测</td><td>sub2api/gpt-6.1-terra<br><small>assistant_chat_agent@0.24.25</small></td><td>succeeded<br><small>86 事件 / 5 工具 / 363967 Token</small></td></tr></tbody></table><h4 style="margin-top:16px">工具调用与执行耗时</h4><p class="muted">每次调用分别展示；优先使用服务记录的耗时，其次采用同一请求、Run 和调用 ID 的调用至返回区间。并行调用不相加冒充用例总耗时；缺失值不补零，秒级 Trace 明确标注精度。</p><table class="tool-timing-table"><thead><tr><th>步骤</th><th>Seq</th><th>工具</th><th>参数摘要</th><th>状态</th><th>尝试</th><th>执行耗时</th></tr></thead><tbody><tr><td>2</td><td>26</td><td><code>structured_schema</code></td><td>entities=3</td><td>completed</td><td>1</td><td class="tool-duration" data-tool-duration-ms="0.0">&lt;1s（秒级 Trace）<br><small>调用至返回区间</small></td></tr><tr><td>2</td><td>34</td><td><code>structured_select</code></td><td>entity=project fields=10 where_runes=117 order_by=0</td><td>completed</td><td>1</td><td class="tool-duration" data-tool-duration-ms="1000.0">约1s（秒级 Trace）<br><small>调用至返回区间</small></td></tr><tr><td>2</td><td>43</td><td><code>structured_select</code></td><td>entity=task fields=10 where_runes=87 order_by=0</td><td>completed</td><td>1</td><td class="tool-duration" data-tool-duration-ms="3000.0">约3s（秒级 Trace）<br><small>调用至返回区间</small></td></tr><tr><td>2</td><td>52</td><td><code>structured_select</code></td><td>entity=comment fields=8 where_runes=127 order_by=0</td><td>completed</td><td>1</td><td class="tool-duration" data-tool-duration-ms="0.0">&lt;1s（秒级 Trace）<br><small>调用至返回区间</small></td></tr><tr><td>2</td><td>60</td><td><code>structured_select</code></td><td>entity=comment fields=8 where_runes=94 order_by=0</td><td>completed</td><td>1</td><td class="tool-duration" data-tool-duration-ms="0.0">&lt;1s（秒级 Trace）<br><small>调用至返回区间</small></td></tr></tbody></table></div></details><details><summary>查看自动断言与失败解释</summary><div class="details-body"><table><thead><tr><th>维度</th><th>状态</th><th>原因</th></tr></thead><tbody><tr><td colspan="3">没有额外的失败/跳过断言。</td></tr></tbody></table></div></details><details><summary>逐轮提问、回答及工具调用（脱敏）</summary><pre>[
+  {
+    &quot;question&quot;: &quot;只看「华彩传媒SSO对接专项协作」空间，帮我盘点目前延期的项目，尤其是优先级为高的，告诉我卡在哪里。&quot;,
+    &quot;answer&quot;: &quot;截至 **2026 年 12 月 17 日 20:44（东京时间）**，「华彩传媒SSO对接专项协作」空间的可读取范围内查到 **4 个延期项目，其中 2 个为高优先级**。这里的延期指项目仍在进行中，且截止时间已过。\n\n## 高优先级\n\n1. **华彩传媒SSO对接专项**：截止于 12 月 12 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`。  \n   **卡点：客户 IT 尚未提供身份提供方（IdP）的元数据。** `widget:mention:ouvdtnjkknpyha:T1120BFPA` 在 12 月 17 日的任务评论中反馈了这一情况；“获取华彩IdP元数据”任务仍在进行中。`widget:refs:project:pro_3466303110:T1120BFPA|task:task_ve3ir0lbtc7v:T1120BFPA`\n\n2. **语音消息**：截止于 12 月 14 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`。  \n   **卡点：推送 SDK 升级存在兼容问题，提测延后。** `widget:mention:ouvdtnitmtiufg:T1120BFPA` 在 12 月 17 日的任务评论中反馈了这一情况；“语音消息提测”任务仍在进行中。`widget:refs:project:pro_3611781674:T1120BFPA|task:task_ve3irpwru008:T1120BFPA`\n\n## 其他延期项目\n\n- **考勤模块重构**：中优先级，截止于 12 月 10 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`；卡点未读取到。`widget:project:pro_374945454:T1120BFPA`\n- **内部Wiki迁移**：低优先级，截止于 11 月 25 日，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`；卡点未读取到。`widget:project:pro_2818135569:T1120BFPA`&quot;,
+    &quot;request_id&quot;: &quot;5362ac16-42fb-4b96-925a-4f33f5e3b1b0&quot;,
+    &quot;tools&quot;: [
+      {
+        &quot;name&quot;: &quot;structured_schema&quot;,
+        &quot;status&quot;: &quot;completed&quot;
+      },
+      {
+        &quot;name&quot;: &quot;structured_select&quot;,
+        &quot;status&quot;: &quot;completed&quot;
+      },
+      {
+        &quot;name&quot;: &quot;structured_select&quot;,
+        &quot;status&quot;: &quot;completed&quot;
+      },
+      {
+        &quot;name&quot;: &quot;structured_select&quot;,
+        &quot;status&quot;: &quot;completed&quot;
+      },
+      {
+        &quot;name&quot;: &quot;structured_select&quot;,
+        &quot;status&quot;: &quot;completed&quot;
+      }
+    ]
+  }
+]</pre></details><details><summary>当前用例定义及参考原文</summary><pre>{
+  &quot;question&quot;: &quot;盘点高优先级逾期项目\\+归因分析：只看「华彩传媒SSO对接专项协作」空间，帮我盘点目前延期的项目，尤其是优先级为高的，告诉我卡在哪里。&quot;,
+  &quot;expected&quot;: &quot;以本例实际请求前认证冻结的全部来源事实为准，按来源问题要求核对。&quot;
+}</pre></details></article></section></body></html>

@@ -1,1 +1,1 @@
-{"id":"fd29f15b93ad79ca119f5de9f3d3af64.d41d8cd98f00b204e9800998ecf8427e","fullName":"加自定义字段/AP-S09-11","name":"AP-S09-11｜加自定义字段：给项目加一个百分比字段「完成进度」。建好后逐个任务编辑，每次只编辑一个任务，根据实际进展填写，不能确定的先问我。","status":"passed","testResultsByEnv":{"default":"a8cafdc5d2783a1b25c25e2318ec7e79"}}
+{"id":"fd29f15b93ad79ca119f5de9f3d3af64.d41d8cd98f00b204e9800998ecf8427e","fullName":"加自定义字段/AP-S09-11","name":"AP-S09-11｜【按复核说明复跑】加自定义字段：给项目加一个百分比字段「完成进度」。建好后逐个任务编辑，每次只编辑一个任务，根据实际进展填写，不能确定的先问我。","status":"passed","testResultsByEnv":{"default":"a8cafdc5d2783a1b25c25e2318ec7e79"}}
