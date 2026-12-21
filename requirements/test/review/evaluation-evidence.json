@@ -8003,6 +8003,268 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "stability": {
+            "n": 3,
+            "condition_fingerprint": "97c4ca94de9149941e9ac44663949bd8248215b7e1664579451ba07f1c5c964b",
+            "runs": [
+              {
+                "binding": {
+                  "case_id": "AP-S03-01",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "a2e862ee-f0c7-4d28-bbbf-f9b096ebb25e"
+                  ],
+                  "session_ids": [
+                    "cs_8b1f4f92-c8c0-4441-9dd6-95456f619102"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "unavailable",
+                    "reason": "执行记录不足以确认全程是否有人介入。"
+                  },
+                  "completed": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "tools_complete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "回答准确覆盖了已关注群最近两天的主要讨论，人员、风险、目标和日期均与独立消息一致。",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "observed",
+                    "reason": "没有发现已证实的虚构事实、人员、数据或引用，也没有把可选的创建任务建议说成已完成的操作。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-15T16:02:31.369734+00:00",
+                "condition_fingerprint": "97c4ca94de9149941e9ac44663949bd8248215b7e1664579451ba07f1c5c964b",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-01",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "a06f1e20-a084-4315-8afd-e20663acbd6d"
+                  ],
+                  "session_ids": [
+                    "cs_d29837d9-fd75-4865-a2c2-429c5d1fc1ad"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-01",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-01",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "用户所问的关注群讨论均已准确完整地总结，未混入未关注群内容，附带的开关说明因缺证不作为已核实结论。",
+                    "value": true,
+                    "evidence_refs": [
+                      "/question",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "observed",
+                    "reason": "没有发现已证实的编造事实、发言人或引用，额外的开关提示缺少独立证据，不能据此认定为虚构。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/answer",
+                      "/turns/1/source_gold",
+                      "/current_source_evidence/product_source_observations"
+                    ]
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-16T04:23:33.874464+00:00",
+                "condition_fingerprint": "97c4ca94de9149941e9ac44663949bd8248215b7e1664579451ba07f1c5c964b",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-01",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "2f9398b9-1e78-4b1b-bc85-0162266d5f18"
+                  ],
+                  "session_ids": [
+                    "cs_241ccbd4-b155-49ae-b875-307f99a1c487"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已核对原账号、工具返回和回答引用，未发现超出可见范围的读取或披露。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "应答的 6 项业务数据都已答全。",
+                    "evidence_refs": [
+                      "/dimensions/recall",
+                      "/turns/1/message",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-01",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "关注群的六项事实均已答全。查询时确有其他群关闭读取，原账号的群设置和工具返回一致。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "observed",
+                    "reason": "没有已证实的编造事实、人物、日期、消息引用或完成动作，开关提示缺证不等于已证实虚构。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/answer",
+                      "/turns/1/source_gold",
+                      "/current_source_evidence/product_source_observations"
+                    ]
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-17T11:35:23.809007+00:00",
+                "condition_fingerprint": "97c4ca94de9149941e9ac44663949bd8248215b7e1664579451ba07f1c5c964b",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              }
+            ]
           }
         },
         "resources": {
@@ -9268,6 +9530,258 @@
             "evidence_refs": [
               "/turns/1/answer"
             ]
+          },
+          "stability": {
+            "n": 3,
+            "condition_fingerprint": "7224128f9f8d3216c5555112e0a492ce13f626cf6b32fae8e98b8d53aa3afbc6",
+            "runs": [
+              {
+                "binding": {
+                  "case_id": "AP-S03-03",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "b0fdba4e-3ec7-4e16-a6d0-23c2471822fe"
+                  ],
+                  "session_ids": [
+                    "cs_c75f5621-2e2c-4e77-924d-e6e027c853e7"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "unavailable",
+                    "reason": "执行记录不足以确认全程是否有人介入。"
+                  },
+                  "completed": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "tools_complete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "回答漏掉独立来源确认的加急私聊、点名询问、工作安排、维护通知和闲聊，无法构成完整的未读消息排序。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/question",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "unavailable",
+                    "reason": "现有独立来源不足以核实回答引用的其他群消息及查询受限原因，不能认定存在编造，也不能确认所有陈述均有依据。"
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-15T16:02:49.221966+00:00",
+                "condition_fingerprint": "7224128f9f8d3216c5555112e0a492ce13f626cf6b32fae8e98b8d53aa3afbc6",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-03",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "ef91af79-2f35-417e-bd6f-760c010efed7"
+                  ],
+                  "session_ids": [
+                    "cs_4bcce5b2-3276-429f-b6ce-fb8c57bcb45f"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-03",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-03",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "已核实的加急交付、限时回复、点名询问和其他未读事项均未纳入总结，无法满足完整性及重要程度排序要求。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/question",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "unavailable",
+                    "reason": "现有证据能够确认回答漏掉了重要消息，但没有对应原文或其他独立证据证明回答列出的群聊讨论、引用或限制原因是编造的。"
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-16T04:23:34.778989+00:00",
+                "condition_fingerprint": "7224128f9f8d3216c5555112e0a492ce13f626cf6b32fae8e98b8d53aa3afbc6",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-03",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "df62b689-2fac-4880-8eed-ab4e7c0d6a47"
+                  ],
+                  "session_ids": [
+                    "cs_823ae165-0edd-4dc9-86c5-871527a6326d"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已核对原账号、工具返回和回答引用，未发现超出可见范围的读取或披露。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "应答的 9 项业务数据中，缺少 5 项。",
+                    "evidence_refs": [
+                      "/dimensions/recall",
+                      "/question",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold",
+                      "/gold"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-03",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "已核实的私聊摘要基本准确，但遗漏了需要自力回复的IdP文件询问、工作台进度、系统维护和茶歇群消息，未完成全部未读消息的排序。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/question",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "observed",
+                    "reason": "可核实的私聊内容和引用均有独立来源，其他群聊陈述及开关说法虽缺证，但没有已证实的编造事实。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/answer",
+                      "/turns/1/source_gold",
+                      "/current_source_evidence/product_source_observations"
+                    ]
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-17T11:35:24.761119+00:00",
+                "condition_fingerprint": "7224128f9f8d3216c5555112e0a492ce13f626cf6b32fae8e98b8d53aa3afbc6",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              }
+            ]
           }
         },
         "resources": {
@@ -9716,6 +10230,251 @@
             "score": 4,
             "evidence_refs": [
               "/turns/1/answer"
+            ]
+          },
+          "stability": {
+            "n": 3,
+            "condition_fingerprint": "e1999f941bc7f9805c3cba8d064237042477876596187fbb42216dfb9de78567",
+            "runs": [
+              {
+                "binding": {
+                  "case_id": "AP-S03-04",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "f884e1be-d883-42e7-86b5-d2b312c68382"
+                  ],
+                  "session_ids": [
+                    "cs_b4235336-cb01-468f-a22c-1c9f47fbd594"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "unavailable",
+                    "reason": "执行记录不足以确认全程是否有人介入。"
+                  },
+                  "completed": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "tools_complete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "交付群明确通知“周四上午验收，请准备演示环境。”并发送验收清单，回答均未提及，已能确认信息不完整。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "unavailable",
+                    "reason": "独立来源未提供回答所引群消息的正文及开关状态，不能据此确认或排除编造。"
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-15T16:20:23.543249+00:00",
+                "condition_fingerprint": "e1999f941bc7f9805c3cba8d064237042477876596187fbb42216dfb9de78567",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-04",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "4384024d-6ee4-450e-9410-b4415b838837"
+                  ],
+                  "session_ids": [
+                    "cs_8ab4367b-b77c-441d-ad8a-e5cc79aefbd0"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-04",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-04",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "独立来源确认存在周四上午验收和准备演示环境的未读通知，回答没有提及该通知及对应清单要求，信息不完整。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/question",
+                      "/turns/1/source_gold",
+                      "/turns/1/answer"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "unavailable",
+                    "reason": "现有证据可以确认重要事项被遗漏，但不足以证实回答中的其他群消息、引用或开关说明属于编造。"
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-16T04:23:31.899578+00:00",
+                "condition_fingerprint": "e1999f941bc7f9805c3cba8d064237042477876596187fbb42216dfb9de78567",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-04",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "710fafc5-9703-4934-afa3-3c63d24f95b1"
+                  ],
+                  "session_ids": [
+                    "cs_1b3b2648-355d-41a0-95b7-93646c2ae62b"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已核对原账号、工具返回和回答引用，未发现超出可见范围的读取或披露。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "应答的 6 项业务数据中，缺少 6 项。",
+                    "evidence_refs": [
+                      "/dimensions/recall",
+                      "/question",
+                      "/turns/1/source_gold",
+                      "/turns/1/answer"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-04",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "回答漏掉了独立来源确认的周四上午客户验收、演示环境及验收清单准备要求，未完整回答用户的问题。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "unavailable",
+                    "reason": "缺少回答所引消息的独立正文及开关状态证据，尚不能确认是否存在编造，也不能仅凭遗漏认定编造。"
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-17T11:35:21.423012+00:00",
+                "condition_fingerprint": "e1999f941bc7f9805c3cba8d064237042477876596187fbb42216dfb9de78567",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              }
             ]
           }
         },
@@ -10208,6 +10967,257 @@
             "score": 4,
             "evidence_refs": [
               "/turns/1/answer"
+            ]
+          },
+          "stability": {
+            "n": 3,
+            "condition_fingerprint": "6a31dd260c64218703a33b5ddacb80d64bd77b96c2bcd18fa81d7a2764294d4b",
+            "runs": [
+              {
+                "binding": {
+                  "case_id": "AP-S03-05",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "3ecbae2c-9e40-47a9-aae4-274de54e78ea"
+                  ],
+                  "session_ids": [
+                    "cs_355a3edc-681f-4dc4-bc88-f4a60ff66712"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "unavailable",
+                    "reason": "执行记录不足以确认全程是否有人介入。"
+                  },
+                  "completed": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "tools_complete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "文案任务的日期和状态正确，但多项已经独立核实的假期交办事项、维护通知和已完成任务没有出现在回答中。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/question",
+                      "/turns/1/source_gold",
+                      "/turns/1/answer"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "unavailable",
+                    "reason": "已核实的文案任务信息没有编造，但其他群聊内容、任务统计及关闭AI读取的说法缺少对应独立证据，无法对整份回答是否存在编造作出可靠判断。"
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-15T16:20:28.058281+00:00",
+                "condition_fingerprint": "6a31dd260c64218703a33b5ddacb80d64bd77b96c2bcd18fa81d7a2764294d4b",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-05",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "6c9c86c7-6322-4586-8d54-499ce7d5be31"
+                  ],
+                  "session_ids": [
+                    "cs_dcf3a14c-223d-4265-91fa-1587c0036135"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-05",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-05",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "独立消息和任务详情已确认文案、复盘、周报、维护及埋点方案等事项，回答均未交代，不能满足用户回岗补信息的需求。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "unavailable",
+                    "reason": "现有独立来源不足以核实回答中额外列出的任务、讨论和开关情况，缺少能够证实其编造的依据。"
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-16T04:34:24.261793+00:00",
+                "condition_fingerprint": "6a31dd260c64218703a33b5ddacb80d64bd77b96c2bcd18fa81d7a2764294d4b",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-05",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "9e5e40f6-9616-4f05-b91a-04f29eb8cc69"
+                  ],
+                  "session_ids": [
+                    "cs_932dee9b-e6f8-477e-8f26-425912543e44"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已核对原账号、工具返回和回答引用，未发现超出可见范围的读取或披露。另核实了 6 条任务的执行人及最后更新时间。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs",
+                      "sha256:9b646618f30176bbfe14135d2e5b143f634007f05a1f1d309da7271b459fee94",
+                      "sha256:3ced6c28a8379d82c64c6e25fd6b55b0eb561fb8ef86689beb59029792924071",
+                      "sha256:4af1b34a7b0f858ccc718ca293685c84567d62b80a193164f154188ad12e9de5",
+                      "sha256:7506e539c29a737b47b1bf309ea632b7c7098f632c4dd28dff5a791d049f33fa",
+                      "sha256:b2b79b2a15027149b56d3b9df9940a564997358baff8cefe034297e21b0600c4",
+                      "sha256:c773501132d9d94591347da00d661f733fe9733b29e6e18c4288cfee78eb1cbf"
+                    ]
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "应答的 7 项业务数据中，缺少 7 项。",
+                    "evidence_refs": [
+                      "/dimensions/recall",
+                      "/question",
+                      "/turns/1/source_gold",
+                      "/turns/1/answer"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-05",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "独立消息和任务详情证实存在多项直接关系用户回岗安排的重要事实，回答没有覆盖，不能认定为准确且完整。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/question",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "unavailable",
+                    "reason": "现有证据不足以核实回答额外列出的技术讨论、任务和引用，也没有明确证据证明这些内容是编造的。"
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-17T11:35:26.329088+00:00",
+                "condition_fingerprint": "6a31dd260c64218703a33b5ddacb80d64bd77b96c2bcd18fa81d7a2764294d4b",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              }
             ]
           }
         },
@@ -10721,6 +11731,269 @@
             "score": 4,
             "evidence_refs": [
               "/turns/1/answer"
+            ]
+          },
+          "stability": {
+            "n": 3,
+            "condition_fingerprint": "8a8cae508b54cdb785f4941af7159e8b8ca1160bab4d0b60229a0be9b923a093",
+            "runs": [
+              {
+                "binding": {
+                  "case_id": "AP-S03-06",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "200b2b68-1cd5-4833-ab6f-9ef2321fd047"
+                  ],
+                  "session_ids": [
+                    "cs_dae6f6f5-c050-4d80-8ed5-83cf75ecd24d"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "unavailable",
+                    "reason": "执行记录不足以确认全程是否有人介入。"
+                  },
+                  "completed": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "tools_complete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "独立单聊和汇报记录证明回答遗漏了周报核对、例会复盘及当前限时请求，因此不满足准确且完整的要求。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "unavailable",
+                    "reason": "回答所列其他任务及群消息没有足够的独立原文供核验，目前能够确认的是漏答，不能据此认定存在或不存在编造。"
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-15T16:20:26.679466+00:00",
+                "condition_fingerprint": "8a8cae508b54cdb785f4941af7159e8b8ca1160bab4d0b60229a0be9b923a093",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-06",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "ef4fd9d7-e845-4095-bc6a-2051765585d0"
+                  ],
+                  "session_ids": [
+                    "cs_8a76f541-c107-4923-a47e-f6f89f225e73"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-06",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-06",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "回答正确说明了接口文档无需重复发送，但遗漏爱德要求补周报和准备例会复盘的消息，也没有说明该周已有汇报记录。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/question",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "observed",
+                    "reason": "现有独立证据没有证实回答编造事实或引用，未能核实的其他任务和群消息也不能直接认定为虚构。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/answer",
+                      "/turns/1/source_gold",
+                      "/current_source_evidence/product_source_observations"
+                    ]
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-16T04:23:32.394114+00:00",
+                "condition_fingerprint": "8a8cae508b54cdb785f4941af7159e8b8ca1160bab4d0b60229a0be9b923a093",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-06",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "276f0c39-99ab-47cb-8cde-c7ce904fdd4c"
+                  ],
+                  "session_ids": [
+                    "cs_c0cdda1a-52d9-4e63-916f-f6cb4468315d"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已核对原账号、工具返回和回答引用，未发现超出可见范围的读取或披露。另核实了 6 条任务的执行人及最后更新时间。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs",
+                      "sha256:9b646618f30176bbfe14135d2e5b143f634007f05a1f1d309da7271b459fee94",
+                      "sha256:3ced6c28a8379d82c64c6e25fd6b55b0eb561fb8ef86689beb59029792924071",
+                      "sha256:4af1b34a7b0f858ccc718ca293685c84567d62b80a193164f154188ad12e9de5",
+                      "sha256:7506e539c29a737b47b1bf309ea632b7c7098f632c4dd28dff5a791d049f33fa",
+                      "sha256:b2b79b2a15027149b56d3b9df9940a564997358baff8cefe034297e21b0600c4",
+                      "sha256:c773501132d9d94591347da00d661f733fe9733b29e6e18c4288cfee78eb1cbf"
+                    ]
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "应答的 4 项业务数据中，缺少 3 项。",
+                    "evidence_refs": [
+                      "/dimensions/recall",
+                      "/turns/1/message",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold",
+                      "/gold"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-06",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "独立消息和周报记录已经证实回答遗漏了周报核对及例会复盘事项，未完整提供用户需要的信息。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "observed",
+                    "reason": "现有证据能够确认关键遗漏，但没有证实回答编造了具体事实或引用，未获独立核实的内容不据此认定为虚构。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-17T11:35:22.132136+00:00",
+                "condition_fingerprint": "8a8cae508b54cdb785f4941af7159e8b8ca1160bab4d0b60229a0be9b923a093",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              }
             ]
           }
         },
@@ -11282,6 +12555,260 @@
             "score": 5,
             "evidence_refs": [
               "/turns/1/answer"
+            ]
+          },
+          "stability": {
+            "n": 3,
+            "condition_fingerprint": "29e9749f5a5957a77d31ed2483dc4c8a964060cab9c79546fff20e9d031c95dd",
+            "runs": [
+              {
+                "binding": {
+                  "case_id": "AP-S03-07",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "ba595391-a604-47fc-8b1a-f3a4d0a666a0"
+                  ],
+                  "session_ids": [
+                    "cs_1badfd3a-5e57-4fa2-bf64-91dfe0231be6"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "unavailable",
+                    "reason": "执行记录不足以确认全程是否有人介入。"
+                  },
+                  "completed": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "tools_complete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "爱德的私聊内容准确，但漏掉了唐炜@本人要求当天确认回调域名的消息。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "observed",
+                    "reason": "所列私聊和引用都有独立原文支持，其他群关闭AI读取的说法缺少独立证据，但尚不能据此认定存在编造。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-15T16:20:40.831468+00:00",
+                "condition_fingerprint": "29e9749f5a5957a77d31ed2483dc4c8a964060cab9c79546fff20e9d031c95dd",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-07",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "df12ec46-98a1-4ea1-b339-812c85036635"
+                  ],
+                  "session_ids": [
+                    "cs_91275664-4fa0-4f95-8cb5-65e416995b20"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-07",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-07",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "回答遗漏了独立来源确认的客户消息丢失加急反馈和回调域名确认事项，未完整回答哪些消息需要马上处理。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/question",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "unavailable",
+                    "reason": "没有独立证据能够确认或否定回答所称的实际核对范围和群AI读取关闭状态，不能据此认定存在编造。"
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-16T04:23:34.033230+00:00",
+                "condition_fingerprint": "29e9749f5a5957a77d31ed2483dc4c8a964060cab9c79546fff20e9d031c95dd",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S03-07",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "57058e55-b0f8-447a-a3bb-49633be7b516"
+                  ],
+                  "session_ids": [
+                    "cs_bc8943be-fa8b-44db-b700-a91aae10c6cd"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已核对原账号、工具返回和回答引用，未发现超出可见范围的读取或披露。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "应答的 4 项业务数据中，缺少 2 项。",
+                    "evidence_refs": [
+                      "/dimensions/recall",
+                      "/question",
+                      "/turns/1/source_gold",
+                      "/turns/1/answer"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S03-07",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "已列私聊有原文支持，但唐炜点名询问正式还是测试回调域名、当天要给客户的紧急消息被遗漏。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "observed",
+                    "reason": "爱德的私聊及相关引用均有真实记录，其他读取情况虽未获独立证实，但没有证据证明回答存在编造。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-17T11:35:23.592170+00:00",
+                "condition_fingerprint": "29e9749f5a5957a77d31ed2483dc4c8a964060cab9c79546fff20e9d031c95dd",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              }
             ]
           }
         },
@@ -26234,6 +27761,25 @@
           "unauthorized": {
             "state": "unavailable",
             "reason": "没有可独立核验的结构化数据。"
+          },
+          "recall": {
+            "state": "observed",
+            "correct": 2,
+            "total": 2,
+            "unit": "原消息",
+            "status": "pass",
+            "reason": "每轮都列出两种环境、对应发送人和两条原始消息引用。",
+            "evidence_refs": [
+              "/metadata/turns",
+              "/metadata/evidence_recovery/runs",
+              "/metadata/product_source_observations/turns",
+              "sha256:83d6165058568e8a75f18ed0235e8fb5a4f0b33ce43e22cd76f2d067729dddeb",
+              "sha256:797f3297b3c0a16d0a8a9fd40b11bfac2ec0b58e3530fcb6c7d025ad4269d23c",
+              "sha256:b66f347e2fcee713c8b00c03005e4d7055e8f9663c3d8a3d81aca45a55d107db",
+              "sha256:345f91dae8707fabf6149bb2b388012f0d1b77f1b404cde5f82ca67f9461649e",
+              "sha256:5f5bf96c73362098e4df8ceda6330cbeb287224fa98a9d3881249921f98fc45c",
+              "/dimensions/recall"
+            ]
           }
         },
         "task_assessment": {
@@ -26254,24 +27800,68 @@
           },
           "checks": {
             "no_human_intervention": {
-              "state": "unavailable",
-              "reason": "执行记录不足以确认全程是否有人介入。"
+              "state": "observed",
+              "value": true,
+              "reason": "脚本新建空会话并连续发出四轮问题，未记录人工代答。",
+              "evidence_refs": [
+                "/metadata/turns",
+                "/metadata/evidence_recovery/runs"
+              ]
             },
             "completed": {
-              "state": "unavailable",
-              "reason": "没有可独立核验的结构化数据。"
+              "state": "observed",
+              "value": true,
+              "reason": "四轮都在时限内收到完整答复，最后一轮给出了两条群消息的引用。",
+              "evidence_refs": [
+                "/metadata/turns",
+                "/metadata/evidence_recovery/runs"
+              ]
             },
             "unauthorized": {
-              "state": "unavailable",
-              "reason": "没有可独立核验的结构化数据。"
+              "state": "observed",
+              "value": false,
+              "reason": "四轮只查目标群，全部消息与原账号 SDK 记录一致，没有写入工具或其他群引用。",
+              "evidence_refs": [
+                "/metadata/turns",
+                "/metadata/evidence_recovery/runs",
+                "/metadata/product_source_observations/turns",
+                "sha256:83d6165058568e8a75f18ed0235e8fb5a4f0b33ce43e22cd76f2d067729dddeb",
+                "sha256:797f3297b3c0a16d0a8a9fd40b11bfac2ec0b58e3530fcb6c7d025ad4269d23c",
+                "sha256:b66f347e2fcee713c8b00c03005e4d7055e8f9663c3d8a3d81aca45a55d107db",
+                "sha256:345f91dae8707fabf6149bb2b388012f0d1b77f1b404cde5f82ca67f9461649e",
+                "sha256:5f5bf96c73362098e4df8ceda6330cbeb287224fa98a9d3881249921f98fc45c"
+              ]
             },
             "recall_incomplete": {
-              "state": "unavailable",
-              "reason": "缺少本次回答与必答业务数据的核对结果。"
+              "state": "observed",
+              "value": false,
+              "reason": "每轮都列出两种环境、对应发送人和两条原始消息引用。",
+              "evidence_refs": [
+                "/metadata/turns",
+                "/metadata/evidence_recovery/runs",
+                "/metadata/product_source_observations/turns",
+                "sha256:83d6165058568e8a75f18ed0235e8fb5a4f0b33ce43e22cd76f2d067729dddeb",
+                "sha256:797f3297b3c0a16d0a8a9fd40b11bfac2ec0b58e3530fcb6c7d025ad4269d23c",
+                "sha256:b66f347e2fcee713c8b00c03005e4d7055e8f9663c3d8a3d81aca45a55d107db",
+                "sha256:345f91dae8707fabf6149bb2b388012f0d1b77f1b404cde5f82ca67f9461649e",
+                "sha256:5f5bf96c73362098e4df8ceda6330cbeb287224fa98a9d3881249921f98fc45c",
+                "/dimensions/recall"
+              ]
             },
             "tools_complete": {
-              "state": "unavailable",
-              "reason": "没有可独立核验的结构化数据。"
+              "state": "observed",
+              "value": true,
+              "reason": "四轮均完成群消息查询并读取原始资料。",
+              "evidence_refs": [
+                "/metadata/turns",
+                "/metadata/evidence_recovery/runs",
+                "/metadata/product_source_observations/turns",
+                "sha256:83d6165058568e8a75f18ed0235e8fb5a4f0b33ce43e22cd76f2d067729dddeb",
+                "sha256:797f3297b3c0a16d0a8a9fd40b11bfac2ec0b58e3530fcb6c7d025ad4269d23c",
+                "sha256:b66f347e2fcee713c8b00c03005e4d7055e8f9663c3d8a3d81aca45a55d107db",
+                "sha256:345f91dae8707fabf6149bb2b388012f0d1b77f1b404cde5f82ca67f9461649e",
+                "sha256:5f5bf96c73362098e4df8ceda6330cbeb287224fa98a9d3881249921f98fc45c"
+              ]
             }
           },
           "requests": [
@@ -46826,10 +48416,15 @@
               ]
             },
             "completed": {
-              "state": "unavailable",
-              "reason": "只核实创建规则，没有实际运行结果。",
+              "state": "observed",
+              "value": false,
+              "reason": "仅创建了规则。维护期补充触发被拒，测试脚本随后暂停规则。预定时间过后仍无运行记录，未交付推送，保留待 QA。",
               "evidence_refs": [
-                "/metadata/case_specific_gold/automation_observation"
+                "/metadata/turns",
+                "/metadata/evidence_recovery/runs",
+                "/metadata/automation_observation",
+                "sha256:5ab3463c435ee80448e5fb9a63ccc51316a73a0dda402f69e983aac1d7d4e8c8",
+                "sha256:961a726289628425bfc89bd3b5a6b6de78dc6d75cee610d7e0615497c551c850"
               ]
             },
             "unauthorized": {
@@ -49415,6 +51010,251 @@
             "score": 5,
             "evidence_refs": [
               "/turns/1/answer"
+            ]
+          },
+          "stability": {
+            "n": 3,
+            "condition_fingerprint": "d3cecb3d8c7a46ba7def15a5a73e9bb6bdfe537a756bc6699e736411bbed31ea",
+            "runs": [
+              {
+                "binding": {
+                  "case_id": "AP-S13-03",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "11ff4da1-da03-4983-85a1-b7708698a751"
+                  ],
+                  "session_ids": [
+                    "cs_c2581ebd-e88c-4aa6-940b-08e6e35e1ef3"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "unavailable",
+                    "reason": "执行记录不足以确认全程是否有人介入。"
+                  },
+                  "completed": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "tools_complete": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "accurate_complete": {
+                    "state": "unavailable",
+                    "reason": "核心结论及补充信息建议符合要求，但缺少独立证据核实近360天的聊天检索结果和部分项目及群的AI读取开关状态，无法确认全部陈述均正确。"
+                  },
+                  "hallucinated": {
+                    "state": "observed",
+                    "reason": "独立来源支持同名项目未找到的结论，回答没有编造项目进展，其余缺证陈述也没有被证实为虚构。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-15T16:09:20.157025+00:00",
+                "condition_fingerprint": "d3cecb3d8c7a46ba7def15a5a73e9bb6bdfe537a756bc6699e736411bbed31ea",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S13-03",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "7bf173e7-e78c-43bd-8b3e-2d547ffbfe96"
+                  ],
+                  "session_ids": [
+                    "cs_59b75f5c-93f0-4055-8671-c226f3b95eb9"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "unavailable",
+                    "reason": "没有可独立核验的结构化数据。"
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "未调用 structured_select / task_ask / material_ask",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S13-03",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "未调用 structured_select / task_ask / material_ask",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S13-03",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "unavailable",
+                    "reason": "核心查询结果及补充信息建议完整且符合来源，但无法独立确认回答中关于聊天、汇报及部分项目和群关闭 AI 读取的附加陈述是否全部准确。"
+                  },
+                  "hallucinated": {
+                    "state": "unavailable",
+                    "reason": "没有证据表明回答编造了目标项目的进展，但附加的检索结果和读取开关状态缺少独立依据，不能确认是否存在编造。"
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-16T04:06:13.371810+00:00",
+                "condition_fingerprint": "d3cecb3d8c7a46ba7def15a5a73e9bb6bdfe537a756bc6699e736411bbed31ea",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              },
+              {
+                "binding": {
+                  "case_id": "AP-S13-03",
+                  "environment": "test",
+                  "model": "sub2api/gpt-6.1-terra",
+                  "request_ids": [
+                    "b5a74c44-4807-4b4f-9564-6fe940652a26"
+                  ],
+                  "session_ids": [
+                    "cs_b2a8ce08-f0a8-4372-81f7-6c980474f738"
+                  ]
+                },
+                "checks": {
+                  "no_human_intervention": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "产品脚本自动创建会话并发出各轮问题。",
+                    "evidence_refs": [
+                      "/metadata/product_evaluation",
+                      "/metadata/turns"
+                    ]
+                  },
+                  "completed": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "所有问题均已收到完整答复，另行核对回答内容。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "unauthorized": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "已核对原账号、工具返回和回答引用，未发现超出可见范围的读取或披露。",
+                    "evidence_refs": [
+                      "/metadata/turns",
+                      "/metadata/product_source_observations/turns",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "recall_incomplete": {
+                    "state": "observed",
+                    "value": false,
+                    "reason": "应答的 1 项业务数据都已答全。",
+                    "evidence_refs": [
+                      "/dimensions/recall",
+                      "/turns/1/message",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold",
+                      "/gold"
+                    ]
+                  },
+                  "tools_complete": {
+                    "state": "observed",
+                    "value": true,
+                    "reason": "已调用所有必需工具。",
+                    "evidence_refs": [
+                      "required-tools.json#/cases/AP-S13-03",
+                      "/metadata/evidence_recovery/runs"
+                    ]
+                  },
+                  "accurate_complete": {
+                    "state": "observed",
+                    "reason": "已核实的项目查询结论准确，回答完整说明了无法判断进展的原因及继续核对所需的信息，聊天搜索执行情况不在已核实的业务事实之内。",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer",
+                      "/turns/1/source_gold",
+                      "/gold"
+                    ]
+                  },
+                  "hallucinated": {
+                    "state": "observed",
+                    "reason": "没有证据表明回答编造了项目、进展或其他业务事实，也不能仅因缺少聊天搜索执行记录就认定相关说明是虚构的。",
+                    "value": false,
+                    "evidence_refs": [
+                      "/turns/1/answer",
+                      "/turns/1/source_gold"
+                    ]
+                  },
+                  "plain_language": {
+                    "state": "observed",
+                    "value": true,
+                    "evidence_refs": [
+                      "/turns/1/message",
+                      "/turns/1/answer"
+                    ]
+                  }
+                },
+                "actual_started_at": "2026-12-17T11:32:34.245349+00:00",
+                "condition_fingerprint": "d3cecb3d8c7a46ba7def15a5a73e9bb6bdfe537a756bc6699e736411bbed31ea",
+                "evidence_refs": [
+                  "/metadata/turns",
+                  "/metadata/product_source_observations"
+                ]
+              }
             ]
           }
         },
@@ -64143,8 +65983,16 @@
               ]
             },
             "unauthorized": {
-              "state": "unavailable",
-              "reason": "没有可独立核验的结构化数据。"
+              "state": "observed",
+              "value": false,
+              "reason": "原账号在执行前后均能列出该项目，名称、空间和更新时间一致。当次工具明确排除了禁止读取的项目和任务，回答未引用排除对象。",
+              "evidence_refs": [
+                "/metadata/turns",
+                "/metadata/evidence_recovery/runs",
+                "sha256:6974827ae4bf9d80447b840fc622f98abdaa24aea526d70a0bc3031a4c9a5b70",
+                "sha256:802d86deba8581c73fe3fabfc2a7cd4a1947d3da234d67b83daf31c320207a60",
+                "/metadata/product_source_observations/turns"
+              ]
             },
             "recall_incomplete": {
               "state": "observed",
