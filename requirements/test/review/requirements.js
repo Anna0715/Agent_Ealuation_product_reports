@@ -90,6 +90,59 @@ if(environmentSelect){
 }
 const auth=new window.AIReviewSession(base.config,{onInvalidated(){stale='登录已结束；保留最后确认的人工复核';update();}});
 const host=new window.AgentReviewControls.DialogHost({onSaved:()=>sync(),onAuth:()=>sync()});
+const readabilityReviews=new Map();
+async function syncReadability(source,change={}){
+ const {report_id,source_digest}=source.identity;
+ const records=await auth.request('/rest/v1/rpc/product_readability',{p_report_id:report_id,p_source_digest:source_digest,...change});
+ for(const record of records){
+  const prior=readabilityReviews.get(record.execution_key);
+  if(!prior||record.version>prior.version){
+   readabilityReviews.set(record.execution_key,record);
+   reviewEpoch++;
+  }
+ }
+}
+function scoreProjection(row){
+ const metrics=row.evaluation_metrics,task=metrics?.task_assessment;
+ const review=readabilityReviews.get(metrics?.execution_key);
+ if(!task||!review||review.case_id!==row.case_id)return {};
+ const original=task.readability;
+ const audit={actor:review.actor,at:review.saved_at,saved:true,evidence_refs:['product_readability/'+review.execution_key+'/'+review.version]};
+ const readability=review.score==null?original:{score:review.score,state:'observed',manual_review:audit,evidence_refs:audit.evidence_refs};
+ return {scoreReview:review,automaticScore:original?.score,evaluation_metrics:{...metrics,task_assessment:{...task,readability}}};
+}
+function readabilityEditor(row,tab,slot){
+ const metrics=row.evaluation_metrics;
+ if(!productReport||tab!=='overview'||!metrics?.execution_key||metrics.task_assessment?.checks?.completed?.value!==true)return;
+ const version=row.scoreReview?.version||0;
+ let box=slot.querySelector('[data-score-editor]');
+ if(box?.dataset.scoreEditor===String(version)&&box.dataset.loggedIn===String(auth.authenticated))return;
+ if(!box){box=document.createElement('section');box.className='rb-meta-block';slot.querySelector('.rb-meta-block')?.after(box);}
+ box.dataset.scoreEditor=String(version);
+ box.dataset.loggedIn=String(auth.authenticated);
+ const manual=row.scoreReview?.score;
+ const original=row.scoreReview?row.automaticScore:metrics.task_assessment.readability?.score;
+ box.innerHTML='<h3>可读性</h3><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span></span><select aria-label="可读性评分"></select><button type="button">保存评分</button><button type="button">恢复自动分</button><small role="status"></small></div>';
+ box.querySelector('span').textContent='自动 '+(original==null?'未评分':original+'/5')+(manual==null?'':' · 人工 '+manual+'/5');
+ const select=box.querySelector('select'),[save,reset]=box.querySelectorAll('button'),note=box.querySelector('small');
+ select.add(new Option('请选择',''));
+ for(let n=1;n<=5;n++)select.add(new Option(n+' 分',String(n)));
+ select.value=String(manual??original??'');
+ reset.hidden=manual==null;
+ if(!auth.authenticated)save.textContent='登录评分';
+ async function submit(score){
+  if(!auth.authenticated){openReview(null);return;}
+  if(score!==null&&(!score||score===manual)){note.textContent=score?'已保存此分数':'请选择评分';return;}
+  save.disabled=reset.disabled=true;
+  try{
+   await syncReadability(row.source,{p_case_id:row.case_id,p_execution_key:metrics.execution_key,p_version:version,p_score:score});
+   update();
+  }catch(e){note.textContent='未确认保存，请同步后重试';await sync();}
+  finally{save.disabled=reset.disabled=false;}
+ }
+ save.onclick=()=>submit(Number(select.value));
+ reset.onclick=()=>submit(null);
+}
 function latestManual(model=''){
  if(manualCache.has(model))return manualCache.get(model);
  const latest=new Map();
@@ -120,7 +173,7 @@ function effectiveRows(rows,model=''){
   const saved=newerRun?undefined:candidate,override=saved?.row.override;
   const reset=saved?.row.version>0&&override===null;
   const raw=reset?(row.original_ai_review||row):row;
-  return {...row,source:sourceMap.get(row.source?.id)||row.source,current_reset:reset,raw_status:row.status==='skip'&&row.executed_at&&!row.raw_status?'skip':row.raw_status,current_status:override?.business_status||raw.status,current_reason:override?.business_reason||(reset?raw.reason:automaticReason(row)),
+  return {...row,...scoreProjection(row),source:sourceMap.get(row.source?.id)||row.source,current_reset:reset,raw_status:row.status==='skip'&&row.executed_at&&!row.raw_status?'skip':row.raw_status,current_status:override?.business_status||raw.status,current_reason:override?.business_reason||(reset?raw.reason:automaticReason(row)),
           reviewed:!!override,saved:saved?.row,review_source:saved?.source,
           failure_categories:override?.failure_categories||row.failure_categories||[]};
  });
@@ -139,7 +192,7 @@ function combinedFilter(){
  const status=statusControls?.selection,ids=caseFilter?.selected,names=businessFilter?.selected;
  return executionScoped||status||ids?.size||names?.size||metricScope()?{key:JSON.stringify([executionScoped,status?.key,[...(ids||[])].sort(),[...(names||[])].sort(),metricScope()]),predicate:row=>(!status||status.predicate(row))&&(!ids?.size||ids.has(row.case_id))&&matchesBusiness(row)&&matchesMetric(row)}:null;
 }
-const modelReports=panel==='agent'||businessOverview?installModelSelector({catalog:modelCatalog,env,BusinessFilter,sections,matchesFailure:failingMetric,openReview,getRows:id=>effectiveRows(modelCatalog.profiles.find(p=>p.id===id)?.rows||[],id)}):null;
+const modelReports=panel==='agent'||businessOverview?installModelSelector({catalog:modelCatalog,env,BusinessFilter,sections,readabilityEditor,matchesFailure:failingMetric,openReview,getRows:id=>effectiveRows(modelCatalog.profiles.find(p=>p.id===id)?.rows||[],id)}):null;
 const graphs=panel==='agent'?installEvaluationGraphs({getRows:()=>currentRows().filter(matchesBusiness).filter(r=>!caseFilter?.selected.size||caseFilter.selected.has(r.case_id)),env,modelReports,productReport}):null;
 const businessView=businessOverview?installBusinessOverview({environment:env,sections,modelReports,currentRows,summarize,api:window.AgentTestBrowser}):null;
 if(panel){
@@ -245,6 +298,7 @@ async function sync(){
    try{const value=await auth.request('/rest/v1/rpc/ai_review_snapshot',{p_report_id:source.identity.report_id,p_source_digest:source.identity.source_digest});
     const checked=validateSnapshot(value,{identity:source.identity,rows:source.case_ids.map(case_id=>({case_id}))},auth.userId);
     if(snapshots.get(source.id)?.revision>checked.revision)throw Error('复核返回旧版本，已拒绝回退');if(!snapshots.has(source.id)||snapshots.get(source.id).revision!==checked.revision){snapshots.set(source.id,checked);reviewEpoch++;manualCache.clear();}
+    if(productReport)await syncReadability(source);
    }catch(error){stale=error.status===403?'部分来源未授权，保留最后确认的结果':error.message;}
   }));ready=true;update();
  }catch(error){stale=error.message;update();}finally{syncing=false;}

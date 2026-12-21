@@ -275,7 +275,7 @@ export function compactEvidence(doc,row){
  });
 }
 
-export function installModelSelector({catalog,getRows,openReview,matchesFailure,env,BusinessFilter,sections}){
+export function installModelSelector({catalog,getRows,openReview,matchesFailure,env,BusinessFilter,sections,readabilityEditor}){
  if(catalog?.contract!=='agent_evaluation.model_reports.v1'||!catalog.profiles?.length)return null;
  const profiles=catalog.profiles,keys=new Set(profiles.map(p=>p.id)),requested=[...new Set((new URL(location.href).searchParams.get('models')||'').split(',').filter(Boolean))];
  let unavailable=requested.some(k=>!keys.has(k));
@@ -345,12 +345,14 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
    caseFilter=new api.CaseIdFilter(controls.querySelector('[data-model-case]'),values=>saveList('cases',values));
    caseFilter.setRows(scopedModelRows(selected[0]));syncFiltersFromUrl();
    browser=new api.ResultBrowser({root:browserRoot,controls,readabilityScore,groupBy:r=>[r.requirement||r.module||'业务用例',r.suite||'用例'],
+    refreshDetail:readabilityEditor,
     detail:(row,tab,slot)=>{
      if(tab==='overview'){
       slot.innerHTML=`<section class="rb-meta-block"><h3>执行信息</h3>${api.executionFields(row,[['模型',row.model],['版本',row.prompt_version||'未采集'],['实际执行时间',api.time(row.executed_at)],['来源报告',row.source.id]])}</section><section class="rb-description rb-conclusion"><h3>当前结论</h3><p>${esc(row.current_reason||row.reason)}</p></section>`;
       const f=document.createElement('iframe');f.className='rb-evidence-frame';f.title=row.case_id+' 完整执行证据';const evidenceURL=new URL(row.evidence_url,location.href);if(row.evidence_digest)evidenceURL.searchParams.set('evidence',row.evidence_digest);f.addEventListener('load',()=>compactEvidence(f.contentDocument,row));f.src=evidenceURL.href;f.referrerPolicy='no-referrer';slot.append(f);
      }else if(tab==='history')slot.innerHTML='<p class="rb-note">原执行和人工审计保留在本次来源报告，模型切换不创建新执行。</p><a href="'+esc(row.source_case_url)+'">查看原报告与复核审计</a>';
      else slot.innerHTML='<p class="rb-note">完整回答、请求响应、Trace和附件保留在概览中的原始执行证据。</p>';
+     readabilityEditor?.(row,tab,slot);
     },
     statusControl:r=>window.AgentReviewControls.select({...r,status:r.current_status||r.status},{title:'在对应模型的原始报告中复核'}),
     onSelect:id=>{const u=new URL(location.href);if(id)u.searchParams.set('modelCase',id);else u.searchParams.delete('modelCase');history.replaceState(history.state,'',u);}});

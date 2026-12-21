@@ -258,7 +258,8 @@ export function coreMetrics(summary){
    if(partial&&m.unavailable>0)badge+=chip('样本 · 待补证 '+m.unavailable,'warn')+(m.lower!=null?chip('全量范围 '+pct(m.lower)+'–'+pct(m.upper)):'');
   }else if(id==='readability'){
    if(m.mean!=null){val=m.mean.toFixed(2);unit=' / 5 分';color=m.mean>=4?'good':m.mean>=3?'warn':'bad'}
-   badge=chip('人工抽查 '+(m.manualCoverage==null?'—':Number((m.manualCoverage*100).toFixed(1))+'%')+'（需 ≥10%）',m.manualSampleMet?'good':'warn');
+   badge=chip('人工抽查 '+m.manualReviewed+'/'+m.denominator+' · '+(m.manualCoverage==null?'—':Number((m.manualCoverage*100).toFixed(1))+'%'),m.manualSampleMet?'good':'warn');
+   if(!m.manualSampleMet)badge+=chip('目标 ≥10%');
    foot='已核验 '+m.covered+' / '+m.denominator+(m.unavailable?' · 待补证 '+m.unavailable:'');
   }else if(id==='request_p95'){
    if(m.ms!=null){val=(m.ms/1000).toFixed(1);unit=' 秒'}
