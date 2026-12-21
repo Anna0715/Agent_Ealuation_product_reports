@@ -255,7 +255,7 @@ export function coreMetrics(summary){
    }
    if(id==='task_unauthorized')foot+=chip('红线 = 0，零容忍','bad');
    if(id==='timeliness'&&den<30)badge=chip('小样本 n='+den,'warn');
-   if(partial)badge+=chip('样本 · 待补证 '+m.unavailable,'warn')+(m.lower!=null?chip('全量范围 '+pct(m.lower)+'–'+pct(m.upper)):'');
+   if(partial&&m.unavailable>0)badge+=chip('样本 · 待补证 '+m.unavailable,'warn')+(m.lower!=null?chip('全量范围 '+pct(m.lower)+'–'+pct(m.upper)):'');
   }else if(id==='readability'){
    if(m.mean!=null){val=m.mean.toFixed(2);unit=' / 5 分';color=m.mean>=4?'good':m.mean>=3?'warn':'bad'}
    badge=chip('人工抽查 '+(m.manualCoverage==null?'—':Number((m.manualCoverage*100).toFixed(1))+'%')+'（需 ≥10%）',m.manualSampleMet?'good':'warn');
@@ -266,12 +266,17 @@ export function coreMetrics(summary){
   }else if(id==='achievement_cost'){
    const amount=m.mean??m.sampleMean;
    if(amount!=null)val='$'+amount.toFixed(2);
-   if(m.mean==null)badge=chip('样本 '+(m.sampleCount||0)+' / '+m.denominator,'warn')+chip('待补证 '+m.unavailable);
-   foot=m.tokenEstimate!=null?'Token 合计约 $'+m.tokenEstimate.toFixed(2):'完整费用 '+m.covered+' / '+m.denominator;
+   if(m.mean==null){
+    badge=chip('样本 '+m.sampleCount+'/'+m.denominator+' · 达标 '+m.samplePassed,'warn');
+    if(m.unavailable>0)badge+=chip('费用待补证 '+m.unavailable);
+    if(m.covered>m.sampleCount)badge+=chip('达标待确认 '+(m.covered-m.sampleCount));
+   }
+   foot=m.tokenEstimate!=null?m.estimateCount+' 条 Token 估算 $'+m.tokenEstimate.toFixed(2):'完整费用 '+m.covered+' / '+m.denominator;
   }else if(id==='stability_all'){
-   badge=chip('待重复执行');foot='暂无满足重复次数的样本';
+   badge=chip('待重复执行');foot='已满足重复核验 0 / '+m.denominator;
   }else foot='已核验 '+m.covered+' / '+m.denominator;
   if(!m.covered&&!m.estimateCount && id!=='stability_all'){badge=chip('未采集');foot=m.denominator?'已核验 0 / '+m.denominator:'暂无适用样本'}
+  if(m.completionUnknown>0)badge+=chip('完成状态待确认 '+m.completionUnknown,'warn');
   const tag=star?chip(partial?'部分采集':!ratio?'数据不足':color==='good'?'达标':'不达标',color):lower.includes(id)?'<span class="pm-down" title="越低越好">↓</span>':'';
   return '<div class="pm-card '+color+(star?' pm-star':'')+'" data-core-metric="'+id+'"><div class="pm-label">'+metricLabel(id,labels[id]||m.name)+tag+'</div><div class="pm-number"><b data-core-value="'+id+'">'+val+'<span>'+unit+'</span></b>'+extra+'</div><div class="pm-tags">'+badge+'</div>'+(star?bar:'')+'<div class="pm-foot">'+(star?'':bar)+foot+'</div></div>';
  }
