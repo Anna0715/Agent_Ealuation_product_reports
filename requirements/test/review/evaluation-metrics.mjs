@@ -1,5 +1,6 @@
 const definitionsURL=new URL('./task-metrics.mjs',import.meta.url);definitionsURL.search=new URL(import.meta.url).search;
-const {summarizeTasks,caseScore}=await import(definitionsURL);
+const {summarizeTasks,caseScore,retrievalCounts}=await import(definitionsURL);
+export const productRetrieval=row=>retrievalCounts(row,metricBinding(row));
 export const readabilityScore=row=>caseScore(row,metricBinding(row));
 // Explicit per-metric evidence only. Overall case verdicts never fill missing dimensions.
 export const GROUPS = [
@@ -109,6 +110,6 @@ export function drilldown(rows,key){
  const metric=tasks.metrics.find(m=>m.id===key);
  if(!metric)return null;
  const scope={...tasks.scopes.get(key),label:metric.name};
- if(metric.numerator==null)delete scope.no;
+ if(metric.numerator==null&&!metric.caseMean)delete scope.no;
  return scope;
 }

@@ -277,6 +277,11 @@ export function coreMetrics(summary){
    badge=chip('待重复执行');foot='已满足重复核验 0 / '+m.denominator;
   }else foot='已核验 '+m.covered+' / '+m.denominator;
   if(!m.covered&&!m.estimateCount && id!=='stability_all'){badge=chip('未采集');foot=m.denominator?'已核验 0 / '+m.denominator:'暂无适用样本'}
+  if(m.caseMean){
+   val=ratio?(100*rate).toFixed(2):'—';
+   badge=m.unavailable?chip('待补证 '+m.unavailable,'warn'):'';
+   foot='均值 · '+m.covered+' 例'+(m.excluded?' · 不适用 '+m.excluded:'');
+  }
   if(m.completionUnknown>0)badge+=chip('完成状态待确认 '+m.completionUnknown,'warn');
   const tag=star?chip(partial?'部分采集':!ratio?'数据不足':color==='good'?'达标':'不达标',color):lower.includes(id)?'<span class="pm-down" title="越低越好">↓</span>':'';
   return '<div class="pm-card '+color+(star?' pm-star':'')+'" data-core-metric="'+id+'"><div class="pm-label">'+metricLabel(id,labels[id]||m.name)+tag+'</div><div class="pm-number"><b data-core-value="'+id+'">'+val+'<span>'+unit+'</span></b>'+extra+'</div><div class="pm-tags">'+badge+'</div>'+(star?bar:'')+'<div class="pm-foot">'+(star?'':bar)+foot+'</div></div>';
@@ -285,7 +290,7 @@ export function coreMetrics(summary){
  const total=(label,n)=>'<div>'+label+'<b>'+n+'</b></div>';
  return '<article class="pm-board eg-core-panel"><div class="pm-head"><div><h2>核心产品评测指标</h2>任务级指标，不使用事实条目数替代</div><div class="pm-totals">'+total('真实执行',summary.executed)+total('已确认完成',summary.completed)+total('完成状态待确认',summary.completionUnknown)+'</div></div>'+
  '<div class="pm-key" title="颜色仅作展示参考。达标率目标 70%，越权率红线为 0。其他正向比例以 90% 和 70% 分档，反向比例以 1% 和 10% 分档，可读性以 4 分和 3 分分档。"><span class="good">达标</span><span class="warn">临界</span><span class="bad">不达标</span><span>数据不足</span>↓ 越低越好</div>'+
- group('任务质量',['achievement','completion','task_accuracy'])+group('可靠与安全',['task_hallucination','task_unauthorized','recall_incomplete','tool_recall'])+
+ group('任务质量',['achievement','completion','task_accuracy','product_precision','product_recall'])+group('可靠与安全',['task_hallucination','task_unauthorized','recall_incomplete','tool_recall'])+
  '<div class="pm-bottom">'+group('体验',['readability','timeliness'])+group('效率与稳定',['request_p95','achievement_cost','stability_all'])+'</div></article>';
 }
 

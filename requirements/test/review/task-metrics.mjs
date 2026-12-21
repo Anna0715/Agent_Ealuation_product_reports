@@ -55,6 +55,35 @@ function ratio(id,items,get,{completionUnknown=0}={}){
   lower:items.length&&completionUnknown===0?yes/items.length:null,upper:items.length&&completionUnknown===0?(yes+unknown)/items.length:null};
 }
 const percentile=(values,p)=>values.length?values.slice().sort((a,b)=>a-b)[Math.ceil(values.length*p)-1]:null;
+const validCount=n=>Number.isSafeInteger(n)&&n>=0;
+export function retrievalCounts(row,binding){
+ const record=row.evaluation_metrics?.product_retrieval;
+ if(!binding||!record||key(row.evaluation_metrics.binding)!==key(binding)||key(record.binding)!==key(binding))return null;
+ const {expected,actual,correct}=record;
+ if(![expected,actual,correct].every(n=>n===null||validCount(n))||
+    (correct!==null&&(expected===null||actual===null||correct>Math.min(expected,actual)))||
+    (record.state==='observed'&&(!record.evidence_refs?.length||correct===null)))return null;
+ return record;
+}
+function addRetrievalMetrics(entries,metrics,scopes){
+ const samples=entries.map(({row,binding})=>({id:row.case_id,data:retrievalCounts(row,binding)}));
+ for(const [id,field] of [['product_precision','actual'],['product_recall','expected']]){
+  const scope={all:[],yes:[],no:[],missing:[],excluded:[],sample:[],mean:true};
+  let total=0;
+  for(const {id:cid,data} of samples){
+   if(data?.state==='not_applicable'||data?.[field]===0){scope.excluded.push(cid);continue;}
+   scope.all.push(cid);
+   if(data?.state!=='observed'){scope.missing.push(cid);continue;}
+   total+=data.correct/data[field];
+   scope.sample.push(cid);
+   scope[data.correct===data[field]?'yes':'no'].push(cid);
+  }
+  const covered=scope.sample.length,unavailable=scope.missing.length,mean=covered?total/covered:null;
+  metrics.push({id,...CORE_DEFINITIONS[id],caseMean:true,denominator:scope.all.length,covered,unavailable,
+   excluded:scope.excluded.length,rate:unavailable?null:mean,sampleRate:mean});
+  scopes.set(id,scope);
+ }
+}
 export function summarizeTasks(rows,{metricBinding,observation}){
  rows=rows.filter(r=>r.kind!=='unsupported');
  const attempted=rows.filter(r=>(r.review_observation?.requests||[]).length&&(r.session_ids||[]).length&&!['not_executed','local_fixture_pass','deferred','paused'].includes(r.kind));
@@ -101,6 +130,7 @@ export function summarizeTasks(rows,{metricBinding,observation}){
  }}
  metrics.push({id:'request_p95',...CORE_DEFINITIONS.request_p95,ms:percentile([...timings.values()],.95),covered:timings.size,unavailable:missing.size,denominator:timings.size+missing.size});
  const scopes=new Map();
+ if(rows.some(r=>r.suite==='product_evaluation'&&r.evaluation_metrics?.product_retrieval))addRetrievalMetrics(entries,metrics,scopes);
  const ids=items=>items.map(x=>(x.row||x).case_id);
  const group=(key,items,test)=>{
   const values=items.map(test);

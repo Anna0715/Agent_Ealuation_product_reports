@@ -96,6 +96,11 @@ body.agent-evaluation-charts [data-agent-native-charts]{display:none!important}
 .pm-track{position:relative;background:#eceff3;flex:1;height:4px;border-radius:8px}
 .pm-track i{display:block;background:var(--tone,#9aa5b6);height:100%;border-radius:8px}
 .pm-star{grid-column:span 2;padding:20px 24px}
+.pr-retrieval dl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 4px;margin:8px 0}
+.pr-retrieval dt,.pr-retrieval p{font-size:12px;line-height:1.5;color:inherit;opacity:.8}
+.pr-retrieval dd{margin:3px 0 0;font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.pr-retrieval p{margin:8px 0 0}
+@media(max-width:900px){.pr-retrieval dl{grid-template-columns:repeat(6,minmax(0,1fr))}.pr-retrieval dl>div{grid-column:span 2}.pr-retrieval dl>div:nth-child(n+4){grid-column:span 3}}
 .pm-star .pm-number b{font-size:50px}
 .pm-star .pm-number b span{font-size:19px}
 .pm-star .pm-label{font-size:15px}
