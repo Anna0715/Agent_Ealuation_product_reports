@@ -281,7 +281,7 @@ export function coreMetrics(summary){
    val=ratio?(100*rate).toFixed(2):'—';
    badge=m.unavailable?chip('待补证 '+m.unavailable,'warn'):'';
    foot='<span>均值 · '+m.covered+' 例</span>'+
-    (m.unneeded?'<span>无需找回 '+m.unneeded+'</span>':'')+
+    (m.unneeded?'<span>无需召回 '+m.unneeded+'</span>':'')+
     (m.empty?'<span>未召回 '+m.empty+'</span>':'');
   }
   if(m.completionUnknown>0)badge+=chip('完成状态待确认 '+m.completionUnknown,'warn');

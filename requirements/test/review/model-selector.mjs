@@ -20,7 +20,7 @@ function retrievalDetail(row){
  if(!row.product_retrieval&&!row.evaluation_metrics?.product_retrieval)return '';
  const data=productRetrieval(row)??(row.kind==='unsupported'?row.product_retrieval:null);
  const unneeded=data?.state==='not_applicable'||data?.expected===0;
- const absent=row.kind==='unsupported'?'未执行':unneeded?'无需找回':'未采集';
+ const absent=row.kind==='unsupported'?'未执行':unneeded?'无需召回':'未采集';
  const ratio=n=>unneeded||data?.state!=='observed'?absent:n===0?'未召回':data.correct+'/'+n;
  const fields=[['应召回量',data?.expected],['实际召回量',data?.actual],['召回正确量',data?.correct],
   ['精准率',ratio(data?.actual)],['召回率',ratio(data?.expected)]];
@@ -424,7 +424,7 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
   if(drill){
    const d=drilldown(rows,drill)||{label:'指标已失效',all:[]};
    const negative=['task_unauthorized','task_hallucination','recall_incomplete'].includes(drill);
-   const options=d.mean?{no:drill==='product_precision'?'有多召回':'有漏召回',yes:drill==='product_precision'?'无多召回':'无漏召回',sample:'计入均值',missing:'待补证',unneeded:'无需找回',...(drill==='product_precision'?{empty:'未召回'}:{}),all:'全部适用'}:
+   const options=d.mean?{no:drill==='product_precision'?'有多召回':'有漏召回',yes:drill==='product_precision'?'无多召回':'无漏召回',sample:'计入均值',missing:'待补证',unneeded:'无需召回',...(drill==='product_precision'?{empty:'未召回'}:{}),all:'全部适用'}:
     {yes:d.detail||!d.no?'已采集样本':negative?'发生异常':'计入分子',no:negative?'未发生异常':'未达标',missing:'待补证',all:'全部适用'};
    const requested=params.get('part');
    const hasVerdicts=Array.isArray(d.no)&&(d.yes.length+d.no.length>0);
