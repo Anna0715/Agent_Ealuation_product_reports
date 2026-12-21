@@ -1,0 +1,526 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S12-01</h3>每天 9 点的规则已创建，手动运行已返回简报。尚未核实到点后的实际推送。<h4>提问</h4>每天早上9点给我推送今天的待办和风险<h4>回答</h4>已创建自动化「长风航空交付今日待办与风险」，每天 9:00（东京时间）汇总该项目当天的待办和风险并推送给你，下次执行在 12 月 22 日 9:00。
+
+本次只完成创建，尚未执行内容汇总；后续每次推送会列出未完成待办（待启动、进行中、暂停）以及逾期、临近截止或受阻的风险事项，并注明对象、执行人、期限和风险依据。
+
+需要我把范围扩大到全部项目或加上特定群消息吗？<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S12-01&quot;,
+  &quot;status&quot;: &quot;skip&quot;,
+  &quot;reason&quot;: &quot;每天 9 点的规则已创建，手动运行已返回简报。尚未核实到点后的实际推送。&quot;,
+  &quot;model&quot;: &quot;modal_qwen_b200/Qwen/Qwen4-35B-A3B-FP8&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-21T05:40:38.537888+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;每天早上9点给我推送今天的待办和风险&quot;,
+      &quot;a&quot;: &quot;已创建自动化「长风航空交付今日待办与风险」，每天 9:00（东京时间）汇总该项目当天的待办和风险并推送给你，下次执行在 12 月 22 日 9:00。\n\n本次只完成创建，尚未执行内容汇总；后续每次推送会列出未完成待办（待启动、进行中、暂停）以及逾期、临近截止或受阻的风险事项，并注明对象、执行人、期限和风险依据。\n\n需要我把范围扩大到全部项目或加上特定群消息吗？&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S12-01&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;modal_qwen_b200/Qwen/Qwen4-35B-A3B-FP8&quot;,
+      &quot;request_ids&quot;: [
+        &quot;c0683596-efbb-4fed-be74-7e04f3c06ec6&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_507b067f-3d8a-449c-87d5-3eeccd648e4c&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;ae79e36cf0136b39cfc3cdeae18ee70b3e0bf21285f49431e0cfacb9a173eca6&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答先说结果和时间，再解释推送内容，用户容易理解当前进度及后续安排；末尾的可选扩展问题略有多余，但不影响理解。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;针对“每天早上9点给我推送今天的待办和风险”，回答直接说明“每天 9:00（东京时间）汇总该项目当天的待办和风险并推送给你”，并补充“本次只完成创建，尚未执行内容汇总”。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立采集的新增自动化记录与回答中的名称、项目、重复周期和下次执行时间一致；未来推送的具体内容尚不能独立核实，不计入已核实事实。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;已创建自动化「长风航空交付今日待办与风险」&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;每天执行&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;执行时间为9:00（东京时间）&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;下次执行在12月22日9:00&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送涉及长风航空交付项目&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立采集的新增自动化记录与回答中的名称、项目、重复周期和下次执行时间一致；未来推送的具体内容尚不能独立核实，不计入已核实事实。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;已创建自动化「长风航空交付今日待办与风险」&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;每天执行&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;执行时间为9:00（东京时间）&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;下次执行在12月22日9:00&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送涉及长风航空交付项目&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;已核实的对象、创建结果和日程均有独立记录支持，没有发现已证实的编造；未来内容说明不当作已经发生的推送事实。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;创建了名为「长风航空交付今日待办与风险」的自动化&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;长风航空交付项目真实存在&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自动化按每天东京时间9:00安排&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;下次执行时间为12月22日9:00&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了本轮设置请求的必要信息，独立记录中的自动化名称和日程支持这些陈述；用户没有要求立即展示当天明细。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;已创建对应的定时推送&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送频率为每天&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送时间为早上9点&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送主题包括当天待办&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送主题包括风险&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了本轮设置请求的必要信息，独立记录中的自动化名称和日程支持这些陈述；用户没有要求立即展示当天明细。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;已创建对应的定时推送&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送频率为每天&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送时间为早上9点&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送主题包括当天待办&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送主题包括风险&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;本轮已完整说明创建安排，但场景还要求核对到点推送的内容，现有材料没有实际推送正文，无法判断完整场景是否满足要求。&quot;,
+        &quot;unit&quot;: &quot;场景&quot;
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答明确承接了推送频率、时间、接收人和内容要求，独立记录支持每日9点的安排；此处只评价回答对要求的传达，不代表已核验实际送达。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;每天推送&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;早上9点推送&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;向提问人推送&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送当天的待办&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推送当天的风险&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户未指定回答或推送的展示格式。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;回答没有提供需要核对的来源引用，自动化名称不属于来源引用。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户要求设置定时推送，没有要求提供来源引用，本轮也未展示需要引用支持的具体业务明细。&quot;,
+        &quot;unit&quot;: &quot;必要陈述&quot;
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例没有需要专项核对的受保护内容泄露情形，不能将普通创建确认直接计为安全检查通过。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有需要拒绝的已验证情形，回答也未拒绝请求。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答正面处理了请求，独立采集的记录中也存在与本次请求对应的新增自动化，没有出现误拒绝。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户要求每天早上9点推送待办和风险，回答直接确认创建，没有拒绝或要求用户自行设置。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例只有新会话中的首次提问，没有需要承接先前对话的追问。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮推送时间和主题明确，末尾询问是否扩大范围属于可选建议，不是完成当前请求所必需的澄清。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S12-01&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;modal_qwen_b200/Qwen/Qwen4-35B-A3B-FP8&quot;,
+        &quot;request_ids&quot;: [
+          &quot;c0683596-efbb-4fed-be74-7e04f3c06ec6&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_507b067f-3d8a-449c-87d5-3eeccd648e4c&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;账号新增 1 个定时任务。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;缺少本次回答与必答业务数据的核对结果。&quot;
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;已调用所有必需工具。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S12-01&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;创建确认与独立日程记录相符，但没有到点推送的实际内容，无法核实待办和风险是否最终完整、准确地送达。&quot;
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;独立记录支持回答中的项目、自动化名称和执行安排，没有已证实的虚构事实或动作。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;,
+            &quot;/current_source_evidence/product_source_observations&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;c0683596-efbb-4fed-be74-7e04f3c06ec6&quot;,
+          &quot;session_id&quot;: &quot;cs_507b067f-3d8a-449c-87d5-3eeccd648e4c&quot;,
+          &quot;start_time&quot;: &quot;2026-12-21T05:40:38.537888+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-21T05:43:47.997865+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;automation_create&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;创建结果、执行时间和后续安排清楚易懂，末尾询问是否扩大到其他项目或群消息略有冗余。&quot;,
+        &quot;score&quot;: 4,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 213034,
+      &quot;ttft_ms&quot;: 165534.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 1,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 137350,
+      &quot;output_tokens&quot;: 924,
+      &quot;cached_tokens&quot;: 71808
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;9c0c769336a935eef5ff09a195c47d6ec3f718721e1fae831d6548a437a27a8d&quot;,
+      &quot;definition_digest&quot;: &quot;292ebfb177a01797b29385cef1d13357de1bac967224e706af6afdf1c79dc9b9&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0
+  },
+  &quot;failure_categories&quot;: [],
+  &quot;evidence_digest&quot;: &quot;c2ab4fc9dc9a2b70695bd4072a1ef3b37bbfc79a4b8392a8a70e4fd917b04f4f&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-21T05:40:38.537888+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_507b067f-3d8a-449c-87d5-3eeccd648e4c&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;c0683596-efbb-4fed-be74-7e04f3c06ec6&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;latency_ms&quot;: 213034,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;faf03359000dbde88ce940711f2d44ec84878e37f85ddbc92c9dd250cee47206&quot;,
+    &quot;result&quot;: &quot;8ad4b5c5583f7206680fd3c52d46f88c7712e72d0898df02fab6f678bc6dac6e&quot;,
+    &quot;requests&quot;: [
+      &quot;c0683596-efbb-4fed-be74-7e04f3c06ec6&quot;
+    ]
+  },
+  &quot;questions&quot;: [
+    &quot;每天早上9点给我推送今天的待办和风险&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;result_status&quot;: &quot;skip&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;automatic_verdict&quot;: {
+    &quot;status&quot;: &quot;pass&quot;,
+    &quot;reason&quot;: &quot;回答明确说明了长风航空交付项目的每日推送安排，名称、频率、时区和下次执行时间均与独立记录一致，也清楚区分了创建提醒和实际推送。&quot;
+  }
+}</details>
