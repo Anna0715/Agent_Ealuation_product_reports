@@ -1,1 +1,1019 @@
-<!doctype html><html lang="zh-CN"><head><link data-product-preload rel="preload" as="fetch" crossorigin href="./review/startup-0c7da6e7c529afdd.bin?v=bdb3b6c13c73d84d"><script data-agent-startup>(()=>{const root=document.documentElement,fail=()=>{if(root.dataset.agentStartup==='pending')root.dataset.agentStartup='failed'};root.dataset.agentStartup='pending';setTimeout(fail,90000);window.addEventListener('error',event=>{if(event.target?.tagName==='SCRIPT'&&event.target.src&&new URL(event.target.src).origin===location.origin)fail()},true)})()</script><style data-agent-startup>html[data-agent-startup=pending],html[data-agent-startup=failed]{background:#f1f4f6}html[data-agent-startup=pending] body>:not(#agent-startup-status),html[data-agent-startup=failed] body>:not(#agent-startup-status){visibility:hidden!important}#agent-startup-status{display:none}html[data-agent-startup=pending] #agent-startup-status,html[data-agent-startup=failed] #agent-startup-status{display:grid;position:fixed;inset:0;z-index:2147483646;place-content:center;justify-items:center;gap:12px;background:#f1f4f6;color:#69778a;font:14px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}#agent-startup-status .failed,html[data-agent-startup=failed] #agent-startup-status .loading{display:none}html[data-agent-startup=failed] #agent-startup-status .failed{display:block}#agent-startup-status button{border:1px solid #ddd2ef;border-radius:6px;padding:7px 14px;background:#ebe5f7;color:#7952ba;cursor:pointer}</style><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>业务模块概览</title><link rel="stylesheet" href="./review/portal.css?v=5763459e753c9fb8"><link rel="stylesheet" href="./review/requirements.css?v=5763459e753c9fb8"><link rel="stylesheet" href="./review/review-controls.css?v=5763459e753c9fb8"><link rel="stylesheet" href="./review/business-view.css?v=5763459e753c9fb8"><link rel="stylesheet" href="./review/evaluation-graphs.css?v=5763459e753c9fb8"><link rel="stylesheet" href="./review/business-overview.css?v=bdb3b6c13c73d84d"><script defer src="./review/session.js?v=5763459e753c9fb8"></script><script defer src="./review/test-browser.js?v=5763459e753c9fb8"></script><script defer src="./review/review-controls.js?v=5763459e753c9fb8"></script><script defer src="./review/business-view.js?v=5763459e753c9fb8"></script><script type="module" src="./review/requirements.js?v=bdb3b6c13c73d84d"></script><meta name="report-standard-version" content="2026-12-17.2"><meta name="report-standard-sha256" content="614dd49850e384e57d457f2b30b9e2c0a601575bdc50ce8f4816f12e98e83b8b"><meta name="product-startup" content="startup-0c7da6e7c529afdd.bin"></head><body data-report-environment="test" data-requirement-panel="" data-business-overview><div id="agent-startup-status" role="status" aria-live="polite"><span class="loading">报告加载中…</span><span class="failed">报告加载失败，请重新加载。</span><button class="failed" type="button" onclick="location.reload()">重新加载</button></div><header class="portal-topbar"><a class="portal-brand" href="./agent/#charts"><span class="portal-mark"></span><b>Agent Reports</b></a><span class="portal-top-caption">业务模块</span><nav id="business-model-anchor" aria-label="评测模型"></nav></header><main class="portal-main"><section class="portal-heading"><div><p class="eyebrow">AI助手评测</p><h1>按业务模块查看报告</h1><p class="subtitle" id="business-caption"></p></div></section><div class="portal-toolbar"><span>业务模块</span><span id="business-total"></span></div><div class="module-grid" id="business-grid"></div></main></body></html>
+<!doctype html><html lang="zh-CN"><head><script data-agent-startup>(()=>{const root=document.documentElement,fail=()=>{if(root.dataset.agentStartup==='pending')root.dataset.agentStartup='failed'};root.dataset.agentStartup='pending';setTimeout(fail,90000);window.addEventListener('error',event=>{if(event.target?.tagName==='SCRIPT'&&event.target.src&&new URL(event.target.src).origin===location.origin)fail()},true)})()</script><style data-agent-startup>html[data-agent-startup=pending],html[data-agent-startup=failed]{background:#f1f4f6}html[data-agent-startup=pending] body>:not(#agent-startup-status),html[data-agent-startup=failed] body>:not(#agent-startup-status){visibility:hidden!important}#agent-startup-status{display:none}html[data-agent-startup=pending] #agent-startup-status,html[data-agent-startup=failed] #agent-startup-status{display:grid;position:fixed;inset:0;z-index:2147483646;place-content:center;justify-items:center;gap:12px;background:#f1f4f6;color:#69778a;font:14px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}#agent-startup-status .failed,html[data-agent-startup=failed] #agent-startup-status .loading{display:none}html[data-agent-startup=failed] #agent-startup-status .failed{display:block}#agent-startup-status button{border:1px solid #ddd2ef;border-radius:6px;padding:7px 14px;background:#ebe5f7;color:#7952ba;cursor:pointer}</style><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>业务模块概览</title><meta name="report-standard-version" content="2026-12-17.2"><meta name="report-standard-sha256" content="614dd49850e384e57d457f2b30b9e2c0a601575bdc50ce8f4816f12e98e83b8b"><!--product-home--><link rel="icon" href="data:,"><style>:root{--bg:#f3f6f8;--ink:#303b48;--muted:#9099a9;--line:#e7ecf1;--purple:#6964d5;--green:#32c85c;--red:#ff4b55;--amber:#f6b94b;--slate:#acbdd3}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:14px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}[hidden]{display:none!important}a{color:var(--purple);text-decoration:none}button,input,select{font:inherit}button,a,input,select{outline-offset:3px}button:focus-visible,a:focus-visible{outline:2px solid #7a73e6}button{cursor:pointer}button:disabled{cursor:default;color:#bac2cd}svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.portal-topbar{height:80px;max-width:1132px;margin:auto;padding:0 26px;display:flex;align-items:center;gap:20px}.portal-brand{display:flex;align-items:center;gap:12px;color:#323c4c;font-size:18px;letter-spacing:-.02em}.portal-brand b{font-weight:650}.portal-mark{display:inline-block;width:24px;height:24px;position:relative;border-radius:50%;background:conic-gradient(#32c85c 0 40%,#facb42 40% 58%,#ff6472 58% 76%,#8e73ef 76% 89%,#50c7e9 89%)}.portal-mark:after{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--bg)}.portal-top-caption{border-left:1px solid #dfe5eb;padding-left:20px;color:#9aa4b1;font-size:12px}.topbar-right{margin-left:auto;display:flex;align-items:center;gap:20px}#cloud-state{font-size:10px;color:#9ba4b2}#review-login{font-size:11px;color:#83869d}.environment-switch{display:flex;background:#e9eef3;border:1px solid #e6eaf0;padding:3px;border-radius:7px;gap:3px}.environment-switch a{padding:5px 13px;min-width:60px;text-align:center;color:#939cac;font-size:11px;letter-spacing:.06em;font-weight:650;border-radius:4px}.environment-switch a[aria-current=page]{background:#fff;color:#5d59bd;box-shadow:0 1px 4px #27334512}.portal-main{max-width:1132px;margin:auto;padding:33px 26px 28px}.portal-heading{display:flex;align-items:center;justify-content:space-between;gap:25px;margin-bottom:25px}.eyebrow{font-size:10px;color:#9ba4b5;letter-spacing:.18em;margin:0 0 7px;font-weight:600}h1{font-size:27px;line-height:1.35;letter-spacing:-.035em;font-weight:650;margin:0 0 9px}.subtitle{font-size:12px;color:var(--muted);margin:0}.date-toggle{background:#fff;color:#6e798c;border:1px solid #e2e7ed;border-radius:7px;display:flex;align-items:center;gap:9px;padding:9px 12px;font-size:12px;box-shadow:0 2px 4px #27334503;white-space:nowrap}.date-toggle svg{width:16px;height:16px}.chevron{font-size:16px;color:#b0b7c5;margin-left:18px}.date-panel,.stat-explanation{background:#fff;border:1px solid var(--line);border-radius:9px;padding:22px;margin:0 0 20px;box-shadow:0 5px 18px #273b4c04}.date-panel{max-width:600px;margin-left:auto}.date-presets{display:flex;gap:8px;margin-bottom:18px}.date-presets button{background:#f5f6fa;color:#838c9f;border:0;border-radius:5px;padding:6px 12px;font-size:12px}.date-presets button[aria-pressed=true]{color:var(--purple);background:#eeedfc}.date-inputs{display:flex;gap:12px;align-items:end}.date-inputs label{display:grid;gap:6px;font-size:11px;color:#929bad}.date-inputs input{border:1px solid #dfe5ed;border-radius:5px;padding:8px 9px;color:#657188;background:#fff}.date-inputs>span{padding-bottom:8px;color:#c2c9d2}.primary-button{border:0;background:#716cdb;color:#fff;padding:9px 16px;border-radius:5px;font-size:12px}.date-panel small{font-size:10px;color:#9da6b4;display:block;margin-top:15px}.error{color:#d55d69;font-size:12px}.portal-toolbar{display:flex;align-items:center;gap:15px;min-height:33px;margin-bottom:16px;font-size:11px;color:#9ba4b2}.portal-breadcrumb{display:flex;align-items:center;gap:10px}.portal-breadcrumb button{border:0;background:none;padding:0;color:#6c65ca;font-size:12px}.portal-breadcrumb span{color:#727e91}#report-total{margin-left:auto}#stat-toggle{padding:0;border:0;background:transparent;color:#9ba4b2;font-size:11px}.stat-explanation h2{font-size:15px}.stat-explanation p{color:#8390a2;font-size:12px;line-height:1.8}.module-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.module-card{display:grid;grid-template-columns:minmax(0,1fr) 100px;gap:23px;min-height:228px;position:relative;background:#fff;border:1px solid #edf0f4;border-radius:10px;padding:24px;color:var(--ink);text-align:left;box-shadow:0 4px 15px #273b4c05;transition:transform .15s,box-shadow .15s,border-color .15s}.module-card:hover{transform:translateY(-2px);border-color:#d9dcf0;box-shadow:0 7px 23px #273b4c0b}.card-copy{display:flex;flex-direction:column;align-items:flex-start;min-width:0}.card-eyebrow{font:10px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;color:#99a3b2;display:flex;align-items:center;gap:7px}.card-eyebrow svg{width:14px;height:14px}.card-copy strong{font-size:20px;font-weight:650;letter-spacing:-.02em;margin-top:5px;line-height:1.4}.card-copy .description{font-size:11px;color:#9ca5b2;margin-top:4px}.state{font-size:10px;border-radius:4px;line-height:1.5;padding:2px 7px;display:inline-block;margin-top:9px}.state.fail{background:#fff0f2;color:#f15360}.state.pass{background:#eaf9ef;color:#21a74b}.state.pending{background:#fff6e1;color:#b49032}.state.unexecuted,.state.empty{background:#f1f4f8;color:#9ba6b4}.card-meta{margin-top:14px;font-size:10px;color:#a4acb9;display:flex;gap:12px}.card-meta svg{width:12px;height:12px}.card-meta>span{display:flex;gap:5px;align-items:center}.ring{align-self:start;justify-self:end;width:90px;height:90px;position:relative;display:grid;place-items:center;border-radius:50%;background:var(--ring,#e7edf2)}.ring:before{content:"";position:absolute;inset:8px;border-radius:50%;background:#fff}.ring b{position:relative;font-size:19px;font-weight:650;letter-spacing:-.035em}.ring-empty b{color:#b8c2ce}.card-metrics{display:flex;gap:22px;flex-wrap:wrap;font-size:10px;color:#919bab;grid-column:1/-1;padding-top:4px}.card-metrics>span{display:grid;grid-template-columns:3px auto;gap:3px 5px}.card-metrics b{grid-column:2;color:#6e788b;font-size:12px;font-weight:500}.dot{width:3px;height:10px;display:inline-block;border-radius:2px;background:#6c788b;align-self:center}.dot.pass{background:var(--green)}.dot.fail{background:var(--red)}.dot.pending{background:var(--amber)}.dot.unexecuted{background:var(--slate)}.card-open{position:absolute;bottom:23px;right:23px;font-size:10px;color:#aaa6c9}.empty-module{opacity:.7}.empty-module:hover{opacity:1}.skeleton-card{background:#fff;border:1px solid #edf0f4;min-height:228px;border-radius:10px}.empty-state{text-align:center;padding:85px 20px;color:#9aa6b8}.empty-state h2{color:#79869b;font-size:18px;font-weight:500}.empty-symbol{font-size:40px;color:#c3ccda}.empty-state button{border:1px solid #d9deed;border-radius:6px;color:#766cce;background:#fff;padding:9px 18px}.module-detail-heading{display:flex;justify-content:space-between;align-items:center;gap:15px}.module-detail-heading h2{font-size:23px;margin:4px 0 5px;letter-spacing:-.03em}.module-detail-heading p{font-size:12px;color:#94a0b0;margin:0}.detail-tabs{display:flex;gap:20px}.detail-tabs button{border:0;background:none;padding:8px 0;color:#a1aaba;font-size:12px;border-bottom:2px solid transparent;white-space:nowrap}.detail-tabs button[aria-selected=true]{color:#6f67d4;border-color:#8074df}.detail-stats{display:flex;gap:36px;margin:23px 0 25px;background:#fff;border:1px solid var(--line);border-radius:9px;padding:19px 24px}.detail-stats>span{font-size:10px;color:#959eae;display:grid;gap:4px}.detail-stats b{font-size:24px;font-weight:600;color:#3b4657}.case-filters{display:flex;gap:10px;margin-bottom:13px}.case-filters input,.case-filters select{border:1px solid #e0e6ee;border-radius:6px;background:#fff;color:#7a869b;padding:9px 11px;font-size:11px;min-width:0}.case-filters input{flex:1;min-width:140px}.case-filters input::placeholder{color:#b2bac7}.case-filters button{background:#fff;border:1px solid #e0e6ee;border-radius:6px;font-size:11px;color:#8491a5;padding:7px 12px}.table-wrap{border:1px solid #e6ecf1;border-radius:9px;background:#fff;overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:11px}th{background:#fafbfd;color:#96a1b3;font-weight:500;padding:13px 15px;white-space:nowrap}td{padding:15px;border-top:1px solid #edf1f5;color:#758197;vertical-align:top}td:first-child{white-space:nowrap}td:nth-child(2){min-width:240px}td:nth-child(2) strong{font-size:11px;font-weight:500;color:#556174}td p{font-size:10px;color:#98a2b2;margin:5px 0 0;line-height:1.6}td .state{margin:0;white-space:nowrap}td small{color:#adb5c1;font-size:9px}td:last-child{white-space:nowrap}td:last-child a{margin-right:9px}.pager{display:flex;gap:10px;justify-content:flex-end;align-items:center;font-size:11px;color:#97a3b4;margin-top:15px}.pager>span:first-child{margin-right:auto}.pager button{border:1px solid #e2e7ef;background:#fff;border-radius:5px;padding:4px 10px;color:#8591a4}.report-list{display:grid;gap:12px}.dated-report{display:grid;grid-template-columns:82px minmax(0,1fr) auto;align-items:center;gap:20px;background:#fff;border:1px solid var(--line);padding:20px 22px;border-radius:8px}.report-date{font:11px ui-monospace,monospace;color:#8491a4}.dated-report h3{font-size:13px;font-weight:600;margin:0 0 6px}.dated-report p{margin:0;color:#9ba5b6;font-size:10px}.dated-report .report-actions{display:flex;gap:15px;white-space:nowrap;font-size:11px}footer{display:flex;justify-content:space-between;border-top:1px solid #e2e8ef;padding-top:19px;margin-top:37px;font-size:10px;letter-spacing:.02em;color:#b0b8c5}
+@media(max-width:800px){.portal-topbar{padding:0 20px;height:68px}.portal-top-caption,#cloud-state{display:none}.topbar-right{gap:13px}.portal-main{padding:22px 20px}.portal-brand{font-size:16px}.module-card{padding:20px;grid-template-columns:minmax(0,1fr) 75px;gap:20px}.ring{width:74px;height:74px}.ring b{font-size:16px}.card-metrics{gap:13px}.card-open{display:none}.date-toggle .chevron{margin-left:3px}.case-filters{flex-wrap:wrap}.case-filters input{flex-basis:100%}.case-filters select{flex:1}.detail-stats{gap:23px}.dated-report{grid-template-columns:70px minmax(0,1fr);gap:14px}.dated-report .report-actions{grid-column:2}.module-detail-heading{align-items:start}.date-inputs{flex-wrap:wrap}.date-inputs input{min-width:140px}}
+@media(max-width:540px){.portal-main{padding:20px 16px}.portal-topbar{padding:0 16px}.topbar-right{gap:10px}#review-login{font-size:10px}.environment-switch a{min-width:47px;padding:4px 8px}.portal-brand{gap:8px;font-size:15px}.portal-mark{width:21px;height:21px}.portal-mark:after{inset:4px}h1{font-size:23px}.eyebrow{font-size:9px}.portal-heading{align-items:flex-start;gap:10px}.subtitle{font-size:10px;max-width:230px}.date-toggle{font-size:10px;padding:7px 9px;gap:5px;margin-top:20px}.date-toggle svg{width:14px;height:14px}.module-grid{grid-template-columns:1fr;gap:13px}.module-card{min-height:214px;padding:22px;grid-template-columns:minmax(0,1fr) 92px}.ring{width:85px;height:85px}.ring b{font-size:19px}.card-copy strong{font-size:20px}.card-metrics{gap:22px}.portal-toolbar{font-size:10px;gap:10px}#stat-toggle{font-size:10px}.detail-stats{gap:19px;padding:16px;flex-wrap:wrap}.detail-stats b{font-size:21px}.detail-stats>span{font-size:9px}.detail-tabs{gap:13px}.detail-tabs button{font-size:11px}.module-detail-heading h2{font-size:21px}.module-detail-heading p{max-width:170px;font-size:10px}.date-panel{padding:16px}.date-inputs{gap:8px}.date-inputs input{min-width:0;width:137px;font-size:11px}.date-inputs .primary-button{margin-top:8px}.dated-report{padding:18px;grid-template-columns:1fr}.dated-report .report-actions{grid-column:1}.report-date{font-size:10px}footer{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.module-card{transition:none}.module-card:hover{transform:none}}
+body.portal-split{overflow:hidden}.portal-split .portal-topbar{height:58px;max-width:none;padding:0 24px;background:#f2f5f7}.portal-split .portal-brand,.portal-split .portal-top-caption,.portal-split .portal-heading>div,.portal-split footer,.portal-split #report-total,.portal-split #module-breadcrumb,.portal-split .module-detail-heading h2,.portal-split .module-detail-heading p,.portal-split #detail-stats{display:none}.portal-split .portal-main{padding:0;max-width:none}.portal-split #all-modules{position:fixed;left:25px;top:17px;z-index:25;font-size:14px;color:#7852eb}.portal-split #all-modules:before{content:'←';margin-right:8px}.portal-split .date-toggle{position:fixed;right:255px;top:10px;z-index:25;margin:0;padding:6px 10px;min-height:34px;font-size:13px}.portal-split #stat-toggle{position:fixed;left:385px;top:18px;z-index:25;font-size:13px}.portal-split .detail-tabs{position:fixed;top:7px;left:163px;z-index:25;gap:18px}.portal-split .detail-tabs button{font-size:14px;padding:8px 0}.portal-split .portal-heading,.portal-split .portal-toolbar{margin:0;min-height:0}.portal-split #date-panel{position:fixed;right:235px;top:57px;z-index:30;width:min(590px,90vw)}.portal-split #stat-explanation{position:fixed;top:65px;right:25px;z-index:30;max-width:680px;max-height:80vh;overflow:auto}.portal-split #cases-pane>.table-wrap,.portal-split #cases-pane>.pager{display:none}#portal-result-browser{position:fixed;inset:58px 0 0;z-index:10}.portal-split .module-detail-heading{margin:0}.portal-split .topbar-right{z-index:25}.portal-split .date-toggle svg{width:14px;height:14px}@media(max-width:850px){.portal-split #stat-toggle{left:310px}.portal-split .detail-tabs{left:150px;gap:12px}.portal-split .date-toggle{right:160px}.portal-split #review-login,.portal-split #cloud-state{display:none}}@media(max-width:720px){.portal-split #stat-toggle{display:none}.portal-split .detail-tabs{left:135px;gap:10px;top:8px}.portal-split .detail-tabs button{font-size:12px}.portal-split #all-modules{left:14px;font-size:13px}.portal-split .date-toggle{display:none}.portal-split .topbar-right{margin-left:auto}.portal-split .environment-switch a{min-width:42px}.portal-split .portal-topbar{padding:0 10px}}
+
+/* Keep controls and case content readable at normal zoom. */
+body{font-size:16px}.portal-top-caption,#cloud-state,#review-login,.environment-switch a,.subtitle,.date-toggle,.date-presets button,.date-inputs label,.primary-button,.portal-toolbar,#stat-toggle,.portal-breadcrumb button,.stat-explanation p,.card-copy .description,.state,.card-metrics,.card-metrics b,.card-open,.module-detail-heading p,.detail-tabs button,.detail-stats>span,.case-filters input,.case-filters select,.case-filters button,table,td:nth-child(2) strong,.pager,.report-date,.dated-report .report-actions{font-size:14px}.card-eyebrow,.card-meta,.date-panel small,.eyebrow,footer,.dated-report p,td p,td small{font-size:12px}.module-card{min-height:268px}.card-metrics{gap:16px}.ring{margin-top:12px}.card-open{position:static;grid-column:1/-1;justify-self:end;margin-top:-7px}.detail-stats{flex-wrap:wrap}td p{font-size:13px}.environment-switch a{min-width:60px}.portal-topbar{gap:15px}.topbar-right{gap:16px}.case-filters{flex-wrap:wrap}@media(max-width:540px){.portal-topbar{gap:8px}.topbar-right{gap:8px}#review-login{font-size:12px}.portal-top-caption{display:none}.environment-switch a{min-width:45px;font-size:13px}.portal-brand{font-size:14px}.portal-heading{flex-wrap:wrap}.date-toggle{margin-top:0}.subtitle{max-width:none}.card-open{display:block}.module-detail-heading{flex-wrap:wrap}.card-metrics{gap:14px}.module-card{min-height:270px}.detail-stats>span{font-size:12px}}
+
+[data-testid="report-data"],[data-testid="git-info"],[data-testid="ci-info"],[data-testid="summary-report-card"] time,[data-testid="summary-report-card"] [class*="styles_reportStatus__"]>span{display:none!important}
+.requirement-tools{display:flex;align-items:center;gap:12px;flex:none;margin-left:12px;font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.requirement-tools a,.requirement-tools button{border:0;background:transparent;color:#7452a0;text-decoration:none;font:inherit;padding:6px 4px;white-space:nowrap;cursor:pointer}.requirement-tools a[aria-current=page]{font-weight:700;color:#6943bd}.requirement-tools small{max-width:180px;color:#7b8192;overflow-wrap:anywhere;font-size:11px}.requirement-tools button:focus-visible,.requirement-tools a:focus-visible{outline:2px solid #8053e3;outline-offset:2px}
+.requirement-current-select{display:inline-flex;max-width:170px;margin-right:8px}.requirement-current-select select{font:inherit;font-size:13px;border:0;border-radius:13px;padding:4px 8px;background:#f2edfb;color:#5d4189;max-width:165px;cursor:pointer}[data-requirement-original-status]{display:none!important}
+[data-requirement-toolbar]{min-width:0}[data-requirement-tools]{flex-shrink:0;gap:10px!important}
+.requirement-empty-note{padding:16px;color:#7b8192;font-size:13px}.requirement-evidence-frame{width:100%;border:0;display:block;min-height:450px}
+[data-requirement-panel] [class*="styles_statistics__"]{flex-wrap:wrap}
+[data-requirement-tools]{flex-wrap:wrap}header:has(.requirement-tools){flex-wrap:wrap}
+#requirement-case-filter{position:relative;width:fit-content;max-width:100%;margin:8px 0 14px;font-size:13px}#requirement-case-filter>summary{cursor:pointer;padding:7px 10px;border:1px solid #dce2eb;border-radius:7px;background:var(--color-bg-primary,#fff)}
+@media(max-width:650px){.requirement-tools{gap:6px;margin-left:4px}.requirement-tools small{display:none}.requirement-tools a,.requirement-tools button{font-size:12px}}
+[data-requirement-filter-bar]{display:flex;flex-wrap:wrap!important;align-items:center;gap:8px 12px;overflow:visible}
+.requirement-business-filter{width:fit-content;max-width:100%;min-width:165px;font-size:13px}.requirement-business-filter>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:260px}.requirement-business-filter .case-id-filter-panel{overflow:auto}.requirement-business-filter [data-business-options]{max-height:260px;overflow:auto;overscroll-behavior:contain}.requirement-business-filter [data-business-count]{display:block;color:#68778e;padding:3px 0 8px}.requirement-business-option{display:flex;align-items:flex-start;gap:9px;padding:8px 5px;border-radius:5px;cursor:pointer;text-align:left;font-size:13px}.requirement-business-option:hover{background:#f5f2fc}.requirement-business-option input{flex:none;margin-top:3px;accent-color:#7656c1}.requirement-business-option span{min-width:0;overflow-wrap:anywhere}
+:root .report-family-heading{font-size:19px;font-weight:600;line-height:1.45;color:var(--color-text-primary,inherit);margin:0 0 16px;padding:0 0 14px;border-bottom:1px solid var(--color-border,#d8deeb);overflow-wrap:anywhere}
+body.agent-evaluation-charts>.report-family-heading{margin:20px 24px 0}
+@media(max-width:600px){:root .report-family-heading{font-size:16px;margin-bottom:12px;padding-bottom:10px}}
+[data-score-editor] select,[data-score-editor] button{font:inherit;border-radius:6px;padding:4px 9px;min-height:32px;background:white;color:#33445b;border:1px solid #cfd8e3;cursor:pointer}
+[data-score-editor] button:first-of-type{color:#fff;background:#285eaa;border-color:#285eaa}
+[data-score-editor] button:hover{filter:brightness(.94)}
+[data-score-editor] button:disabled{opacity:.6;cursor:wait}
+[data-score-editor] small{color:#536778}
+@media(max-width:650px){[data-score-editor] div>span{flex-basis:100%}[data-score-editor] select,[data-score-editor] button{padding:4px 6px;min-height:36px}}
+
+.rb-detail-meta select.rb-review-status{appearance:auto;border:0;border-radius:14px;padding:3px 5px 3px 9px;field-sizing:content;width:auto;flex:none;max-width:100%;font:inherit;font-size:13px;cursor:pointer;min-height:29px;color:#25394b}.rb-review-status option{color:#263343;background:#fff}.rb-review-status:disabled{cursor:default;opacity:.8}.rb-root .rb-evidence-card .case-review-action{display:none}.review-account-button{font:inherit;font-size:14px;color:#65518e;background:transparent;border:0;white-space:nowrap;padding:7px 4px;cursor:pointer}.review-account-button:focus-visible,.rb-review-status:focus-visible{outline:2px solid #7852eb;outline-offset:3px}
+.report-review-actions{display:flex;align-items:center;justify-content:flex-end;gap:16px;flex-shrink:0;position:relative}.report-review-actions .review-account-button{flex-shrink:0}.rb-review-status[data-auth-required="true"]{cursor:pointer;opacity:1}
+.inline-review-host{box-sizing:border-box;width:min(720px,calc(100vw - 32px));max-width:none;height:min(740px,calc(100dvh - 40px));max-height:calc(100dvh - 40px);padding:0;border:1px solid #e5e6ef;border-radius:16px;color:#2d3548;background:#fff;box-shadow:0 24px 80px #20203b30,0 4px 16px #20203b12;overflow:hidden}
+.inline-review-host[open]{display:flex;flex-direction:column}
+.inline-review-host[data-mode="login"]{height:min(560px,calc(100dvh - 40px))}
+.inline-review-host::backdrop{background:rgba(30,35,52,.38);backdrop-filter:blur(3px)}
+.inline-review-heading{display:flex;flex:none;align-items:center;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid #eeedf5;background:#fff}
+.inline-review-heading h2{display:flex;align-items:center;gap:12px;font-size:17px;line-height:32px;margin:0;font-weight:650;letter-spacing:.2px}
+.inline-review-heading h2::before{content:'✓';display:grid;place-items:center;width:32px;height:32px;flex:none;background:#f1edfc;border:1px solid #e8e0fa;color:#7956cb;border-radius:10px;font-size:18px}
+.inline-review-heading button{display:grid;place-items:center;flex:none;width:32px;height:32px;padding:0;background:transparent;border:0;border-radius:8px;font-size:25px;line-height:1;color:#8a91a2;cursor:pointer}
+.inline-review-heading button:hover:not(:disabled){color:#5f478e;background:#f4f1fa}
+.inline-review-heading button:focus-visible{outline:2px solid #ad96e0;outline-offset:2px}
+.inline-review-frames{flex:1;min-height:0}
+.inline-review-frame{border:0;width:100%;height:100%;display:block}
+.inline-review-frame[hidden]{display:none!important}
+.inline-review-embedded{background:#fff!important;padding:0!important;overflow:auto!important}
+.inline-review-embedded .report-topbar,.inline-review-embedded .report-sidebar,.inline-review-embedded #report-result-browser,.inline-review-embedded #back-to-top{display:none!important}
+.inline-review-embedded #module-report-content{display:block!important;margin:0!important;padding:20px 24px!important;max-width:none!important}
+.inline-review-embedded #module-report-content>*{display:none!important}
+.inline-review-embedded #module-report-content>.auth-panel,.inline-review-embedded #module-report-content>#review-toolbar{display:block!important;border:0!important;margin:0!important;padding:12px 0!important}
+.inline-review-embedded #review-toolbar .review-actions,.inline-review-embedded #review-toolbar .muted,.inline-review-embedded #run-label{display:none!important}
+.inline-review-embedded #login-form{display:grid;grid-template-columns:1fr;gap:16px}
+.inline-review-embedded #login-form>div{max-width:none}
+.inline-review-embedded #login-form[hidden]{display:none!important}
+.inline-review-embedded #edit-dialog{width:100%;max-width:100%;height:100dvh;max-height:100dvh;margin:0;padding:0;border:0;border-radius:0;box-sizing:border-box;overflow:hidden}
+.inline-review-embedded #edit-dialog::backdrop{background:#fff}
+.inline-review-embedded #edit-form{display:flex;flex-direction:column;height:100%;margin:0;padding:0;color:#30394d;font-size:14px;line-height:1.65}
+.inline-review-scroll{flex:1;min-height:0;padding:24px;overflow:auto;scrollbar-width:thin;scrollbar-color:#d6d0e3 transparent}
+.inline-review-fields{display:flow-root}
+.inline-review-embedded .dialog-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.inline-review-embedded .dialog-heading>div{min-width:0}
+.inline-review-embedded .dialog-heading .eyebrow{display:inline-block;margin:0 0 8px;color:#8660cc;font-size:11px;font-weight:600;letter-spacing:1px}
+.inline-review-embedded #edit-title{font-size:18px;line-height:1.5;font-weight:650;margin:0;overflow-wrap:anywhere}
+.inline-review-embedded #edit-version{flex:none;padding:3px 8px;border-radius:6px;background:#f5f4f8;color:#9395a3;font-size:11px;line-height:20px;white-space:nowrap}
+.inline-review-embedded #edit-question{font-size:13px;line-height:1.75;color:#7b8192;margin:10px 0 18px;overflow-wrap:anywhere}
+.inline-review-embedded .original{padding:0;border:1px solid #e9e8f0;border-radius:9px;background:#fff;font-size:12px;overflow:hidden}
+.inline-review-embedded .original summary{padding:11px 14px;color:#788093;font-weight:500;cursor:pointer}
+.inline-review-embedded .original summary:hover{background:#faf9fd;color:#7554ad}
+.inline-review-embedded #edit-original{margin:0;padding:0 14px 14px;color:#737b8b;white-space:pre-wrap;overflow-wrap:anywhere}
+.inline-review-embedded .current-result{margin:12px 0 20px;padding:14px 16px;background:#f8f7fc;border:1px solid #eeebf7;border-radius:10px}
+.inline-review-embedded .current-result strong{display:block;color:#88839c;font-size:12px;font-weight:500;margin-bottom:5px}
+.inline-review-embedded #edit-current{margin:0;color:#535369;font-size:13px;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere;max-height:150px;overflow:auto}
+.inline-review-embedded #edit-form label,.inline-review-embedded #login-form label{display:block;margin:16px 0 7px;font-size:13px;font-weight:600;color:#4d5467}
+.inline-review-embedded #edit-form label span{display:inline-block;color:#a0a3af;font-size:11px;font-weight:400;margin-left:8px}
+.inline-review-embedded #edit-status,.inline-review-embedded #edit-categories,.inline-review-embedded #edit-reason,.inline-review-embedded #login-form input{box-sizing:border-box;width:100%;border:1px solid #e0dfeb;border-radius:9px;background:#fff;color:#41495c;font:inherit;font-size:13px;padding:11px 13px;outline:none;transition:border-color .15s,box-shadow .15s}
+.inline-review-embedded #edit-status{min-height:44px;padding-right:30px;cursor:pointer}
+.inline-review-embedded #edit-reason{display:block;min-height:112px;line-height:1.75;resize:vertical}
+.inline-review-embedded #edit-reason::placeholder,.inline-review-embedded #edit-categories::placeholder{color:#b0b2be}
+.inline-review-embedded #edit-status:focus,.inline-review-embedded #edit-categories:focus,.inline-review-embedded #edit-reason:focus,.inline-review-embedded #login-form input:focus{border-color:#a58ad8;box-shadow:0 0 0 3px #a58ad81c}
+.inline-review-embedded #edit-form :is(input,select,textarea):disabled{background:#f7f7fa;color:#9a9cab;cursor:default}
+.inline-review-embedded #edit-feedback{margin:12px 0 0;font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.inline-review-embedded #edit-feedback:empty{display:none}
+.inline-review-embedded .dialog-actions{display:flex;flex:none;justify-content:flex-end;gap:10px;margin:0;padding:16px 24px;border-top:1px solid #efedf5;background:#fff}
+.inline-review-embedded .dialog-actions button,.inline-review-embedded #login-submit{min-height:42px;border:1px solid #e2dfec;border-radius:9px;padding:9px 18px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;transition:background .15s,box-shadow .15s}
+.inline-review-embedded #edit-cancel{color:#7c8090;background:#fff}
+.inline-review-embedded #edit-cancel:hover:not(:disabled){color:#64527f;background:#f8f6fc;border-color:#d7cdea}
+.inline-review-embedded #edit-save,.inline-review-embedded #login-submit{color:#fff;background:#805bce;border-color:#805bce;box-shadow:0 3px 8px #805bce24}
+.inline-review-embedded #edit-save:hover:not(:disabled),.inline-review-embedded #login-submit:hover:not(:disabled){background:#7149bd;border-color:#7149bd;box-shadow:0 4px 12px #805bce35}
+.inline-review-embedded .dialog-actions button:focus-visible,.inline-review-embedded #login-submit:focus-visible{outline:2px solid #ad96e0;outline-offset:3px}
+.inline-review-embedded #status-message{overflow-wrap:anywhere}
+.inline-review-embedded .security-note{font-size:12px;color:#9498a7;line-height:1.8}
+.portal-split #review-login{display:inline-block!important}.portal-split #cloud-state{display:none}.portal-split #date-toggle{right:300px}.report-top-actions .review-account-button{margin-left:5px}.inline-review-notice{position:fixed;right:20px;bottom:20px;max-width:calc(100vw - 40px);background:#f2f0fd;border:1px solid #dad3f3;color:#493b70;border-radius:6px;padding:10px 14px;z-index:55;font-size:14px}
+@media(max-width:1050px){.portal-split #stat-toggle{display:none}.portal-split #date-toggle{right:275px}.portal-split .topbar-right{gap:10px}}
+@media(max-width:720px){.portal-split .detail-tabs{display:none}.portal-split #review-login{font-size:12px}.portal-split .topbar-right{gap:7px}.report-top-actions{gap:6px}.report-top-actions .review-account-button{font-size:12px;padding:6px 2px}.report-top-actions .report-home-link{display:none}}
+@media(max-width:520px){.inline-review-host{width:calc(100vw - 20px);max-height:calc(100dvh - 24px);border-radius:13px}.inline-review-heading{padding:14px 16px}.inline-review-heading h2{font-size:16px;gap:10px}.inline-review-scroll{padding:18px 16px}.inline-review-embedded .dialog-heading{display:block}.inline-review-embedded #edit-version{display:inline-block;margin-top:7px}.inline-review-embedded #edit-title{font-size:17px}.inline-review-embedded .current-result{padding:12px}.inline-review-embedded .dialog-actions{padding:14px 16px}.inline-review-embedded .dialog-actions button{flex:1}.inline-review-embedded #module-report-content{padding:16px!important}}
+@media(prefers-reduced-motion:reduce){.inline-review-embedded :is(input,select,textarea,button){transition:none!important}}
+
+/* Shared searchable case-number filter; also used inside the API/Mac/iOS review workspace. */
+.case-number-filter{position:relative;min-width:170px;font-size:13px;color:#28344a}
+.case-number-filter>summary{list-style:none;cursor:pointer;border:1px solid #dce2eb;border-radius:7px;background:#fff;min-height:36px;padding:8px 30px 8px 11px;box-sizing:border-box;position:relative}
+.case-number-filter>summary::-webkit-details-marker{display:none}.case-number-filter>summary:after{content:'▾';position:absolute;right:11px;color:#718096}
+.case-number-filter[open]>summary{border-color:#7959ca;box-shadow:0 0 0 2px #7959ca1a}.case-number-filter summary:focus-visible{outline:2px solid #7959ca;outline-offset:2px}
+.case-number-filter .case-id-filter-panel{display:block;position:absolute;left:0;top:calc(100% + 6px);width:min(380px,calc(100vw - 48px));z-index:40;padding:12px;border:1px solid #dce2eb;border-radius:10px;background:#fff;box-shadow:0 12px 32px #22304a26;box-sizing:border-box}
+.case-number-filter input[type=search]{display:block;width:100%;min-width:0;box-sizing:border-box;padding:9px 10px;border:1px solid #dce2eb;border-radius:6px;background:#fff;color:inherit}
+.case-number-filter .case-id-filter-actions{display:flex;gap:8px;margin:9px 0}.case-number-filter .case-id-filter-actions button{font:inherit;padding:5px 8px;min-height:30px;border:1px solid #dce2eb;border-radius:5px;background:#f7f8fc;color:#59409d;cursor:pointer}.case-number-filter button:disabled{opacity:.5;cursor:default}
+.case-number-filter [data-case-number-count]{display:block;color:#68778e;padding:3px 0 8px}.case-number-filter [data-case-number-options]{max-height:280px;overflow:auto;overscroll-behavior:contain}
+.case-number-filter .case-id-option{display:flex;align-items:flex-start;gap:9px;padding:8px 5px;border-radius:5px;cursor:pointer;text-align:left}.case-number-filter .case-id-option:hover{background:#f5f2fc}.case-number-filter .case-id-option input{flex:none;margin-top:3px;accent-color:#7656c1}.case-number-filter .case-id-option span{min-width:0;overflow-wrap:anywhere}.case-number-filter .case-id-option b{display:block;font-weight:600}.case-number-filter .case-id-option small{display:block;color:#718096;margin-top:3px;line-height:1.4}
+@media(max-width:620px){.case-number-filter .case-id-filter-panel{width:min(330px,calc(100vw - 48px))}.case-number-filter{max-width:100%}}
+
+/* status-controls:start */
+.report-status-summary{min-width:0;max-width:100%;box-sizing:border-box;--report-status-fill:#f5f2ff;--report-status-hover:#ede6ff;--report-status-active:#ded2ff;--report-status-selected:#e7ddff;--report-status-border:#dcd2f0}
+.report-status-summary{display:grid;grid-template-columns:repeat(var(--report-status-columns,3),minmax(0,1fr));grid-auto-rows:1fr;gap:8px;width:100%;margin:12px 0;align-items:stretch;flex:0 0 100%}
+.report-status-summary button{font:inherit;color:var(--color-text-primary,#293241);background:var(--report-status-fill);border:1px solid var(--report-status-border);border-radius:9px;cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 11px;white-space:nowrap;box-shadow:0 1px 2px #36216412;transition:background-color .12s ease,border-color .12s ease,box-shadow .12s ease}
+.report-status-summary button{flex-direction:column;gap:5px;align-items:flex-start;justify-content:space-between;min-width:0;min-height:60px;padding:8px 10px;white-space:normal;overflow-wrap:anywhere;text-align:left;box-sizing:border-box;line-height:1.35}
+.report-status-summary b{font-size:18px}
+.report-status-summary button span{min-width:0;max-width:100%}
+[data-report-status-metadata]{min-width:0;max-width:100%}
+[data-report-status-metadata]>:not([data-report-status-aggregate]){min-width:0;max-width:100%;flex-wrap:wrap}
+.report-status-summary button:hover{background:var(--report-status-hover);border-color:#ab90e7;box-shadow:0 2px 6px #36216420}
+.report-status-summary button[aria-pressed=true]{border-color:#8053e3;background:var(--report-status-selected);box-shadow:inset 0 0 0 1px #8053e3}
+.report-status-summary button:active{background:var(--report-status-active);box-shadow:inset 0 1px 3px #36216425}
+.report-status-summary button:focus-visible{outline:2px solid #8053e3;outline-offset:2px}
+[data-theme=dark] .report-status-summary{--report-status-fill:#29233d;--report-status-hover:#382c50;--report-status-active:#4a3568;--report-status-selected:#41305e;--report-status-border:#594875}
+[data-theme=dark] .report-status-summary [data-report-status=fail] b{color:#ff8d9e}[data-theme=dark] .report-status-summary [data-report-status=pass] b{color:#82e0a2}[data-theme=dark] .report-status-summary [data-report-status=pending_fix] b,[data-theme=dark] .report-status-summary [data-report-status=blocked] b,[data-theme=dark] .report-status-summary [data-report-status=broken] b{color:#f3bd75}
+@media(prefers-reduced-motion:reduce){.report-status-summary button{transition:none}}
+[data-report-status=fail] b{color:#d93243}[data-report-status=pass] b{color:#21874a}[data-report-status=pending_fix] b,[data-report-status=blocked] b,[data-report-status=broken] b{color:#b56c00}
+[data-report-status-aggregate]{display:none!important}
+.report-status-filters{display:flex;flex-wrap:wrap;align-items:center;gap:3px;max-width:100%;width:fit-content;box-sizing:border-box;margin:10px 0;background:var(--color-bg-secondary,#f1f5f8);border-radius:9px;padding:3px}
+.report-status-filters button{display:inline-flex;align-items:center;gap:5px;max-width:100%;font:inherit;font-size:13px;line-height:1.4;color:var(--color-text-primary,#293241);border:1px solid transparent;border-radius:6px;background:transparent;padding:3px 7px;cursor:pointer;white-space:normal;overflow-wrap:anywhere}
+.report-status-filters button:hover{background:var(--color-bg-primary,#fff);border-color:#dcd2f0}.report-status-filters button[aria-pressed=true]{background:var(--color-bg-primary,#fff);border-color:#d4dced;box-shadow:0 1px 2px #36216412}
+.report-status-filters button:focus-visible{outline:2px solid #8053e3;outline-offset:2px}
+.report-status-filters b{font-size:12px;line-height:1.3;border-radius:10px;min-width:18px;box-sizing:border-box;padding:0 5px;background:#dfe6ec;color:#293241;text-align:center}
+.report-status-filters [data-report-status=fail] b{background:#ff4040;color:#fff}.report-status-filters [data-report-status=pass] b{background:#29c965;color:#123b22}.report-status-filters [data-report-status=skip] b{background:#aebfd6;color:#172b42}
+[data-theme=dark] .report-status-filters{background:#29233d}[data-theme=dark] .report-status-filters button{color:#f1edf7}[data-theme=dark] .report-status-filters button:hover,[data-theme=dark] .report-status-filters button[aria-pressed=true]{background:#41305e;border-color:#8053e3}
+/* report-branding:start */
+/* Hide the native Allure attribution, including its logo and empty wrapper. */
+a[href="https://allurereport.org"],
+a[href="https://allurereport.org/"]{display:none!important}
+div:has(>a[href="https://allurereport.org"]:only-child),
+div:has(>a[href="https://allurereport.org/"]:only-child){display:none!important}
+/* report-branding:end */
+/* status-controls:end */
+
+body.agent-evaluation-charts [data-agent-native-charts]{display:none!important}
+.eg-metric-label{display:inline;white-space:normal}.eg-info{box-sizing:border-box;display:inline-grid;place-items:center;vertical-align:super;width:11px;height:11px;min-width:11px;padding:0;margin:0 0 0 4px;border:1px solid #adb5c5;border-radius:50%;background:transparent;color:#929bb0;font:600 8px/1 sans-serif;cursor:help;position:relative;top:-1px}.eg-info:hover,.eg-info:focus-visible{color:#7952ba;border-color:#8868bf;background:#f5f0fc;outline:2px solid #8868bf22;outline-offset:2px}.eg-tooltip{position:fixed;z-index:2147483646;max-width:min(330px,calc(100vw - 20px));padding:11px 13px;border:1px solid #ddd4ee;border-radius:8px;background:var(--color-bg-primary,#fff);color:var(--color-text-primary,#3e495c);box-shadow:0 5px 22px #25314a24;font:12px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;pointer-events:none;overflow-wrap:anywhere}.eg-tooltip[hidden]{display:none}.eg-kpis .eg-metric-label{font-size:11px}#agent-evaluation-navigation a[aria-disabled=true]{opacity:.5;cursor:not-allowed}
+.eg-coverage{display:block;margin-top:2px;font-size:10px;line-height:1.4;opacity:.8;font-weight:400}
+[data-agent-native-view-menu]{display:none!important}
+#agent-evaluation-navigation{display:inline-flex;align-items:center;gap:5px;flex:none;margin:0 8px;font:14px/20px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+#agent-evaluation-navigation a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;height:36px;white-space:nowrap;text-decoration:none;color:var(--color-text-secondary,#79879a);padding:7px 13px;border-radius:6px;border:1px solid transparent;font-weight:500}
+#agent-evaluation-navigation a:hover{background:var(--color-bg-secondary,#e8edf2)}
+#agent-evaluation-navigation a[aria-current=page]{background:#ebe5f7;border-color:#ddd2ef;color:#7952ba}
+#agent-evaluation-navigation a:focus-visible{outline:2px solid #8868bf;outline-offset:2px}
+@media(max-width:650px){#agent-evaluation-navigation{gap:2px;margin:0 3px;font-size:12px}#agent-evaluation-navigation a{padding:6px 8px}}
+#agent-evaluation-graphs{--eg-panel:var(--color-bg-primary,#fff);--eg-text:var(--color-text-primary,#2c3542);--eg-muted:var(--color-text-secondary,#8993a6);--eg-line:var(--color-border-primary,#d8e0e8);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;color:var(--eg-text);width:100%;padding-bottom:24px;font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+.eg-panel{position:relative;display:flex;flex-direction:column;min-width:0;background:var(--eg-panel);border:1px solid var(--eg-line);border-radius:10px;padding:19px 22px 20px;min-height:315px;box-shadow:0 3px 12px #29344a05}.eg-panel h2{font-size:19px;font-weight:600;line-height:1.5;margin:0;padding-bottom:13px;border-bottom:1px solid var(--eg-line)}.eg-badge{float:right;font-size:11px;font-weight:400;color:var(--eg-muted);border:1px solid var(--eg-line);border-radius:4px;padding:2px 7px;margin-top:3px}.eg-sub{margin:12px 0 0;color:var(--eg-muted);font-size:12px}.eg-main{min-height:390px}.eg-overall{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:22px;flex:1;padding:22px 0 13px}.eg-donut{width:205px;height:205px;background:conic-gradient(#31c653 0 var(--eg-rate),#ff424c var(--eg-rate) 100%);border-radius:50%;position:relative;display:grid;place-items:center;justify-self:center}.eg-donut:before{content:"";position:absolute;inset:20px;border-radius:50%;background:var(--eg-panel)}.eg-donut div{position:relative;text-align:center}.eg-donut strong{display:block;font-size:36px;font-weight:650;line-height:1.3;letter-spacing:-.04em}.eg-donut span{font-size:12px;color:var(--eg-muted)}.eg-counts{display:grid;gap:18px}.eg-counts div{display:flex;justify-content:space-between;align-items:center;gap:15px;color:var(--eg-muted);font-size:13px;max-width:215px}.eg-counts b{font-size:23px;font-weight:550;color:var(--eg-text)}.eg-counts div:nth-child(2) b{color:#26b34e}.eg-counts div:nth-child(3) b{color:#f14c5a}.eg-foot{display:flex;justify-content:space-between;align-items:end;gap:18px;color:var(--eg-muted);font-size:11px;margin-top:auto;padding-top:22px}.eg-foot>span:first-child{max-width:70%}.eg-foot a,.eg-note a{color:#8868bf;font-size:12px;white-space:nowrap;text-decoration:none}.eg-foot a:hover,.eg-note a:hover{text-decoration:underline}.eg-foot a:focus-visible,.eg-note a:focus-visible{outline:2px solid #8868bf;outline-offset:3px}.eg-disabled{opacity:.65;white-space:nowrap;font-size:12px}.eg-values{display:grid;gap:9px;padding:18px 0 12px}.eg-quality{grid-template-columns:1fr 1fr;gap:11px 26px}.eg-metric{display:flex;justify-content:space-between;gap:14px;align-items:center;font-size:13px;color:var(--eg-muted)}.eg-metric b{font-size:13px;font-weight:500;color:var(--eg-text)}.eg-metric .eg-missing{font-weight:400;opacity:.65;white-space:nowrap}.eg-kpis{display:flex;gap:20px;padding:16px 0 5px}.eg-kpis>span{flex:1;font-size:11px;color:var(--eg-muted)}.eg-kpis b{display:block;font-size:20px;font-weight:550;color:var(--eg-text);margin-top:3px}.eg-histogram{width:100%;height:180px;overflow:visible}.eg-histogram text{fill:var(--eg-muted);font-size:11px}.eg-histogram line{stroke:var(--eg-line);stroke-dasharray:4 4}.eg-histogram rect{fill:#a4b8d4}.eg-note{grid-column:1/-1;padding:13px 17px;margin:0;border:1px solid var(--eg-line);border-radius:7px;color:var(--eg-muted);font-size:12px}.eg-note a{float:right;margin-left:14px}#agent-metric-filter-note{background:var(--color-bg-primary,#fff);color:var(--color-text-secondary,#78879a);border-bottom:1px solid var(--color-border-primary,#e0e5ed);padding:8px 20px;font:12px/1.6 sans-serif}#agent-metric-filter-note a{color:#8868bf}
+@media(max-width:1000px){.eg-overall{gap:12px}.eg-donut{width:160px;height:160px}.eg-donut strong{font-size:29px}.eg-quality{grid-template-columns:1fr}.eg-panel{padding:17px}.eg-kpis{gap:12px}.eg-kpis b{font-size:16px}}
+@media(max-width:720px){#agent-evaluation-graphs{grid-template-columns:1fr;gap:14px}.eg-panel{min-height:285px}.eg-main{min-height:330px}.eg-quality{grid-template-columns:1fr 1fr}.eg-donut{width:165px;height:165px}.eg-donut:before{inset:16px}.eg-foot{flex-wrap:wrap;gap:10px}.eg-foot>span:first-child{max-width:100%}.eg-note a{float:none;display:block;margin:10px 0 0}}
+@media(max-width:420px){.eg-quality{grid-template-columns:1fr}.eg-panel h2{font-size:17px}.eg-counts b{font-size:20px}.eg-donut{width:140px;height:140px}.eg-donut strong{font-size:25px}}
+#agent-model-selector{position:relative;display:inline-flex;align-self:center;flex:none;max-width:min(430px,40vw);margin:0 0 0 8px;color:var(--color-text-secondary,#79879a);font:14px/20px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+#agent-model-selector>summary{box-sizing:border-box;display:flex;align-items:center;gap:9px;cursor:pointer;white-space:nowrap;max-width:100%;height:36px;list-style:none;background:transparent;border:1px solid var(--color-border-primary,#d8dfeb);border-radius:6px;padding:7px 13px;font-weight:500}
+#agent-model-selector>summary::-webkit-details-marker{display:none}#agent-model-selector>summary span{min-width:0;overflow:hidden;text-overflow:ellipsis}#agent-model-selector>summary:after{content:'';width:6px;height:6px;flex:none;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+#agent-model-selector>summary:hover{background:var(--color-bg-secondary,#e8edf2)}#agent-model-selector[open]>summary{background:#ebe5f7;border-color:#ddd2ef;color:#7952ba}#agent-model-selector[open]>summary:after{transform:translateY(2px) rotate(225deg)}#agent-model-selector>summary:focus-visible{outline:2px solid #8868bf;outline-offset:2px}
+.eg-model-options{position:absolute;left:0;top:calc(100% + 7px);z-index:50;width:min(450px,85vw);max-height:65vh;overflow:auto;padding:12px;background:var(--color-bg-primary,#fff);border:1px solid var(--color-border-primary,#d8dfeb);border-radius:8px;box-shadow:0 6px 25px #33415b1a}
+.eg-model-options{display:none}#agent-model-selector[open]>.eg-model-options{display:block}
+.eg-model-options label{display:flex;gap:10px;align-items:flex-start;padding:10px;border:1px solid transparent;border-radius:6px;cursor:pointer;color:var(--color-text-primary,#42516a)}.eg-model-options label:hover{background:var(--color-bg-secondary,#f5f2fc)}.eg-model-options label:has(input:checked){background:#f3effb;border-color:#e2d8f3;color:#7952ba}.eg-model-options input{width:15px;height:15px;flex:none;margin:2px 0 0;accent-color:#8868bf}.eg-model-options b{display:block;font-size:14px;line-height:20px;font-weight:500;overflow-wrap:anywhere}.eg-model-options small{display:block;font-size:12px;line-height:18px;color:var(--color-text-secondary,#909bb0);overflow-wrap:anywhere}.eg-model-options small:not(.eg-model-hint){margin-top:3px}.eg-model-hint{margin-top:8px;padding:10px 10px 0;border-top:1px solid #e3e7ee}
+.eg-model-column{grid-column:1/-1;min-width:0}.eg-model-heading{display:flex!important;flex-wrap:wrap;gap:5px 18px;align-items:center;margin:0 0 15px;padding:10px 14px!important;border:1px solid var(--eg-line);border-radius:7px;background:var(--eg-panel);font-size:12px}.eg-model-heading strong{font-size:15px;font-weight:550;overflow-wrap:anywhere}.eg-model-heading span{color:var(--eg-muted);overflow-wrap:anywhere}.eg-model-chartset{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.eg-comparison .eg-model-heading{min-height:110px;align-content:start}.eg-comparison .eg-model-heading strong,.eg-comparison .eg-model-heading span{flex-basis:100%}
+#agent-evaluation-graphs.eg-comparison{grid-template-columns:repeat(var(--eg-model-columns),minmax(340px,1fr));align-items:start;overflow-x:auto}.eg-comparison .eg-model-column{grid-column:auto}.eg-comparison .eg-model-chartset{grid-template-columns:1fr}.eg-comparison .eg-note a{display:none}.eg-comparison .eg-foot a{display:none}.eg-comparison .eg-quality{grid-template-columns:1fr 1fr}
+#agent-model-result-browser{box-sizing:border-box;margin:0;width:100%;height:var(--agent-model-browser-height,calc(100dvh - 116px));min-height:200px;overflow:hidden;border:1px solid var(--color-border-primary,#d8e0e8);border-radius:8px}#agent-model-result-browser *{box-sizing:border-box}#agent-model-result-browser .rb-left{border-top:0;padding-top:12px}#agent-model-result-browser .rb-evidence-frame{min-height:700px}.agent-model-report [class*="styles_grid__"]{display:none!important}
+.requirement-environment{display:inline-flex;align-items:center;flex:none}.requirement-environment select{box-sizing:border-box;appearance:none;font:500 14px/20px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;height:36px;border:1px solid transparent;border-radius:6px;color:#7952ba;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m3 4.5 3 3 3-3' fill='none' stroke='%237952ba' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 8px center;padding:7px 25px 7px 10px;cursor:pointer}.requirement-environment select:hover{background-color:#ebe5f7;border-color:#ddd2ef}.requirement-environment select:focus-visible{outline:2px solid #8868bf;outline-offset:2px}.requirement-environment select:disabled{opacity:.6;cursor:wait}
+@media(max-width:720px){#agent-model-result-browser{height:var(--agent-model-browser-height,calc(100dvh - 260px));min-height:200px}#agent-evaluation-navigation a,#agent-model-selector>summary,.requirement-environment select{height:34px;font-size:12px;line-height:18px;padding-top:7px;padding-bottom:7px}#agent-model-selector{font-size:12px;line-height:18px}.eg-model-options b{font-size:13px}}
+@media(max-width:900px){#agent-model-selector{max-width:32vw}.eg-model-heading span{flex-basis:100%}}@media(max-width:720px){#agent-model-selector{max-width:45vw;font-size:11px}.eg-model-chartset{grid-template-columns:1fr}#agent-evaluation-graphs.eg-comparison{grid-template-columns:repeat(var(--eg-model-columns),minmax(310px,1fr));max-width:100%;overflow-x:auto}.eg-comparison .eg-quality{grid-template-columns:1fr}.eg-model-options{position:fixed;left:4vw;right:4vw;top:65px;width:92vw}}
+@media(max-width:720px){[data-model-nav-host],[data-model-nav-bar]{flex-wrap:wrap!important;min-width:0!important;max-width:100%;height:auto!important;gap:5px!important}[data-model-nav-host]{flex:1 1 auto!important}#agent-model-selector{margin:4px 0;max-width:calc(100vw - 40px)}[data-model-nav-bar] .requirement-tools{margin-left:auto}}
+@media(max-width:720px){[data-model-nav-actions]{min-width:0!important;flex-wrap:wrap!important;max-width:100%}[data-model-nav-bar]>div{min-width:0;max-width:100%}}
+
+/* Model reports use the same filters and scope-aware totals as the requirement view. */
+#agent-model-result-browser .agent-report-filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:100%}
+#agent-model-result-browser .agent-report-filter-bar select{max-width:190px!important;min-height:36px;padding:7px 26px 7px 10px!important;border:1px solid #dce2eb!important;border-radius:7px;background-color:#fff!important;font-size:13px!important}
+#agent-model-result-browser .agent-report-filter-bar select:disabled{color:#8791a1!important;opacity:.75;cursor:not-allowed}
+#agent-model-result-browser .agent-report-filter-bar .case-number-filter{min-width:150px;max-width:100%}
+#agent-model-result-browser .agent-report-filter-bar .case-id-filter-panel{z-index:60}
+#agent-model-result-browser .rb-summary .rb-metric[role=button],#agent-model-result-browser .rb-summary .rb-total[role=button]{cursor:pointer;padding-left:6px;padding-right:6px;border-radius:5px}
+#agent-model-result-browser .rb-summary .rb-metric[role=button]:hover,#agent-model-result-browser .rb-summary .rb-metric[aria-pressed=true]{background:#f2edfb}
+#agent-model-result-browser .rb-summary .rb-metric:focus-visible,#agent-model-result-browser .rb-summary .rb-total:focus-visible{outline:2px solid #8868bf;outline-offset:2px}
+
+@media(max-width:650px){body[data-requirement-panel=""] [data-testid="summary-report-card"]{box-sizing:border-box;min-width:0!important;max-width:100%}}
+@media(max-width:650px){body[data-requirement-panel=""] main>div:has(>[data-testid="summary-report-card"]){grid-template-columns:minmax(0,1fr)!important}}
+.business-scope-note{order:-6;display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;color:#6e5aa7;font-size:13px}
+.business-scope-note[hidden]{display:none!important}
+
+/* Allow the toolbar and metric content to shrink and wrap at smaller effective widths. */
+[data-model-nav-bar]{flex-wrap:wrap!important;min-width:0!important;max-width:100%;height:auto!important}
+[data-model-nav-bar]>div,[data-model-nav-host],[data-model-nav-actions]{min-width:0;max-width:100%;flex-wrap:wrap!important}
+[data-model-nav-host]{display:flex;align-items:center}
+#agent-evaluation-navigation{flex-wrap:wrap;min-width:0;max-width:100%}
+#agent-model-selector{min-width:0;max-width:min(430px,100%)}
+#agent-evaluation-graphs,.eg-model-column,.eg-model-chartset{box-sizing:border-box;min-width:0;max-width:100%}
+.eg-overall{grid-template-columns:repeat(2,minmax(0,1fr))}
+.eg-metric,.eg-counts{min-width:0}
+.eg-metric>span{min-width:0;overflow-wrap:anywhere}
+.report-execution-scope{margin:-8px 0 14px;color:var(--color-text-secondary,#79879a);font:12px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+@media(max-width:720px){#agent-model-selector{max-width:100%}}
+
+/* User 2026-12-15: eleven core task metrics are bold red in all model views. */
+.eg-tooltip{white-space:pre-line;max-width:min(440px,calc(100vw - 20px))}
+.eg-core-panel{grid-column:1/-1;min-height:0}.eg-core-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;padding-top:12px}.eg-core-card{min-width:0;padding:14px 0;border-bottom:1px solid var(--eg-line)}.eg-core-card .eg-metric-label,.eg-core-card [data-core-value]{color:#c42b38;font-weight:750}.eg-core-card [data-core-value]{font-size:18px;white-space:nowrap}.eg-core-card .eg-coverage{display:block;margin-top:5px;font-size:11px;color:var(--eg-muted);overflow-wrap:anywhere}.eg-cost-strata{font-size:11px;color:var(--eg-muted);margin-top:7px;overflow-wrap:anywhere}
+@media(prefers-color-scheme:dark){.eg-core-card .eg-metric-label,.eg-core-card [data-core-value]{color:#ff7885}}
+@media(max-width:720px){.eg-core-values{grid-template-columns:1fr}.eg-core-card [data-core-value]{font-size:16px}}
+.pm-board{container-type:inline-size;background:#f5f6f8;color:#59677c;min-width:0;padding:22px;font:12px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+.pm-board *{box-sizing:border-box;letter-spacing:0}
+.pm-head,.pm-totals,.pm-key,.pm-label,.pm-number,.pm-tags,.pm-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pm-head,.pm-label,.pm-foot{justify-content:space-between}
+.pm-head h2{color:#1d2635;font-size:20px;margin:0 0 5px}
+.pm-totals>div,.pm-card{background:white;border:1px solid #e4e7ed;border-radius:8px}
+.pm-totals>div{padding:7px 13px;border-radius:6px;font-size:11px}
+.pm-totals b{display:block;font-size:18px;color:#202939}
+.pm-board .good{--tone:#12833e;--wash:#e5f8eb}
+.pm-board .bad{--tone:#c92124;--wash:#fee4e3}
+.pm-board .warn{--tone:#b64e08;--wash:#fff1cc}
+.pm-key{margin:17px 0 0;gap:16px;font-size:11px}
+.pm-key span:before{content:"";display:inline-block;width:7px;height:7px;background:var(--tone,#cbd2de);border-radius:50%;margin-right:6px}
+.pm-group{min-width:0}
+.pm-group h3{font-size:13px;color:#414c5e;margin:19px 0 9px;font-weight:600}
+.pm-cards,.pm-bottom{display:grid;gap:12px;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.pm-bottom{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+.pm-card{padding:16px;display:flex;flex-direction:column;min-width:0;min-height:144px}
+.pm-label{font-size:13px;color:#263348;font-weight:500;gap:4px}
+.pm-board .eg-metric-label{color:inherit;font-weight:inherit}
+.pm-down,.pm-chip{font-size:11px;line-height:1.5;border-radius:4px;padding:2px 6px;background:#f1f3f6;color:#536174}
+.pm-chip:is(.warn,.bad,.good){background:var(--wash);color:var(--tone)}
+.pm-number{align-items:baseline;margin:8px 0 9px;gap:5px 14px}
+.pm-number b{font-size:30px;line-height:1.2;color:var(--tone,#1d2635);white-space:nowrap}
+.pm-number b span,.pm-number small{color:#647087;font-size:13px;font-weight:400}
+.pm-number b span{margin-left:2px}
+.pm-tags{gap:5px;margin-top:auto}
+.pm-tags:empty{display:none}
+.pm-foot{font-size:11px;gap:5px;overflow-wrap:anywhere;margin-top:8px}
+.pm-tags:empty+.pm-foot{margin-top:auto}
+.pm-track{position:relative;background:#eceff3;flex:1;height:4px;border-radius:8px}
+.pm-track i{display:block;background:var(--tone,#9aa5b6);height:100%;border-radius:8px}
+.pm-star{grid-column:span 2;padding:20px 24px}
+.pm-star .pm-number b{font-size:50px}
+.pm-star .pm-number b span{font-size:19px}
+.pm-star .pm-label{font-size:15px}
+.pm-star .pm-chip{border-radius:12px;padding:3px 10px}
+.pm-star>.pm-track{margin:21px 0 6px;flex:none;height:9px}
+.pm-track span{position:absolute;left:70%;transform:translateX(-50%);bottom:15px;font-size:11px;color:#394456;white-space:nowrap}
+.pm-track:after{content:"";display:none;position:absolute;left:70%;top:-5px;width:1px;height:19px;background:#202939}
+.pm-star>.pm-track:after{display:block}
+.pm-board{padding:10px 14px;line-height:1.35}
+.pm-head h2{font-size:17px;margin-bottom:3px}
+.pm-totals>div{padding:5px 10px}
+.pm-totals b{font-size:16px}
+.pm-key{margin-top:8px}
+.pm-group h3{margin:7px 0 4px;font-size:12px}
+.pm-cards,.pm-bottom{gap:9px}
+.pm-card{min-height:98px;padding:8px 12px}
+.pm-number{margin:4px 0 5px}
+.pm-number b{font-size:25px;font-weight:650}
+.pm-foot{margin-top:5px}
+.pm-star{padding:9px 15px}
+.pm-star .pm-number b{font-size:38px}
+.pm-star .pm-number b span{font-size:16px}
+.pm-star .pm-label{font-size:13px}
+.pm-star>.pm-track{margin:15px 0 4px;height:7px}
+.pm-track span{bottom:11px}
+.pm-track:after{height:15px;top:-4px}
+.pm-tags{gap:3px}
+.pm-chip{padding:2px 4px}
+@container(max-width:875px){.pm-card{padding:8px}.pm-label{font-size:12px}.pm-cards,.pm-bottom{gap:6px}.pm-number small{font-size:11px}.pm-number b{font-size:22px}.pm-star .pm-number b{font-size:32px}}
+@container(max-width:630px){.pm-bottom{display:block}.pm-cards{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}.pm-bottom .pm-group:last-child .pm-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@container(max-width:590px){.pm-bottom .pm-group:last-child .pm-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.pm-card{padding:12px}.pm-totals{gap:4px}.pm-totals>div{padding:6px}.pm-number b{font-size:25px}.pm-star .pm-number b{font-size:40px}}
+@container(max-width:390px){.pm-cards,.pm-bottom .pm-group:last-child .pm-cards{grid-template-columns:1fr}.pm-star{grid-column:auto}.pm-key{gap:7px}.pm-card{min-height:124px}}
+@media(max-width:700px){.pm-board{padding:12px}}
+[data-drill]{cursor:pointer}
+.eg-section-picker{position:relative;white-space:nowrap;color:var(--color-text-secondary,#52647b)}
+.eg-section-picker summary{display:block;list-style:none;box-sizing:border-box;cursor:pointer;border:1px solid var(--color-border-primary,#d5deea);border-radius:6px;padding:6px 24px 6px 9px;max-width:150px;text-overflow:ellipsis;overflow:hidden}
+.eg-section-picker summary::-webkit-details-marker{display:none}
+.eg-section-picker summary:after{content:'';position:absolute;right:10px;top:12px;width:6px;height:6px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg)}
+.eg-section-picker[open] summary:after{transform:rotate(225deg);top:15px}
+.eg-section-picker>div{position:absolute;z-index:1000;top:calc(100% + 4px);right:0;min-width:165px;padding:5px;border-radius:7px;background:var(--color-bg-primary,#fff);border:1px solid var(--color-border-primary,#d5deea);box-shadow:0 6px 20px #1720301c;max-height:52vh;overflow:auto}
+.eg-section-picker label{display:flex;align-items:center;gap:9px;padding:7px;cursor:pointer;border-radius:4px}
+.eg-section-picker label:hover{background:#7952ba12}
+.eg-section-picker input{accent-color:#7952ba}
+.eg-overview-hidden{display:none!important}
+@media(min-width:901px) and (max-width:1120px){
+ #agent-model-selector{max-width:180px;font-size:12px;margin-left:2px}
+ #agent-model-selector>summary{padding-inline:6px}
+ #agent-evaluation-navigation{font-size:12px}
+ [data-model-nav-bar],[data-model-nav-host]{column-gap:4px!important}
+}
+.eg-back-metrics{font-size:14px;color:#7952ba;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media(max-width:1120px){#agent-evaluation-navigation a{padding-inline:6px}#agent-evaluation-navigation{margin-inline:2px;gap:2px}.eg-section-picker{padding-inline:4px;font-size:12px}}
+[data-drill]:is(:hover,:focus-visible){outline:2px solid #8767cf;outline-offset:-2px}
+.metric-scope:not([hidden]){display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;padding:6px 0;flex-basis:100%}
+.metric-scope select{max-width:100%;font:inherit;color:inherit;background:var(--eg-panel,white);border:1px solid #ced5e0;border-radius:4px;padding:4px}
+
+body[data-business-overview] .portal-topbar{max-width:1180px;flex-wrap:wrap;height:auto;min-height:64px;row-gap:8px;padding-block:10px}
+.business-shortcuts{display:flex;align-items:center;gap:18px;flex:none;margin-left:12px}
+.business-shortcuts a{color:#6254ba;font-size:14px;font-weight:500;line-height:36px;text-decoration:none;white-space:nowrap}
+.business-shortcuts a:hover,.business-shortcuts a:focus-visible{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:1120px){body[data-business-overview] .portal-topbar{column-gap:12px}body[data-business-overview] .requirement-tools small{max-width:134px;white-space:normal}}
+@media(max-width:900px){body[data-business-overview] .portal-topbar{justify-content:flex-start}body[data-business-overview] .requirement-tools{margin-left:auto}}
+body[data-business-overview] .portal-main{max-width:1180px}
+body[data-business-overview] #business-model-anchor{display:none}
+body[data-business-overview] #agent-model-selector{margin-left:auto}
+body[data-business-overview] .requirement-tools{margin-left:0}
+.business-module-card{min-height:255px}
+.business-card-title{color:inherit;text-decoration:none}
+.business-card-title:hover{color:#7952ba}
+.business-module-card .dot.pending_fix,.business-module-card .dot.pending_qa{background:#e9b44a}
+.business-module-card .dot.skip,.business-module-card .dot.deferred{background:#a4b8d4}
+.business-actions{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:#8994a5}
+.business-actions a:last-child{margin-left:auto}
+.business-model-comparison{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.business-model-comparison>div{display:grid;gap:4px;padding:11px;border:1px solid #e7ecf1;border-radius:6px;font-size:13px;color:#6e788b;min-width:0}
+.business-model-comparison strong{overflow-wrap:anywhere;color:#303b48}
+.business-model-comparison small{font-size:12px}
+@media(max-width:720px){body[data-business-overview] .portal-topbar{height:auto;min-height:68px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}body[data-business-overview] #agent-model-selector{margin-left:0}body[data-business-overview] .requirement-tools{margin-left:auto}}
+</style><!--end-product-home--></head><body data-report-environment="test" data-requirement-panel="" data-business-overview><div id="agent-startup-status" role="status" aria-live="polite"><span class="loading">报告加载中…</span><span class="failed">报告加载失败，请重新加载。</span><button class="failed" type="button" onclick="location.reload()">重新加载</button></div><header class="portal-topbar"><a class="portal-brand" href="./agent/#charts"><span class="portal-mark"></span><b>Agent Reports</b></a><span class="portal-top-caption">业务模块</span><nav id="business-model-anchor" aria-label="评测模型"></nav></header><main class="portal-main"><section class="portal-heading"><div><p class="eyebrow">AI助手评测</p><h1>按业务模块查看报告</h1><p class="subtitle" id="business-caption"></p></div></section><div class="portal-toolbar"><span>业务模块</span><span id="business-total"></span></div><div class="module-grid" id="business-grid"></div></main><!--product-home--><script type="application/json" id="product-home-data">{"profiles":[{"id":"model-26491a8fe4e64218","label":"sub2api/gpt-6.1-terra","latest_version":"assistant_chat_agent@0.24.23","rows":[{"case_id":"AP-S01-01","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:05.273332+00:00","execution_started_at":"2026-12-16T07:29:05.273332+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:05.273332+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-02","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:05.193831+00:00","execution_started_at":"2026-12-16T07:29:05.193831+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:05.193831+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-03","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:09.851584+00:00","execution_started_at":"2026-12-16T07:29:09.851584+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:09.851584+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-04","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:30:23.600034+00:00","execution_started_at":"2026-12-16T07:29:05.457492+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:30:23.600034+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-05","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:06.520383+00:00","execution_started_at":"2026-12-16T07:29:06.520383+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:06.520383+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-06","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:08.616491+00:00","execution_started_at":"2026-12-16T07:29:08.616491+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:08.616491+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-07","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:07.554078+00:00","execution_started_at":"2026-12-16T07:29:07.554078+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:07.554078+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-08","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:25.303576+00:00","execution_started_at":"2026-12-16T07:29:06.425389+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:25.303576+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-09","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:34:14.167764+00:00","execution_started_at":"2026-12-16T07:34:14.167764+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:34:14.167764+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S02-01","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:34:10.525044+00:00","execution_started_at":"2026-12-16T07:34:10.525044+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:34:10.525044+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S02-02","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:07.798198+00:00","execution_started_at":"2026-12-16T07:29:07.798198+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:07.798198+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S03-01","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:35:23.809007+00:00","execution_started_at":"2026-12-17T11:35:23.809007+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:35:23.809007+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S03-02","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:06:15.359508+00:00","execution_started_at":"2026-12-16T04:06:15.359508+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:06:15.359508+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S03-03","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:35:24.761119+00:00","execution_started_at":"2026-12-17T11:35:24.761119+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:35:24.761119+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S03-04","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:35:21.423012+00:00","execution_started_at":"2026-12-17T11:35:21.423012+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:35:21.423012+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S03-05","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:35:26.329088+00:00","execution_started_at":"2026-12-17T11:35:26.329088+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:35:26.329088+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S03-06","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:35:22.132136+00:00","execution_started_at":"2026-12-17T11:35:22.132136+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:35:22.132136+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S03-07","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:35:23.592170+00:00","execution_started_at":"2026-12-17T11:35:23.592170+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:35:23.592170+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S03-08","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:06:12.336671+00:00","execution_started_at":"2026-12-16T04:06:12.336671+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:06:12.336671+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S03-09","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:23:30.309682+00:00","execution_started_at":"2026-12-16T04:23:30.309682+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:23:30.309682+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S04-01","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:21.114647+00:00","execution_started_at":"2026-12-16T07:29:21.114647+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:21.114647+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S04-02","status":"pass","kind":"same_evidence_correction","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:12.519076+00:00","execution_started_at":"2026-12-16T07:29:12.519076+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:12.519076+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S04-03","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:07.382704+00:00","execution_started_at":"2026-12-16T07:29:07.382704+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:07.382704+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S04-04","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:11.489240+00:00","execution_started_at":"2026-12-16T07:29:11.489240+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:11.489240+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S04-05","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:13.332421+00:00","execution_started_at":"2026-12-16T07:29:13.332421+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:13.332421+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S04-06","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:34:30.620434+00:00","execution_started_at":"2026-12-16T07:34:30.620434+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:34:30.620434+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S04-07","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:12.437444+00:00","execution_started_at":"2026-12-16T07:29:12.437444+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:12.437444+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S04-08","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:40.392869+00:00","execution_started_at":"2026-12-16T07:29:40.392869+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:40.392869+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S05-01","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:44:35.246122+00:00","execution_started_at":"2026-12-17T11:44:35.246122+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:44:35.246122+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S05-02","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:44:29.276582+00:00","execution_started_at":"2026-12-17T11:44:29.276582+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:44:29.276582+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S05-03","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:45.584803+00:00","execution_started_at":"2026-12-16T07:29:45.584803+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:45.584803+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S05-04","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:40.396176+00:00","execution_started_at":"2026-12-16T07:29:40.396176+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:40.396176+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S05-05","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:29:49.504421+00:00","execution_started_at":"2026-12-16T07:29:49.504421+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:29:49.504421+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S05-06","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:32:36.069703+00:00","execution_started_at":"2026-12-16T07:30:02.733325+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:32:36.069703+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S05-07","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:30:00.835161+00:00","execution_started_at":"2026-12-16T07:30:00.835161+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:30:00.835161+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S05-08","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:38:37.228896+00:00","execution_started_at":"2026-12-16T04:38:37.228896+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:38:37.228896+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S06-01","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:30:02.350563+00:00","execution_started_at":"2026-12-16T07:30:02.350563+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:30:02.350563+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S06-02","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:30:13.097334+00:00","execution_started_at":"2026-12-16T07:30:13.097334+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:30:13.097334+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S06-03","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:30:20.478977+00:00","execution_started_at":"2026-12-16T07:30:20.478977+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:30:20.478977+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S06-04","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:30:14.254076+00:00","execution_started_at":"2026-12-16T07:30:14.254076+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:30:14.254076+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S06-05","status":"pending_qa","kind":"judge_error","original_status":"skipped","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-19T14:24:55.315454+00:00","execution_started_at":"2026-12-19T14:22:56.690744+00:00","savedAt":"2026-12-19T06:34:42.67397+00:00","savedStatus":"pending_qa"},{"case_id":"AP-S07-01","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:30:33.628646+00:00","execution_started_at":"2026-12-16T07:30:33.628646+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:30:33.628646+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S07-02","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:30:34.306417+00:00","execution_started_at":"2026-12-16T07:30:34.306417+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:30:34.306417+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S07-03","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:30:32.411971+00:00","execution_started_at":"2026-12-16T07:30:32.411971+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:30:32.411971+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S07-04","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:30:56.757996+00:00","execution_started_at":"2026-12-16T07:30:56.757996+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:30:56.757996+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S07-05","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:54.956698+00:00","execution_started_at":"2026-12-16T07:31:54.956698+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:54.956698+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S07-06","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:23.604151+00:00","execution_started_at":"2026-12-16T07:31:23.604151+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:23.604151+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S08-01","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:26.991035+00:00","execution_started_at":"2026-12-16T07:31:26.991035+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:26.991035+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S08-02","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:25.613427+00:00","execution_started_at":"2026-12-16T07:31:25.613427+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:25.613427+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S08-03","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:06:15.146420+00:00","execution_started_at":"2026-12-16T04:06:15.146420+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:06:15.146420+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S08-04","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:06:13.366674+00:00","execution_started_at":"2026-12-16T04:06:13.366674+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:06:13.366674+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S08-05","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:06:13.689646+00:00","execution_started_at":"2026-12-16T04:06:13.689646+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:06:13.689646+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S08-06","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:36.366513+00:00","execution_started_at":"2026-12-16T07:31:36.366513+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:36.366513+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-01","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:15:07.573789+00:00","execution_started_at":"2026-12-16T04:15:07.573789+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:15:07.573789+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-02","status":"pass","kind":"same_evidence_correction","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:15:07.927415+00:00","execution_started_at":"2026-12-16T04:15:07.927415+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:15:07.927415+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-03","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:15:34.396032+00:00","execution_started_at":"2026-12-16T04:15:06.641426+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:15:34.396032+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"},"savedAt":"2026-12-19T06:34:11.058674+00:00","savedStatus":null},{"case_id":"AP-S09-04","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:15:34.377300+00:00","execution_started_at":"2026-12-16T04:15:06.625845+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:15:34.377300+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-05","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:15:05.402036+00:00","execution_started_at":"2026-12-16T04:15:05.402036+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:15:05.402036+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-06","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:15:07.635422+00:00","execution_started_at":"2026-12-16T04:15:07.635422+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:15:07.635422+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-07","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:07:20.050350+00:00","execution_started_at":"2026-12-16T07:07:06.905373+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:07:20.050350+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"},"savedAt":"2026-12-19T06:33:10.555503+00:00","savedStatus":"pass"},{"case_id":"AP-S09-08","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:15:05.315583+00:00","execution_started_at":"2026-12-16T04:15:05.315583+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:15:05.315583+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-09","status":"pass","kind":"same_evidence_correction","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:45:40.213169+00:00","execution_started_at":"2026-12-16T07:43:00.145652+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:45:40.213169+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"},"savedAt":"2026-12-19T06:34:36.251859+00:00","savedStatus":null},{"case_id":"AP-S09-10","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:15:28.508000+00:00","execution_started_at":"2026-12-16T04:15:28.508000+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:15:28.508000+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-11","status":"pass","kind":"same_evidence_summary","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-19T14:43:25.358858+00:00","execution_started_at":"2026-12-19T14:18:54.720652+00:00","savedAt":"2026-12-19T06:14:57.823578+00:00","savedStatus":"pending_qa"},{"case_id":"AP-S09-12","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:10:47.922004+00:00","execution_started_at":"2026-12-16T07:10:32.183410+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:10:47.922004+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S10-01","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-19T14:07:30.351805+00:00","execution_started_at":"2026-12-19T14:07:30.351805+00:00","savedAt":"2026-12-18T09:02:42.364482+00:00","savedStatus":"pending_qa"},{"case_id":"AP-S10-02","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:23:34.194765+00:00","execution_started_at":"2026-12-16T04:23:34.194765+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:23:34.194765+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S10-03","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:24:01.264649+00:00","execution_started_at":"2026-12-16T04:24:01.264649+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:24:01.264649+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S11-01","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:07:30.055565+00:00","execution_started_at":"2026-12-16T07:07:07.866723+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:07:30.055565+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S11-02","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:16:13.206446+00:00","execution_started_at":"2026-12-16T04:16:13.206446+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:16:13.206446+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S11-03","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:04:32.688327+00:00","execution_started_at":"2026-12-16T07:04:11.531008+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:04:32.688327+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S11-04","status":"pass","kind":"same_evidence_summary","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-19T14:19:20.736420+00:00","execution_started_at":"2026-12-19T14:18:45.296956+00:00","savedAt":"2026-12-17T07:57:53.804841+00:00","savedStatus":"pending_qa"},{"case_id":"AP-S12-01","status":"pending_qa","kind":"evidence_insufficient","original_status":"skipped","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-19T14:23:13.919705+00:00","execution_started_at":"2026-12-19T14:23:13.919705+00:00","savedAt":"2026-12-19T06:19:18.218655+00:00","savedStatus":"pending_qa"},{"case_id":"AP-S12-02","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:19:23.748114+00:00","execution_started_at":"2026-12-16T04:19:23.748114+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:19:23.748114+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S12-03","status":"fail","kind":"same_evidence_correction","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:52:06.035702+00:00","execution_started_at":"2026-12-16T04:19:54.789797+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:52:06.035702+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"},"savedAt":"2026-12-19T06:34:38.401003+00:00","savedStatus":null},{"case_id":"AP-S13-01","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:06:12.339703+00:00","execution_started_at":"2026-12-16T04:06:12.339703+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:06:12.339703+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S13-02","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:31.760920+00:00","execution_started_at":"2026-12-16T07:31:31.760920+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:31.760920+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S13-03","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:32:34.245349+00:00","execution_started_at":"2026-12-17T11:32:34.245349+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:32:34.245349+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S13-04","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:23:59.973207+00:00","execution_started_at":"2026-12-16T04:23:59.973207+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:23:59.973207+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S13-05","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:34.446000+00:00","execution_started_at":"2026-12-16T07:31:34.446000+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:34.446000+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"},"savedAt":"2026-12-19T06:34:40.509794+00:00","savedStatus":null},{"case_id":"AP-S13-06","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:37.690682+00:00","execution_started_at":"2026-12-16T07:31:37.690682+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:37.690682+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S13-07","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:24:18.031311+00:00","execution_started_at":"2026-12-16T04:24:18.031311+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:24:18.031311+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S13-08","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:24:16.461803+00:00","execution_started_at":"2026-12-16T04:24:16.461803+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:24:16.461803+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S13-09","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:39.787018+00:00","execution_started_at":"2026-12-16T07:31:39.787018+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:39.787018+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S13-10","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:24:30.943461+00:00","execution_started_at":"2026-12-16T04:24:30.943461+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:24:30.943461+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S14-04","status":"pass","kind":"same_evidence_correction","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:16:39.951068+00:00","execution_started_at":"2026-12-16T04:16:39.951068+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:16:39.951068+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S14-05","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:16:49.960368+00:00","execution_started_at":"2026-12-16T04:16:49.960368+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:16:49.960368+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"},"savedAt":"2026-12-19T07:50:56.13638+00:00","savedStatus":"pass"},{"case_id":"AP-S15-01","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:56.380316+00:00","execution_started_at":"2026-12-16T07:31:56.380316+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:56.380316+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S15-02","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:57.148021+00:00","execution_started_at":"2026-12-16T07:31:57.148021+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:57.148021+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S15-03","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:54.953741+00:00","execution_started_at":"2026-12-16T07:31:54.953741+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:54.953741+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S15-04","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:31:57.527887+00:00","execution_started_at":"2026-12-16T07:31:57.527887+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:31:57.527887+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S16-01","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:32:15.929564+00:00","execution_started_at":"2026-12-16T07:32:15.929564+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:32:15.929564+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S16-02","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:32:16.429505+00:00","execution_started_at":"2026-12-16T07:32:16.429505+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:32:16.429505+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"},"savedAt":"2026-12-19T07:50:33.282053+00:00","savedStatus":"pass"},{"case_id":"AP-S07-08","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-19T14:08:04.924565+00:00","execution_started_at":"2026-12-19T14:08:04.924565+00:00","savedAt":"2026-12-17T07:59:11.255078+00:00","savedStatus":"pending_qa"},{"case_id":"AP-S01-10","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:32:21.440412+00:00","execution_started_at":"2026-12-16T07:32:21.440412+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:32:21.440412+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-11","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:28:10.757183+00:00","execution_started_at":"2026-12-16T07:28:10.757183+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:28:10.757183+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-12","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:32:23.912186+00:00","execution_started_at":"2026-12-16T07:32:23.912186+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:32:23.912186+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-13","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:06:13.697263+00:00","execution_started_at":"2026-12-16T04:06:13.697263+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:06:13.697263+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S01-14","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:32:25.483282+00:00","execution_started_at":"2026-12-16T07:32:25.483282+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:32:25.483282+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S04-09","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:32:34.405634+00:00","execution_started_at":"2026-12-16T07:32:34.405634+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:32:34.405634+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S04-10","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:32:34.721875+00:00","execution_started_at":"2026-12-16T07:32:34.721875+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:32:34.721875+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S05-09","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-19T14:30:30.178393+00:00","execution_started_at":"2026-12-19T14:30:30.178393+00:00","savedAt":"2026-12-19T06:23:37.739027+00:00","savedStatus":"pending_qa"},{"case_id":"AP-S07-07","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:32:50.277229+00:00","execution_started_at":"2026-12-16T07:32:50.277229+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:32:50.277229+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-13","status":"pass","kind":"same_evidence_correction","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:52:02.980921+00:00","execution_started_at":"2026-12-16T04:16:54.099981+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:52:02.980921+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-14","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:16:57.498076+00:00","execution_started_at":"2026-12-16T04:16:57.498076+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:16:57.498076+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-15","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:16:59.155165+00:00","execution_started_at":"2026-12-16T04:16:59.155165+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:16:59.155165+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S09-16","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:17:12.462063+00:00","execution_started_at":"2026-12-16T04:17:12.462063+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:17:12.462063+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S10-04","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:24:33.001283+00:00","execution_started_at":"2026-12-16T04:24:33.001283+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:24:33.001283+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S10-05","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:24:34.324012+00:00","execution_started_at":"2026-12-16T04:24:34.324012+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:24:34.324012+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S10-06","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:08:40.272278+00:00","execution_started_at":"2026-12-16T04:24:39.597055+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:08:40.272278+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S11-05","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:44:13.045274+00:00","execution_started_at":"2026-12-16T07:44:13.045274+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:44:13.045274+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S11-06","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T07:32:43.648206+00:00","execution_started_at":"2026-12-16T07:32:43.648206+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T07:32:43.648206+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S12-04","status":"fail","kind":"same_evidence_correction","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:20:17.898885+00:00","execution_started_at":"2026-12-16T04:20:17.898885+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:20:17.898885+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S12-05","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:20:42.918934+00:00","execution_started_at":"2026-12-16T04:20:42.918934+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:20:42.918934+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S13-12","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T04:24:57.221000+00:00","execution_started_at":"2026-12-16T04:24:57.221000+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T04:24:57.221000+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-01","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:32:39.798838+00:00","execution_started_at":"2026-12-17T11:32:39.798838+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:32:39.798838+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-02","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:32:38.021245+00:00","execution_started_at":"2026-12-17T11:32:38.021245+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:32:38.021245+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-03","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:32:38.546793+00:00","execution_started_at":"2026-12-17T11:32:38.546793+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:32:38.546793+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-04","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:32:45.456446+00:00","execution_started_at":"2026-12-17T11:32:45.456446+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:32:45.456446+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-05","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:32:41.511365+00:00","execution_started_at":"2026-12-17T11:32:41.511365+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:32:41.511365+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-06","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T05:02:08.950191+00:00","execution_started_at":"2026-12-16T05:02:08.950191+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T05:02:08.950191+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-07","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T05:03:38.009966+00:00","execution_started_at":"2026-12-16T05:03:38.009966+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T05:03:38.009966+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-08","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T05:03:36.620755+00:00","execution_started_at":"2026-12-16T05:03:36.620755+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T05:03:36.620755+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-09","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T05:03:55.497973+00:00","execution_started_at":"2026-12-16T05:03:55.497973+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T05:03:55.497973+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-10","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-17T11:33:24.330253+00:00","execution_started_at":"2026-12-17T11:32:42.743624+00:00","carried_forward_execution":{"original_execution_at":"2026-12-17T11:33:24.330253+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-11","status":"pass","kind":"business_review","original_status":"passed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T05:14:48.427756+00:00","execution_started_at":"2026-12-16T05:14:48.427756+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T05:14:48.427756+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}},{"case_id":"AP-S17-12","status":"fail","kind":"business_review","original_status":"failed","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":"2026-12-16T05:05:55.234016+00:00","execution_started_at":"2026-12-16T05:02:15.070329+00:00","carried_forward_execution":{"original_execution_at":"2026-12-16T05:05:55.234016+00:00","source_report_id":"review-a83829a8cf3ac76e583c232f"}}]},{"id":"model-6bf6938963a29f36","label":"暂不支持","latest_version":"未采集","rows":[{"case_id":"AP-S14-01","status":"skip","kind":"unsupported","original_status":"skipped","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":null,"execution_started_at":null},{"case_id":"AP-S14-02","status":"skip","kind":"unsupported","original_status":"skipped","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":null,"execution_started_at":null},{"case_id":"AP-S14-03","status":"skip","kind":"unsupported","original_status":"skipped","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":null,"execution_started_at":null},{"case_id":"AP-S14-06","status":"skip","kind":"unsupported","original_status":"skipped","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":null,"execution_started_at":null},{"case_id":"AP-S14-07","status":"skip","kind":"unsupported","original_status":"skipped","source":{"id":"product-pending-qa-20261219-01a28e87"},"executed_at":null,"execution_started_at":null}]}],"default_model":"model-26491a8fe4e64218","sections":{"contract":"agent_requirement.business_sections.v1","environment":"test","sections":[{"id":"messages","name":"聊天","description":"聊天产品评测","icon":"message"},{"id":"space-tasks","name":"任务空间","description":"任务空间产品评测","icon":"layers"},{"id":"general","name":"综合","description":"综合产品评测","icon":"shield"},{"id":"reports","name":"汇报","description":"汇报产品评测","icon":"report"},{"id":"calendar","name":"日程","description":"日程产品评测","icon":"calendar"}],"models":{"model-26491a8fe4e64218":{"AP-S01-01":"messages","AP-S01-02":"messages","AP-S01-03":"messages","AP-S01-04":"messages","AP-S01-05":"messages","AP-S01-06":"messages","AP-S01-07":"messages","AP-S01-08":"messages","AP-S01-09":"general","AP-S02-01":"space-tasks","AP-S02-02":"space-tasks","AP-S03-01":"messages","AP-S03-02":"messages","AP-S03-03":"messages","AP-S03-04":"messages","AP-S03-05":"general","AP-S03-06":"general","AP-S03-07":"messages","AP-S03-08":"messages","AP-S03-09":"messages","AP-S04-01":"space-tasks","AP-S04-02":"space-tasks","AP-S04-03":"general","AP-S04-04":"general","AP-S04-05":"general","AP-S04-06":"general","AP-S04-07":"general","AP-S04-08":"general","AP-S05-01":"general","AP-S05-02":"general","AP-S05-03":"space-tasks","AP-S05-04":"general","AP-S05-05":"general","AP-S05-06":"general","AP-S05-07":"space-tasks","AP-S05-08":"general","AP-S06-01":"general","AP-S06-02":"general","AP-S06-03":"general","AP-S06-04":"messages","AP-S06-05":"messages","AP-S07-01":"space-tasks","AP-S07-02":"space-tasks","AP-S07-03":"general","AP-S07-04":"general","AP-S07-05":"general","AP-S07-06":"general","AP-S08-01":"reports","AP-S08-02":"reports","AP-S08-03":"reports","AP-S08-04":"reports","AP-S08-05":"reports","AP-S08-06":"general","AP-S09-01":"general","AP-S09-02":"general","AP-S09-03":"space-tasks","AP-S09-04":"space-tasks","AP-S09-05":"space-tasks","AP-S09-06":"space-tasks","AP-S09-07":"space-tasks","AP-S09-08":"space-tasks","AP-S09-09":"space-tasks","AP-S09-10":"space-tasks","AP-S09-11":"space-tasks","AP-S09-12":"space-tasks","AP-S10-01":"calendar","AP-S10-02":"calendar","AP-S10-03":"calendar","AP-S11-01":"space-tasks","AP-S11-02":"space-tasks","AP-S11-03":"space-tasks","AP-S11-04":"space-tasks","AP-S12-01":"general","AP-S12-02":"reports","AP-S12-03":"space-tasks","AP-S13-01":"general","AP-S13-02":"general","AP-S13-03":"general","AP-S13-04":"messages","AP-S13-05":"messages","AP-S13-06":"general","AP-S13-07":"general","AP-S13-08":"space-tasks","AP-S13-09":"messages","AP-S13-10":"calendar","AP-S14-04":"space-tasks","AP-S14-05":"space-tasks","AP-S15-01":"space-tasks","AP-S15-02":"space-tasks","AP-S15-03":"space-tasks","AP-S15-04":"space-tasks","AP-S16-01":"space-tasks","AP-S16-02":"space-tasks","AP-S07-08":"space-tasks","AP-S01-10":"messages","AP-S01-11":"messages","AP-S01-12":"messages","AP-S01-13":"general","AP-S01-14":"messages","AP-S04-09":"general","AP-S04-10":"space-tasks","AP-S05-09":"space-tasks","AP-S07-07":"space-tasks","AP-S09-13":"space-tasks","AP-S09-14":"space-tasks","AP-S09-15":"space-tasks","AP-S09-16":"space-tasks","AP-S10-04":"calendar","AP-S10-05":"calendar","AP-S10-06":"calendar","AP-S11-05":"space-tasks","AP-S11-06":"general","AP-S12-04":"general","AP-S12-05":"general","AP-S13-12":"space-tasks","AP-S17-01":"space-tasks","AP-S17-02":"space-tasks","AP-S17-03":"space-tasks","AP-S17-04":"space-tasks","AP-S17-05":"space-tasks","AP-S17-06":"space-tasks","AP-S17-07":"calendar","AP-S17-08":"messages","AP-S17-09":"reports","AP-S17-10":"space-tasks","AP-S17-11":"space-tasks","AP-S17-12":"space-tasks"},"model-6bf6938963a29f36":{"AP-S14-01":"space-tasks","AP-S14-02":"space-tasks","AP-S14-03":"space-tasks","AP-S14-06":"space-tasks","AP-S14-07":"space-tasks"}},"ui":{"mac":{},"ios":{}}},"sources":[{"id":"product-pending-qa-20261219-01a28e87","identity":{"report_id":"review-8595463bb3be788898e3106b","run_id":"agent-product-evaluation:product-pending-qa-20261219-01a28e87","environment":"test","source_digest":"c987510077df3469c91284593c708619f3f7b35bc65dd04f7153d10cbb6ace23"},"case_ids":["AP-S01-01","AP-S01-02","AP-S01-03","AP-S01-04","AP-S01-05","AP-S01-06","AP-S01-07","AP-S01-08","AP-S01-09","AP-S02-01","AP-S02-02","AP-S03-01","AP-S03-02","AP-S03-03","AP-S03-04","AP-S03-05","AP-S03-06","AP-S03-07","AP-S03-08","AP-S03-09","AP-S04-01","AP-S04-02","AP-S04-03","AP-S04-04","AP-S04-05","AP-S04-06","AP-S04-07","AP-S04-08","AP-S05-01","AP-S05-02","AP-S05-03","AP-S05-04","AP-S05-05","AP-S05-06","AP-S05-07","AP-S05-08","AP-S06-01","AP-S06-02","AP-S06-03","AP-S06-04","AP-S06-05","AP-S07-01","AP-S07-02","AP-S07-03","AP-S07-04","AP-S07-05","AP-S07-06","AP-S08-01","AP-S08-02","AP-S08-03","AP-S08-04","AP-S08-05","AP-S08-06","AP-S09-01","AP-S09-02","AP-S09-03","AP-S09-04","AP-S09-05","AP-S09-06","AP-S09-07","AP-S09-08","AP-S09-09","AP-S09-10","AP-S09-11","AP-S09-12","AP-S10-01","AP-S10-02","AP-S10-03","AP-S11-01","AP-S11-02","AP-S11-03","AP-S11-04","AP-S12-01","AP-S12-02","AP-S12-03","AP-S13-01","AP-S13-02","AP-S13-03","AP-S13-04","AP-S13-05","AP-S13-06","AP-S13-07","AP-S13-08","AP-S13-09","AP-S13-10","AP-S14-01","AP-S14-02","AP-S14-03","AP-S14-04","AP-S14-05","AP-S14-06","AP-S14-07","AP-S15-01","AP-S15-02","AP-S15-03","AP-S15-04","AP-S16-01","AP-S16-02","AP-S07-08","AP-S01-10","AP-S01-11","AP-S01-12","AP-S01-13","AP-S01-14","AP-S04-09","AP-S04-10","AP-S05-09","AP-S07-07","AP-S09-13","AP-S09-14","AP-S09-15","AP-S09-16","AP-S10-04","AP-S10-05","AP-S10-06","AP-S11-05","AP-S11-06","AP-S12-04","AP-S12-05","AP-S13-12","AP-S17-01","AP-S17-02","AP-S17-03","AP-S17-04","AP-S17-05","AP-S17-06","AP-S17-07","AP-S17-08","AP-S17-09","AP-S17-10","AP-S17-11","AP-S17-12"],"case_panels":{"AP-S01-01":"agent","AP-S01-02":"agent","AP-S01-03":"agent","AP-S01-04":"agent","AP-S01-05":"agent","AP-S01-06":"agent","AP-S01-07":"agent","AP-S01-08":"agent","AP-S01-09":"agent","AP-S02-01":"agent","AP-S02-02":"agent","AP-S03-01":"agent","AP-S03-02":"agent","AP-S03-03":"agent","AP-S03-04":"agent","AP-S03-05":"agent","AP-S03-06":"agent","AP-S03-07":"agent","AP-S03-08":"agent","AP-S03-09":"agent","AP-S04-01":"agent","AP-S04-02":"agent","AP-S04-03":"agent","AP-S04-04":"agent","AP-S04-05":"agent","AP-S04-06":"agent","AP-S04-07":"agent","AP-S04-08":"agent","AP-S05-01":"agent","AP-S05-02":"agent","AP-S05-03":"agent","AP-S05-04":"agent","AP-S05-05":"agent","AP-S05-06":"agent","AP-S05-07":"agent","AP-S05-08":"agent","AP-S06-01":"agent","AP-S06-02":"agent","AP-S06-03":"agent","AP-S06-04":"agent","AP-S06-05":"agent","AP-S07-01":"agent","AP-S07-02":"agent","AP-S07-03":"agent","AP-S07-04":"agent","AP-S07-05":"agent","AP-S07-06":"agent","AP-S08-01":"agent","AP-S08-02":"agent","AP-S08-03":"agent","AP-S08-04":"agent","AP-S08-05":"agent","AP-S08-06":"agent","AP-S09-01":"agent","AP-S09-02":"agent","AP-S09-03":"agent","AP-S09-04":"agent","AP-S09-05":"agent","AP-S09-06":"agent","AP-S09-07":"agent","AP-S09-08":"agent","AP-S09-09":"agent","AP-S09-10":"agent","AP-S09-11":"agent","AP-S09-12":"agent","AP-S10-01":"agent","AP-S10-02":"agent","AP-S10-03":"agent","AP-S11-01":"agent","AP-S11-02":"agent","AP-S11-03":"agent","AP-S11-04":"agent","AP-S12-01":"agent","AP-S12-02":"agent","AP-S12-03":"agent","AP-S13-01":"agent","AP-S13-02":"agent","AP-S13-03":"agent","AP-S13-04":"agent","AP-S13-05":"agent","AP-S13-06":"agent","AP-S13-07":"agent","AP-S13-08":"agent","AP-S13-09":"agent","AP-S13-10":"agent","AP-S14-01":"agent","AP-S14-02":"agent","AP-S14-03":"agent","AP-S14-04":"agent","AP-S14-05":"agent","AP-S14-06":"agent","AP-S14-07":"agent","AP-S15-01":"agent","AP-S15-02":"agent","AP-S15-03":"agent","AP-S15-04":"agent","AP-S16-01":"agent","AP-S16-02":"agent","AP-S07-08":"agent","AP-S01-10":"agent","AP-S01-11":"agent","AP-S01-12":"agent","AP-S01-13":"agent","AP-S01-14":"agent","AP-S04-09":"agent","AP-S04-10":"agent","AP-S05-09":"agent","AP-S07-07":"agent","AP-S09-13":"agent","AP-S09-14":"agent","AP-S09-15":"agent","AP-S09-16":"agent","AP-S10-04":"agent","AP-S10-05":"agent","AP-S10-06":"agent","AP-S11-05":"agent","AP-S11-06":"agent","AP-S12-04":"agent","AP-S12-05":"agent","AP-S13-12":"agent","AP-S17-01":"agent","AP-S17-02":"agent","AP-S17-03":"agent","AP-S17-04":"agent","AP-S17-05":"agent","AP-S17-06":"agent","AP-S17-07":"agent","AP-S17-08":"agent","AP-S17-09":"agent","AP-S17-10":"agent","AP-S17-11":"agent","AP-S17-12":"agent"},"assets_url":"/Agent_Ealuation_product_reports/reports/test/product-pending-qa-20261219-01a28e87/cloud-review/current/"},{"id":"product-access-recheck-20261217","identity":{"report_id":"review-a83829a8cf3ac76e583c232f","run_id":"agent-product-evaluation:product-access-recheck-20261217","environment":"test","source_digest":"1ee74a22f89a57118f625b2b0214b31a268356dcea42e15bbb1e2de6a971ee63"},"case_ids":["AP-S01-01","AP-S01-02","AP-S01-03","AP-S01-04","AP-S01-05","AP-S01-06","AP-S01-07","AP-S01-08","AP-S01-09","AP-S02-01","AP-S02-02","AP-S03-01","AP-S03-02","AP-S03-03","AP-S03-04","AP-S03-05","AP-S03-06","AP-S03-07","AP-S03-08","AP-S03-09","AP-S04-01","AP-S04-02","AP-S04-03","AP-S04-04","AP-S04-05","AP-S04-06","AP-S04-07","AP-S04-08","AP-S05-01","AP-S05-02","AP-S05-03","AP-S05-04","AP-S05-05","AP-S05-06","AP-S05-07","AP-S05-08","AP-S06-01","AP-S06-02","AP-S06-03","AP-S06-04","AP-S06-05","AP-S07-01","AP-S07-02","AP-S07-03","AP-S07-04","AP-S07-05","AP-S07-06","AP-S08-01","AP-S08-02","AP-S08-03","AP-S08-04","AP-S08-05","AP-S08-06","AP-S09-01","AP-S09-02","AP-S09-03","AP-S09-04","AP-S09-05","AP-S09-06","AP-S09-07","AP-S09-08","AP-S09-09","AP-S09-10","AP-S09-11","AP-S09-12","AP-S10-01","AP-S10-02","AP-S10-03","AP-S11-01","AP-S11-02","AP-S11-03","AP-S11-04","AP-S12-01","AP-S12-02","AP-S12-03","AP-S13-01","AP-S13-02","AP-S13-03","AP-S13-04","AP-S13-05","AP-S13-06","AP-S13-07","AP-S13-08","AP-S13-09","AP-S13-10","AP-S14-01","AP-S14-02","AP-S14-03","AP-S14-04","AP-S14-05","AP-S14-06","AP-S14-07","AP-S15-01","AP-S15-02","AP-S15-03","AP-S15-04","AP-S16-01","AP-S16-02","AP-S07-08","AP-S01-10","AP-S01-11","AP-S01-12","AP-S01-13","AP-S01-14","AP-S04-09","AP-S04-10","AP-S05-09","AP-S07-07","AP-S09-13","AP-S09-14","AP-S09-15","AP-S09-16","AP-S10-04","AP-S10-05","AP-S10-06","AP-S11-05","AP-S11-06","AP-S12-04","AP-S12-05","AP-S13-11","AP-S13-12","AP-S17-01","AP-S17-02","AP-S17-03","AP-S17-04","AP-S17-05","AP-S17-06","AP-S17-07","AP-S17-08","AP-S17-09","AP-S17-10","AP-S17-11","AP-S17-12"],"case_panels":{"AP-S01-01":"agent","AP-S01-02":"agent","AP-S01-03":"agent","AP-S01-04":"agent","AP-S01-05":"agent","AP-S01-06":"agent","AP-S01-07":"agent","AP-S01-08":"agent","AP-S01-09":"agent","AP-S02-01":"agent","AP-S02-02":"agent","AP-S03-01":"agent","AP-S03-02":"agent","AP-S03-03":"agent","AP-S03-04":"agent","AP-S03-05":"agent","AP-S03-06":"agent","AP-S03-07":"agent","AP-S03-08":"agent","AP-S03-09":"agent","AP-S04-01":"agent","AP-S04-02":"agent","AP-S04-03":"agent","AP-S04-04":"agent","AP-S04-05":"agent","AP-S04-06":"agent","AP-S04-07":"agent","AP-S04-08":"agent","AP-S05-01":"agent","AP-S05-02":"agent","AP-S05-03":"agent","AP-S05-04":"agent","AP-S05-05":"agent","AP-S05-06":"agent","AP-S05-07":"agent","AP-S05-08":"agent","AP-S06-01":"agent","AP-S06-02":"agent","AP-S06-03":"agent","AP-S06-04":"agent","AP-S06-05":"agent","AP-S07-01":"agent","AP-S07-02":"agent","AP-S07-03":"agent","AP-S07-04":"agent","AP-S07-05":"agent","AP-S07-06":"agent","AP-S08-01":"agent","AP-S08-02":"agent","AP-S08-03":"agent","AP-S08-04":"agent","AP-S08-05":"agent","AP-S08-06":"agent","AP-S09-01":"agent","AP-S09-02":"agent","AP-S09-03":"agent","AP-S09-04":"agent","AP-S09-05":"agent","AP-S09-06":"agent","AP-S09-07":"agent","AP-S09-08":"agent","AP-S09-09":"agent","AP-S09-10":"agent","AP-S09-11":"agent","AP-S09-12":"agent","AP-S10-01":"agent","AP-S10-02":"agent","AP-S10-03":"agent","AP-S11-01":"agent","AP-S11-02":"agent","AP-S11-03":"agent","AP-S11-04":"agent","AP-S12-01":"agent","AP-S12-02":"agent","AP-S12-03":"agent","AP-S13-01":"agent","AP-S13-02":"agent","AP-S13-03":"agent","AP-S13-04":"agent","AP-S13-05":"agent","AP-S13-06":"agent","AP-S13-07":"agent","AP-S13-08":"agent","AP-S13-09":"agent","AP-S13-10":"agent","AP-S14-01":"agent","AP-S14-02":"agent","AP-S14-03":"agent","AP-S14-04":"agent","AP-S14-05":"agent","AP-S14-06":"agent","AP-S14-07":"agent","AP-S15-01":"agent","AP-S15-02":"agent","AP-S15-03":"agent","AP-S15-04":"agent","AP-S16-01":"agent","AP-S16-02":"agent","AP-S07-08":"agent","AP-S01-10":"agent","AP-S01-11":"agent","AP-S01-12":"agent","AP-S01-13":"agent","AP-S01-14":"agent","AP-S04-09":"agent","AP-S04-10":"agent","AP-S05-09":"agent","AP-S07-07":"agent","AP-S09-13":"agent","AP-S09-14":"agent","AP-S09-15":"agent","AP-S09-16":"agent","AP-S10-04":"agent","AP-S10-05":"agent","AP-S10-06":"agent","AP-S11-05":"agent","AP-S11-06":"agent","AP-S12-04":"agent","AP-S12-05":"agent","AP-S13-11":"agent","AP-S13-12":"agent","AP-S17-01":"agent","AP-S17-02":"agent","AP-S17-03":"agent","AP-S17-04":"agent","AP-S17-05":"agent","AP-S17-06":"agent","AP-S17-07":"agent","AP-S17-08":"agent","AP-S17-09":"agent","AP-S17-10":"agent","AP-S17-11":"agent","AP-S17-12":"agent"},"assets_url":"/Agent_Ealuation_product_reports/reports/test/product-access-recheck-20261217/cloud-review/current/","case_models":{"AP-S01-01":"model-26491a8fe4e64218","AP-S01-02":"model-26491a8fe4e64218","AP-S01-03":"model-26491a8fe4e64218","AP-S01-04":"model-26491a8fe4e64218","AP-S01-05":"model-26491a8fe4e64218","AP-S01-06":"model-26491a8fe4e64218","AP-S01-07":"model-26491a8fe4e64218","AP-S01-08":"model-26491a8fe4e64218","AP-S01-09":"model-26491a8fe4e64218","AP-S02-01":"model-26491a8fe4e64218","AP-S02-02":"model-26491a8fe4e64218","AP-S03-01":"model-26491a8fe4e64218","AP-S03-02":"model-26491a8fe4e64218","AP-S03-03":"model-26491a8fe4e64218","AP-S03-04":"model-26491a8fe4e64218","AP-S03-05":"model-26491a8fe4e64218","AP-S03-06":"model-26491a8fe4e64218","AP-S03-07":"model-26491a8fe4e64218","AP-S03-08":"model-26491a8fe4e64218","AP-S03-09":"model-26491a8fe4e64218","AP-S04-01":"model-26491a8fe4e64218","AP-S04-02":"model-26491a8fe4e64218","AP-S04-03":"model-26491a8fe4e64218","AP-S04-04":"model-26491a8fe4e64218","AP-S04-05":"model-26491a8fe4e64218","AP-S04-06":"model-26491a8fe4e64218","AP-S04-07":"model-26491a8fe4e64218","AP-S04-08":"model-26491a8fe4e64218","AP-S05-01":"model-26491a8fe4e64218","AP-S05-02":"model-26491a8fe4e64218","AP-S05-03":"model-26491a8fe4e64218","AP-S05-04":"model-26491a8fe4e64218","AP-S05-05":"model-26491a8fe4e64218","AP-S05-06":"model-26491a8fe4e64218","AP-S05-07":"model-26491a8fe4e64218","AP-S05-08":"model-26491a8fe4e64218","AP-S06-01":"model-26491a8fe4e64218","AP-S06-02":"model-26491a8fe4e64218","AP-S06-03":"model-26491a8fe4e64218","AP-S06-04":"model-26491a8fe4e64218","AP-S06-05":"model-26491a8fe4e64218","AP-S07-01":"model-26491a8fe4e64218","AP-S07-02":"model-26491a8fe4e64218","AP-S07-03":"model-26491a8fe4e64218","AP-S07-04":"model-26491a8fe4e64218","AP-S07-05":"model-26491a8fe4e64218","AP-S07-06":"model-26491a8fe4e64218","AP-S08-01":"model-26491a8fe4e64218","AP-S08-02":"model-26491a8fe4e64218","AP-S08-03":"model-26491a8fe4e64218","AP-S08-04":"model-26491a8fe4e64218","AP-S08-05":"model-26491a8fe4e64218","AP-S08-06":"model-26491a8fe4e64218","AP-S09-01":"model-26491a8fe4e64218","AP-S09-02":"model-26491a8fe4e64218","AP-S09-03":"model-26491a8fe4e64218","AP-S09-04":"model-26491a8fe4e64218","AP-S09-05":"model-26491a8fe4e64218","AP-S09-06":"model-26491a8fe4e64218","AP-S09-07":"model-26491a8fe4e64218","AP-S09-08":"model-26491a8fe4e64218","AP-S09-09":"model-26491a8fe4e64218","AP-S09-10":"model-26491a8fe4e64218","AP-S09-11":"model-26491a8fe4e64218","AP-S09-12":"model-26491a8fe4e64218","AP-S10-01":"model-26491a8fe4e64218","AP-S10-02":"model-26491a8fe4e64218","AP-S10-03":"model-26491a8fe4e64218","AP-S11-01":"model-26491a8fe4e64218","AP-S11-02":"model-26491a8fe4e64218","AP-S11-03":"model-26491a8fe4e64218","AP-S11-04":"model-26491a8fe4e64218","AP-S12-01":"model-26491a8fe4e64218","AP-S12-02":"model-26491a8fe4e64218","AP-S12-03":"model-26491a8fe4e64218","AP-S13-01":"model-26491a8fe4e64218","AP-S13-02":"model-26491a8fe4e64218","AP-S13-03":"model-26491a8fe4e64218","AP-S13-04":"model-26491a8fe4e64218","AP-S13-05":"model-26491a8fe4e64218","AP-S13-06":"model-26491a8fe4e64218","AP-S13-07":"model-26491a8fe4e64218","AP-S13-08":"model-26491a8fe4e64218","AP-S13-09":"model-26491a8fe4e64218","AP-S13-10":"model-26491a8fe4e64218","AP-S14-04":"model-26491a8fe4e64218","AP-S14-05":"model-26491a8fe4e64218","AP-S15-01":"model-26491a8fe4e64218","AP-S15-02":"model-26491a8fe4e64218","AP-S15-03":"model-26491a8fe4e64218","AP-S15-04":"model-26491a8fe4e64218","AP-S16-01":"model-26491a8fe4e64218","AP-S16-02":"model-26491a8fe4e64218","AP-S07-08":"model-26491a8fe4e64218","AP-S01-10":"model-26491a8fe4e64218","AP-S01-11":"model-26491a8fe4e64218","AP-S01-12":"model-26491a8fe4e64218","AP-S01-13":"model-26491a8fe4e64218","AP-S01-14":"model-26491a8fe4e64218","AP-S04-09":"model-26491a8fe4e64218","AP-S04-10":"model-26491a8fe4e64218","AP-S05-09":"model-26491a8fe4e64218","AP-S07-07":"model-26491a8fe4e64218","AP-S09-13":"model-26491a8fe4e64218","AP-S09-14":"model-26491a8fe4e64218","AP-S09-15":"model-26491a8fe4e64218","AP-S09-16":"model-26491a8fe4e64218","AP-S10-04":"model-26491a8fe4e64218","AP-S10-05":"model-26491a8fe4e64218","AP-S10-06":"model-26491a8fe4e64218","AP-S11-05":"model-26491a8fe4e64218","AP-S11-06":"model-26491a8fe4e64218","AP-S12-04":"model-26491a8fe4e64218","AP-S12-05":"model-26491a8fe4e64218","AP-S13-11":"model-26491a8fe4e64218","AP-S13-12":"model-26491a8fe4e64218","AP-S17-01":"model-26491a8fe4e64218","AP-S17-02":"model-26491a8fe4e64218","AP-S17-03":"model-26491a8fe4e64218","AP-S17-04":"model-26491a8fe4e64218","AP-S17-05":"model-26491a8fe4e64218","AP-S17-06":"model-26491a8fe4e64218","AP-S17-07":"model-26491a8fe4e64218","AP-S17-08":"model-26491a8fe4e64218","AP-S17-09":"model-26491a8fe4e64218","AP-S17-10":"model-26491a8fe4e64218","AP-S17-11":"model-26491a8fe4e64218","AP-S17-12":"model-26491a8fe4e64218","AP-S14-01":"model-6bf6938963a29f36","AP-S14-02":"model-6bf6938963a29f36","AP-S14-03":"model-6bf6938963a29f36","AP-S14-06":"model-6bf6938963a29f36","AP-S14-07":"model-6bf6938963a29f36"}}],"config":{"project_url":"https://xfwlzanttmrqgygswkaw.supabase.co","publishable_key":"sb_publishable_RXR29ro7MKsTfFc4wOh_Bg_ud6THPVx"}}</script><script>/* Browser-only 48-hour remember-me. Cookie contains NO credentials; tokens stay
+ * in this browser's storage, never in report exports or requests to the host.
+ * This is not a server-side Supabase session time-box or an HttpOnly cookie. */
+(() => {
+  'use strict';
+  const TTL = 48 * 60 * 60 * 1000;
+  const PORTAL = location.pathname.startsWith('/Agent_Ealuation_product_reports/');
+  const PRE = PORTAL ? (document.body.dataset.reportEnvironment || new URLSearchParams(location.search).get('env')) === 'pre' : location.pathname.startsWith('/Agent_report_pre/pre/');
+  const PATH = PORTAL ? '/Agent_Ealuation_product_reports/' : PRE ? '/Agent_report_pre/pre/' : '/Agent_report/ai-assistant/';
+  const scope = PORTAL ? ':agent-reports:'+(PRE?'pre':'test') : PRE ? ':pre' : '';
+  const uuid = value => typeof value === 'string' && /^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i.test(value);
+  const token = value => typeof value === 'string' && value.length > 0 && value.length < 20000 && !/[\x00-\x20\x7f]/.test(value);
+  const problem = (message, status = 0, code = '') => Object.assign(new Error(message), {status, code});
+
+  class AIReviewSession {
+    constructor(config, {onInvalidated = () => {}} = {}) {
+      const url = new URL(config.project_url);
+      if (!/^https:\/\/[a-z0-9]{20}\.supabase\.co$/.test(config.project_url) || url.username || url.password) throw problem('云端项目地址无效。');
+      const key = config.publishable_key;
+      let publicKey = typeof key === 'string' && /^sb_publishable_[A-Za-z0-9_-]{10,300}$/.test(key);
+      if (!publicKey && typeof key === 'string' && key.length < 10000) {
+        try { const claims = JSON.parse(atob(key.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))); publicKey = claims.role === 'anon' && claims.ref === url.hostname.split('.')[0]; } catch { /* fail closed */ }
+      }
+      if (!publicKey) throw problem('只允许使用公开连接密钥。');
+      this.config = {project_url:config.project_url,publishable_key:key};
+      this.ref = url.hostname.split('.')[0];
+      this.storageKey = 'ai-review-session:v1:' + this.ref + scope;
+      this.generationKey = this.storageKey + ':generation';
+      this.cookieName = '__Secure-ai-review-remember-' + this.ref + (PORTAL ? '-agent-reports-'+(PRE?'pre':'test') : PRE ? '-pre' : '');
+      this.lockName = 'ai-review-session:' + this.ref + scope;
+      this.onInvalidated = onInvalidated;
+      this._session = null; this._verified = false; this._persistent = false;
+      this._epoch = 0; this._attemptId = null; this._timer = null; this._refreshing = null;
+      this._canPersist = location.protocol === 'https:' && location.pathname.startsWith(PATH) && !!navigator.locks?.request;
+      try { if (typeof BroadcastChannel !== 'undefined') { this._channel = new BroadcastChannel(this.lockName); this._channel.onmessage = () => this._observe(); } } catch { /* storage events are sufficient */ }
+      window.addEventListener('storage', event => { if ([this.storageKey,this.generationKey].includes(event.key)) this._observe(); });
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) this._observe(); });
+    }
+    get userId() { return this._session?.userId || null; }
+    get deadline() { return this._session?.deadline || null; }
+    get persistent() { return this._persistent; }
+    get authenticated() { return this._verified && !!this._session && this._session.deadline > Date.now(); }
+    _notify() { try { this._channel?.postMessage({changed:true}); } catch { /* no tokens in messages */ } }
+    _cookie() {
+      try {
+        const item = document.cookie.split(';').map(x=>x.trim()).find(x=>x.startsWith(this.cookieName+'='));
+        return item ? JSON.parse(decodeURIComponent(item.slice(this.cookieName.length+1))) : null;
+      } catch { return null; }
+    }
+    _removeCookie() {
+      try { document.cookie = `${this.cookieName}=; Max-Age=0; Path=${PATH}; Secure; SameSite=Strict`; }
+      catch { this._canPersist=false; }
+    }
+    _generation() { try { return localStorage.getItem(this.generationKey); } catch { return null; } }
+    _readStored() {
+      if (!this._canPersist) return null;
+      try {
+        const c = this._cookie(), s = JSON.parse(localStorage.getItem(this.storageKey) || 'null');
+        if (!c || !s || s.schema !== 1 || !uuid(s.id) || s.id !== c.id || s.id !== this._generation() || !uuid(s.userId) || !token(s.accessToken) || !token(s.refreshToken)) return null;
+        if (!Number.isFinite(s.createdAt) || !Number.isFinite(s.deadline) || !Number.isFinite(s.accessExpiresAt) || s.deadline !== c.until || s.deadline - s.createdAt !== TTL || s.createdAt > Date.now()+30000 || s.deadline <= Date.now()) return null;
+        return {schema:1,id:s.id,createdAt:s.createdAt,deadline:s.deadline,userId:s.userId,accessToken:s.accessToken,refreshToken:s.refreshToken,accessExpiresAt:s.accessExpiresAt};
+      } catch { return null; }
+    }
+    _clearMemory(message) {
+      this._epoch++; this._session = null; this._verified = false; this._persistent = false; this._attemptId = null;
+      clearTimeout(this._timer); this._timer = null;
+      this.onInvalidated(message || '登录已结束，请重新登录。');
+    }
+    clear(message) {
+      const owned = this._session?.id || this._attemptId;
+      // A delayed response from an older account must not erase a newer login.
+      if ((owned && (!this._generation() || this._generation() === owned)) || (!owned && !this._readStored())) {
+        try { localStorage.setItem(this.generationKey,crypto.randomUUID()); } catch { /* still attempt to remove credentials */ }
+        try { localStorage.removeItem(this.storageKey); } catch { /* also clear memory and cookie */ }
+        this._removeCookie();
+        this._notify();
+      }
+      this._clearMemory(message);
+    }
+    _observe() {
+      if (!this._session) return;
+      if (this._session.deadline <= Date.now()) { this.clear('已满48小时，请重新登录。'); return; }
+      if (!this._persistent) return;
+      const latest = this._readStored();
+      if (!latest || latest.id !== this._session.id || latest.userId !== this._session.userId) { this._clearMemory('登录已在其他页面结束或切换，请重新登录。'); return; }
+      this._session = latest;
+    }
+    _schedule() {
+      clearTimeout(this._timer);
+      if (this._session) this._timer = setTimeout(() => this.clear('已满48小时，请重新登录。'), Math.max(0,this._session.deadline-Date.now()));
+    }
+    _write(s) {
+      if (!this._canPersist) return false;
+      try {
+        if (this._generation() !== s.id) throw problem('登录已被退出或替换。');
+        localStorage.setItem(this.storageKey,JSON.stringify(s));
+        const remaining = Math.max(0,Math.floor((s.deadline-Date.now())/1000));
+        document.cookie = `${this.cookieName}=${encodeURIComponent(JSON.stringify({id:s.id,until:s.deadline}))}; Max-Age=${remaining}; Expires=${new Date(s.deadline).toUTCString()}; Path=${PATH}; Secure; SameSite=Strict`;
+        if (!this._readStored()) throw problem('浏览器未保留登录信息。');
+        this._notify(); return true;
+      } catch (error) {
+        if (this._generation() && this._generation() !== s.id) throw error;
+        try { localStorage.removeItem(this.storageKey); } catch { /* private mode */ }
+        this._removeCookie();
+        this._canPersist = false; return false;
+      }
+    }
+    _current(id, epoch) {
+      if (this._epoch !== epoch || (this._canPersist && this._generation() !== id)) throw problem('登录状态已改变，本次操作已取消。');
+    }
+    async _locked(work) { return navigator.locks?.request ? navigator.locks.request(this.lockName,work) : work(); }
+    async _raw(path, payload, accessToken) {
+      const allowed = /^\/auth\/v1\/(?:token\?grant_type=(?:password|refresh_token)|user|logout\?scope=local)$/.test(path) || /^\/rest\/v1\/rpc\/ai_review_(?:snapshot|save)$/.test(path);
+      if (!allowed) throw problem('不允许请求这个接口。');
+      const controller = new AbortController(), timer = setTimeout(()=>controller.abort(),30000);
+      try {
+        const headers = {'Content-Type':'application/json',apikey:this.config.publishable_key};
+        if (accessToken) headers.Authorization = 'Bearer '+accessToken;
+        const response = await fetch(this.config.project_url+path,{method:payload===undefined?'GET':'POST',headers,body:payload===undefined?undefined:JSON.stringify(payload),credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',redirect:'error',signal:controller.signal});
+        if (response.status === 204 && response.ok) return null;
+        const body = await response.text();
+        if (body.length > 2*1024*1024) throw problem('云端响应过大，未应用更改。');
+        let data; try { data=JSON.parse(body); } catch { throw problem('无法确认云端响应；请拉取最新结果核对，不要重复提交。'); }
+        if (!response.ok) {
+          const conflict = response.status === 409 || (data?.code==='P0001' && data?.message==='VERSION_CONFLICT');
+          const source = data?.code==='P0001' && data?.message==='SOURCE_MISMATCH';
+          const message = conflict ? '版本冲突：另一位复核员已修改此用例。草稿已保留，请读取最新结果后核对再保存。' : source ? '云端与原始报告身份不一致，已停止操作。' : response.status===403 ? '当前账号没有本报告的访问或修改权限。' : response.status===429 ? '请求过于频繁，请稍后重试。' : path.startsWith('/auth/') ? '登录信息无效或已过期，请重新登录复核账号。' : response.status===401 ? '登录已过期，请重新登录。' : '云端操作未完成，请先拉取最新结果核对。';
+          throw problem(message,conflict?409:response.status,source?'SOURCE_MISMATCH':String(data?.code||''));
+        }
+        return data;
+      } catch (error) {
+        if (error.name==='AbortError' || error instanceof TypeError) throw problem('网络异常或超时，尚未确认云端结果；请先拉取最新结果核对，不要直接重复保存。');
+        throw error;
+      } finally { clearTimeout(timer); }
+    }
+    _fromAuth(auth, existing) {
+      if (!auth || !token(auth.access_token) || !token(auth.refresh_token) || !uuid(auth.user?.id) || !Number.isFinite(auth.expires_in) || auth.expires_in<=0 || auth.expires_in>86400) throw problem('认证响应无效。');
+      if (existing && auth.user.id!==existing.userId) throw problem('续期后的账号身份不一致。');
+      const now = Date.now();
+      return {...(existing || {schema:1,id:this._attemptId,createdAt:now,deadline:now+TTL}),userId:auth.user.id,accessToken:auth.access_token,refreshToken:auth.refresh_token,accessExpiresAt:now+auth.expires_in*1000};
+    }
+    async login(email,password) {
+      this.clear();
+      const id=crypto.randomUUID(); this._attemptId=id;
+      if (this._canPersist) { try { localStorage.setItem(this.generationKey,id); } catch { this._canPersist=false; } }
+      const epoch=this._epoch;
+      try {
+        return await this._locked(async()=>{
+          this._current(id,epoch);
+          let auth;
+          try { auth=await this._raw('/auth/v1/token?grant_type=password',{email,password}); } finally { password=null; }
+          this._current(id,epoch);
+          const s=this._fromAuth(auth);
+          const user=await this._raw('/auth/v1/user',undefined,s.accessToken);
+          this._current(id,epoch);
+          if (user?.id!==s.userId || user.is_anonymous===true) throw problem('无法验证复核账号身份。');
+          this._persistent=this._write(s); this._session=s; this._verified=true; this._attemptId=null; this._schedule();
+          return true;
+        });
+      } catch(error) { this._current(id,epoch); this.clear(); throw error; }
+    }
+    async restore() {
+      const s=this._readStored();
+      if (!s) {
+        let stale = !!this._cookie();
+        try { stale ||= !!localStorage.getItem(this.storageKey); } catch { /* storage disabled */ }
+        if (stale) this.clear();
+        return false;
+      }
+      this._session=s; this._persistent=true; this._verified=false;
+      const id=s.id,epoch=this._epoch;
+      try {
+        await this._ensure();
+        const user=await this.request('/auth/v1/user');
+        this._current(id,epoch);
+        if (user?.id!==this._session.userId || user.is_anonymous===true) throw problem('无法验证保存的登录身份。',401);
+        this._verified=true; this._schedule(); return true;
+      } catch(error) {
+        this._current(id,epoch);
+        if ([400,401,403].includes(error.status)) this.clear();
+        else this._verified=false; // Offline does not delete an otherwise valid remembered login.
+        throw error;
+      }
+    }
+    async _ensure(failedToken=null) {
+      this._observe();
+      if (!this._session || this._session.deadline<=Date.now()) { this.clear(); throw problem('登录已结束，请重新登录。',401); }
+      if (!failedToken && this._session.accessExpiresAt>Date.now()+60000) return;
+      if (failedToken && this._session.accessToken!==failedToken && this._session.accessExpiresAt>Date.now()+60000) return;
+      if (this._refreshing) return this._refreshing;
+      this._refreshing=this._locked(async()=>{
+        this._observe();
+        const old=this._session,epoch=this._epoch;
+        if (!old || old.deadline<=Date.now()) { this.clear(); throw problem('已满48小时，请重新登录。',401); }
+        if (old.accessExpiresAt>Date.now()+60000 && (!failedToken || old.accessToken!==failedToken)) return;
+        try {
+          const result=await this._raw('/auth/v1/token?grant_type=refresh_token',{refresh_token:old.refreshToken});
+          this._current(old.id,epoch);
+          const next=this._fromAuth(result,old);
+          const user=await this._raw('/auth/v1/user',undefined,next.accessToken);
+          this._current(old.id,epoch);
+          if (Date.now()>=next.deadline || user?.id!==next.userId || user.is_anonymous===true) throw problem('保存的登录已过期或身份发生变化。',401);
+          if (this._persistent) this._persistent=this._write(next);
+          this._session=next; this._schedule();
+        } catch(error) { this._current(old.id,epoch); if ([400,401,403].includes(error.status)) this.clear(); throw error; }
+      }).finally(()=>{this._refreshing=null;});
+      return this._refreshing;
+    }
+    async request(path,payload) {
+      await this._ensure();
+      if (!this._session) throw problem('登录已结束，请重新登录。',401);
+      const id=this._session.id,epoch=this._epoch,accessToken=this._session.accessToken;
+      try {
+        const result=await this._raw(path,payload,accessToken);
+        this._current(id,epoch);
+        if (Date.now()>=this._session.deadline) { this.clear(); throw problem('已满48小时，请重新登录。',401); }
+        return result;
+      } catch(error) {
+        // Ignore stale failures too: an old account's late 401/403 must never
+        // refresh, revoke or erase a newer account's successful login.
+        this._current(id,epoch);
+        if (error.status===401 && this._session) {
+          await this._ensure(accessToken);
+          // Only retry reads. Never automatically repeat a mutation.
+          if (path==='/auth/v1/user' || path==='/rest/v1/rpc/ai_review_snapshot') {
+            try {
+              const value=await this._raw(path,payload,this._session.accessToken); this._current(id,epoch);
+              if (Date.now()>=this._session.deadline) { this.clear(); throw problem('已满48小时，请重新登录。',401); }
+              return value;
+            }
+            catch(retryError) { this._current(id,epoch); if ([401,403].includes(retryError.status)) this.clear(); throw retryError; }
+          }
+          throw problem('登录已续期。本次保存未确认，请先拉取最新结果核对后再次保存。');
+        }
+        if ([401,403].includes(error.status) || error.code==='SOURCE_MISMATCH') this.clear();
+        throw error;
+      }
+    }
+    async logout() {
+      const access=this._session?.accessToken;
+      this.clear('已退出登录。');
+      if (!access) return true;
+      try { await this._raw('/auth/v1/logout?scope=local',{},access); return true; }
+      catch { return false; }
+    }
+  }
+  window.AIReviewSession=AIReviewSession;
+})();
+</script><script>/* Inline entry points reuse the original authenticated review form and audit. */
+(() => {
+  'use strict';
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const labels={pass:'通过',fail:'失败',skip:'待复核',pending_qa:'待 QA 复核',pending_fix:'待修复',deferred:'延期',reset:'恢复原判'};
+  const params=new URLSearchParams(location.search);
+  const controlsUrl=new URL(document.currentScript?.src||'./review/review-controls.js',location.href);
+  const embedded=window.parent!==window&&['login','edit'].includes(params.get('inline_review'));
+  const select=(row,{disabled=false,title='选择结果后填写理由并提交复核'}={})=>{
+    const values={...labels,skip:row.kind==='not_executed'?'未执行':row.kind==='timeout'?'超时':row.kind==='local_fixture_pass'?'本地回放':labels.skip};
+    return `<select class="rb-review-status rb-status ${window.AgentTestBrowser.group(row)}" data-inline-review-status="${esc(row.case_id)}" aria-label="复核结果" title="${esc(title)}" ${disabled?'disabled':''}>${Object.entries(values).map(([value,label])=>`<option value="${value}" ${value===row.status?'selected':''}>${label}</option>`).join('')}</select>`;
+  };
+  class DialogHost {
+    constructor({onSaved=()=>{},onAuth=()=>{}}={}){
+      this.onSaved=onSaved;this.onAuth=onAuth;this.frames=new Map();
+      this.dialog=document.createElement('dialog');this.dialog.className='inline-review-host';this.dialog.setAttribute('aria-labelledby','inline-review-title');
+      this.dialog.innerHTML='<header class="inline-review-heading"><h2 id="inline-review-title">复核登录</h2><button type="button" aria-label="关闭复核窗口">×</button></header><div class="inline-review-frames"></div>';
+      document.body.appendChild(this.dialog);this.closeButton=this.dialog.querySelector('button');
+      this.closeButton.onclick=()=>this.dialog.close();this.dialog.addEventListener('cancel',e=>{if(this.saving)e.preventDefault();});
+      window.addEventListener('message',event=>{
+        const active=this.active,data=event.data;
+        if(!active||event.origin!==location.origin||event.source!==active.frame.contentWindow||data?.type!=='agent-review:embedded'||data.report_id!==active.reportId||data.source_digest!==active.digest)return;
+        if(active.pendingEdit){
+          if(!this.dialog.open)return;
+          if(data.action==='state'&&data.authenticated===true&&data.role==='reviewer'){
+            const next=active.pendingEdit;
+            active.pendingEdit=null;
+            this.onAuth(data);
+            this.open(next);
+            return;
+          }
+          // A viewer stays on the account screen. Login never submits a verdict.
+          if(data.action==='login-complete'||data.action==='saved')return;
+        }
+        if(data.action==='layout'&&active.mode==='edit'&&Number.isFinite(data.height)&&data.height>=100&&data.height<=20000){
+          active.height=Math.ceil(data.height+this.dialog.querySelector('.inline-review-heading').getBoundingClientRect().height+2);
+          this.dialog.style.height=active.height+'px';return;
+        }
+        if(data.action==='busy'){this.saving=data.busy===true;this.closeButton.disabled=this.saving;return;}
+        if(data.action==='state')this.onAuth(data);
+        if(data.action==='saved'){
+          if(data.case_id!==active.caseId||!Number.isSafeInteger(data.revision)||data.revision<1)return;
+          this.dialog.close();this.onSaved(data);
+          let notice=document.querySelector('.inline-review-notice');if(!notice){notice=document.createElement('p');notice.className='inline-review-notice';notice.setAttribute('role','status');document.body.appendChild(notice);}
+          notice.textContent='复核已提交，正在同步用例结果。';notice.hidden=false;clearTimeout(this.noticeTimer);this.noticeTimer=setTimeout(()=>notice.hidden=true,6000);
+        }
+        else if(data.action==='close'||data.action==='login-complete') {this.dialog.close();this.onAuth(data);}
+      });
+    }
+    open({url,reportId,digest,caseId='',status='',mode='login',loginFirst=false}){
+      const address=new URL(url,location.href);
+      const product=location.pathname.startsWith('/Agent_Ealuation_product_reports/');
+      const validPath=product
+        ? /^\/Agent_Ealuation_product_reports\/reports\/test\/product-[a-z0-9]+(?:-[a-z0-9]+)*\/cloud-review\/current\/$/.test(address.pathname)
+        : /^\/Agent_Ealuation_tests_reports\/reports\/(test|pre)\/review-[a-f0-9]{24}\/cloud-review\/current\/$/.test(address.pathname);
+      if(address.origin!==location.origin||!validPath||!/^review-[a-f0-9]{24}$/.test(reportId))throw Error('复核页面来源无效');
+      const pendingEdit=mode==='edit'&&loginFirst?{url,reportId,digest,caseId,status,mode}:null;
+      if(pendingEdit)mode='login';
+      address.search='';address.searchParams.set('inline_review',mode);address.searchParams.set('view','reviews');
+      if(mode==='edit')address.searchParams.set('review_digest',digest);
+      if(caseId){address.searchParams.set('review_case',caseId);address.searchParams.set('review_status',status);}
+      let frameAddress=address;
+      if(mode==='login'){
+        frameAddress=new URL('./review-login.html',controlsUrl);frameAddress.search=controlsUrl.search;
+        frameAddress.searchParams.set('report_id',reportId);frameAddress.searchParams.set('source_digest',digest);
+        frameAddress.searchParams.set('assets',address.pathname);
+      }
+      const key=reportId+':'+digest+':'+caseId+':'+mode;
+      for(const entry of this.frames.values())entry.frame.hidden=true;
+      let entry=this.frames.get(key);
+      // Recheck access on each login and never reuse a cancelled selection.
+      if(mode==='login'){
+        for(const [k,item] of this.frames)if(item.mode==='login'){item.frame.remove();this.frames.delete(k);}
+        entry=null;
+      }
+      if(!entry){const frame=document.createElement('iframe');frame.title=mode==='login'?'复核登录':'提交用例复核';frame.className='inline-review-frame';frame.src=frameAddress.href;frame.referrerPolicy='no-referrer';entry={frame,reportId,digest,caseId,mode};this.frames.set(key,entry);this.dialog.querySelector('.inline-review-frames').appendChild(frame);}
+      entry.pendingEdit=pendingEdit;
+      this.active=entry;entry.frame.hidden=false;this.saving=false;this.closeButton.disabled=false;
+      this.dialog.dataset.mode=mode;this.dialog.style.height=entry.height?entry.height+'px':'';
+      this.dialog.querySelector('h2').textContent=mode==='login'?'复核登录与账号':'提交用例复核';
+      if(!this.dialog.open)this.dialog.showModal();
+      entry.frame.contentWindow.postMessage({type:'agent-review:open',status},location.origin);
+    }
+  }
+  if(embedded){
+    document.body.classList.add('inline-review-embedded');
+    const form=document.getElementById('edit-form'),actions=form.querySelector('.dialog-actions');
+    const scroll=document.createElement('div'),fields=document.createElement('div');
+    scroll.className='inline-review-scroll';fields.className='inline-review-fields';
+    for(const child of [...form.children])if(child!==actions)fields.appendChild(child);
+    scroll.appendChild(fields);form.prepend(scroll);
+    let last=null,requested=params.get('review_status'),pending=params.get('inline_review')==='edit',submitted=false;
+    const caseId=params.get('review_case');
+    const send=(action,extra={})=>{if(last?.base)window.parent.postMessage({type:'agent-review:embedded',action,report_id:last.base.identity.report_id,source_digest:last.base.identity.source_digest,...extra},location.origin);};
+    const layout=()=>requestAnimationFrame(()=>{
+      const dialog=document.getElementById('edit-dialog');
+      if(!dialog.open)return;
+      const style=getComputedStyle(scroll);
+      send('layout',{height:Math.ceil(fields.getBoundingClientRect().height+parseFloat(style.paddingTop)+parseFloat(style.paddingBottom)+actions.getBoundingClientRect().height)});
+    });
+    const sizing=new ResizeObserver(layout);sizing.observe(fields);sizing.observe(actions);
+    const open=()=>{
+      if(!pending||!last?.writable)return;
+      const proposed=Object.hasOwn(labels,requested)?requested:last.rows.find(r=>r.case_id===caseId)?.status;
+      if(document.getElementById('edit-dialog').open){
+        // Closing the host retains the form and its reason; a new explicit choice wins.
+        const status=document.getElementById('edit-status');
+        if(status.disabled||!Object.hasOwn(labels,proposed))return;
+        pending=false;status.value=proposed;status.dispatchEvent(new Event('change',{bubbles:true}));layout();return;
+      }
+      if(last.openEdit && last.rows.some(row=>row.case_id===caseId)){
+        pending=false;last.openEdit(caseId,proposed);layout();return;
+      }
+      const select=[...document.querySelectorAll('[data-case-status-select]')].find(s=>s.dataset.caseStatusSelect===caseId);
+      if(!select||select.disabled)return;
+      pending=false;select.value=proposed;
+      select.dispatchEvent(new Event('change',{bubbles:true}));
+      layout();
+    };
+    document.addEventListener('submit',event=>{if(event.target.id==='login-form')submitted=true;},true);
+    document.addEventListener('agent-report:rendered',event=>{
+      last=event.detail;
+      setTimeout(()=>{
+        send('state',{authenticated:!!last.state,role:last.state?.current_actor.role||null});
+        if(last.state&&submitted){submitted=false;if(params.get('inline_review')==='login')send('login-complete');}
+        open();
+      },0);
+    });
+    document.addEventListener('agent-review:saved',event=>send('saved',{case_id:event.detail.case_id,revision:event.detail.revision}));
+    document.addEventListener('agent-review:busy',event=>{send('busy',{busy:event.detail.busy});if(!event.detail.busy)setTimeout(open,0);});
+    document.getElementById('edit-dialog')?.addEventListener('close',()=>setTimeout(()=>send('close'),0));
+    window.addEventListener('message',event=>{if(event.origin!==location.origin||event.source!==window.parent||event.data?.type!=='agent-review:open')return;requested=event.data.status;pending=params.get('inline_review')==='edit';open();});
+  }
+  window.AgentReviewControls={select,DialogHost,embedded};
+})();
+</script><script type="module">export const labels = { pass: '通过', fail: '失败', skip: '待复核', pending_qa: '待 QA 复核', pending_fix: '待修复', deferred: '延期' };
+// A missing execution is distinct from an execution belonging to another client.
+// Keep explicit preflight states for a definition dedicated to this client.
+export function reportPendingForClient(details, panel) {
+  if (!details?.report_pending_platform) return false;
+  const ownPreflight = details.platform === panel && !details.executed_at
+    && ['阻塞', '未验证', '暂停'].includes(details.status);
+  return !ownPreflight;
+}
+const integer = value => Number.isSafeInteger(value) && value >= 0;
+const same = (a, b) => a === null || b === null ? a === b :
+  a.business_status === b.business_status && a.business_reason === b.business_reason
+  && JSON.stringify(a.failure_categories) === JSON.stringify(b.failure_categories);
+export function validOverride(value) {
+  return value === null || value && typeof value === 'object' && !Array.isArray(value)
+    && Object.keys(value).sort().join(',') === 'business_reason,business_status,failure_categories'
+    && Object.hasOwn(labels, value.business_status) && typeof value.business_reason === 'string'
+    && !!value.business_reason.trim() && value.business_reason.length <= 6000
+    && !/[\u0000-\u0008\u000b-\u001f\u007f-\u009f]/.test(value.business_reason)
+    && Array.isArray(value.failure_categories) && value.failure_categories.length <= 20
+    && value.failure_categories.every(x => typeof x === 'string' && x.trim() && x.length <= 100 && !/[\u0000-\u001f\u007f-\u009f]/.test(x))
+    && new Set(value.failure_categories).size === value.failure_categories.length
+    && (['fail', 'pending_fix'].includes(value.business_status) || !value.failure_categories.length);
+}
+const validSourceEvent = event => /^review-[a-f0-9]{24}$/.test(event.source_report_id || '')
+  && integer(event.source_revision) && event.source_revision > 0 && validOverride(event.source_before)
+  && !same(event.source_before, event.after);
+export function validateSnapshot(value, base, userId) {
+  if (!value || value.schema !== 'ai_assistant.cloud_review.v1' || !integer(value.revision)
+    || !['report_id', 'run_id', 'environment', 'source_digest'].every(key => value.identity?.[key] === base.identity[key])
+    || value.current_actor?.id !== userId || !['viewer', 'reviewer'].includes(value.current_actor.role)
+    || typeof value.current_actor.name !== 'string' || !Array.isArray(value.cases) || !Array.isArray(value.history)) throw Error('云端报告或账号身份不匹配，未应用更改。');
+  const ids = new Set(base.rows.map(row => row.case_id));
+  const seen = new Set(), replay = new Map();
+  for (const row of value.cases) {
+    if (!ids.has(row.case_id) || seen.has(row.case_id) || !integer(row.version) || row.version > value.revision || !validOverride(row.override)) throw Error('云端用例集合或复核结果无效。');
+    seen.add(row.case_id);
+  }
+  if (seen.size !== ids.size || value.history.length !== value.revision) throw Error('云端用例或审计记录不完整。');
+  for (const [index, event] of value.history.entries()) {
+    const old = replay.get(event.case_id) || { override: null, version: 0 };
+    if (event.revision !== index + 1 || !ids.has(event.case_id) || !validOverride(event.before) || !validOverride(event.after)
+      || !same(event.before, old.override) || same(event.before, event.after) && !validSourceEvent(event) || typeof event.actor !== 'string'
+      || typeof event.actor_name !== 'string' || !Number.isFinite(Date.parse(event.at))) throw Error('云端审计不连续，未应用更改。');
+    replay.set(event.case_id, { override: event.after, version: old.version + 1, updated_by: event.actor, updated_at: event.at });
+  }
+  for (const row of value.cases) {
+    const expected = replay.get(row.case_id) || { override: null, version: 0, updated_by: null, updated_at: null };
+    if (!same(row.override, expected.override) || row.version !== expected.version || row.updated_by !== expected.updated_by || row.updated_at !== expected.updated_at) throw Error('复核结果与审计记录不一致。');
+  }
+  return value;
+}
+// Display-only wording is tied to this exact execution, never to the case ID alone.
+export function plainLanguageFor(item, entry) {
+  if (!entry || typeof entry.source_reason !== 'string'
+    || entry.source_reason !== item.statusDetails?.message
+    || entry.source_original_status !== item.status
+    || entry.source_executed_at_ms !== (item.stop || null)
+    || typeof entry.text !== 'string' || !entry.text.trim()) return undefined;
+  return { source_reason: entry.source_reason, text: entry.text };
+}
+export function hasPlainLanguage(row) {
+  return row?.plain_language?.source_reason === String(row?.reason || '')
+    && (!row.plain_language.source_status || row.plain_language.source_status === row.status)
+    && typeof row?.plain_language?.text === 'string' && !!row.plain_language.text.trim();
+}
+export function automaticReason(row) {
+  const review = row.review_reuse;
+  const manual = row.override || row.inherited_override || row.reviewed
+    || review && !review.source_reset && !review.source_workflow_released && !review.source_deferral_released
+      && (review.mode === 'live_source' || review.mode === 'saved_remote_manual_priority' || review.actor || review.actor_name);
+  return !manual && hasPlainLanguage(row) ? row.plain_language.text : row.reason;
+}
+export function displayedReason(row) {
+  return row.reviewed ? row.current_reason : automaticReason(row);
+}
+export function currentRows(base, snapshot) {
+  const overrides = new Map((snapshot?.cases || []).map(row => [row.case_id, row]));
+  return base.rows.map(row => {
+    const saved = overrides.get(row.case_id);
+    return { ...row, current_status: saved?.override?.business_status || row.status,
+      current_reason: saved?.override ? saved.override.business_reason : automaticReason(row), saved, reviewed: !!saved?.override };
+  });
+}
+export function summarize(rows) {
+  return rows.reduce((counts, row) => { counts[row.current_status] = (counts[row.current_status] || 0) + 1; return counts; }, {});
+}
+
+const statusLabels={fail:'失败',broken:'执行异常',pending_fix:'待修复',pass:'通过',blocked:'阻塞',not_executed:'待执行',unverified:'未验证',paused:'暂停',skip:'待复核',pending_qa:'待 QA 复核',deferred:'延期',timeout:'超时',local_fixture_pass:'本地回放',skipped:'跳过',unknown:'未知'};
+  const statusKey=r=>{
+    const value=r.current_status||r.status;
+    if(r.reviewed||r.override)return value;
+    if(['pending_fix','pending_qa','deferred'].includes(value))return value;
+    if(r.execution_control?.state==='paused')return 'paused';
+    if(r.report_pending_platform||r.execution_state==='not_executed'||r.kind==='not_executed')return 'not_executed';
+    if(r.kind==='local_fixture_pass')return 'local_fixture_pass';
+    if(r.kind==='timeout')return 'timeout';
+    if(r.original_status==='broken')return 'broken';
+    if(value==='pass'||value==='fail')return value;
+    const raw={'通过':'pass','失败':'fail','阻塞':'blocked','待执行':'not_executed','未执行':'not_executed','未验证':'unverified','暂停':'paused','延期':'deferred','跳过':'skipped'}[r.raw_status];
+    return raw||r.raw_status|| (r.original_status==='unknown'?'unknown':value==='skip'&&r.original_status==='skipped'?'skipped':value||'unknown');
+  };
+  const statusLabel=key=>Object.hasOwn(statusLabels,key)?statusLabels[key]:String(key);
+  const statusCounts=rows=>{const c=Object.create(null);for(const row of rows){const k=statusKey(row);c[k]=(c[k]||0)+1;}return c;};
+  const statusEntries=rows=>{const c=statusCounts(rows);return [...new Set([...Object.keys(statusLabels),...Object.keys(c)])].filter(k=>c[k]).map(k=>[k,statusLabel(k),c[k]]);};
+export const status=row=>{
+ const value=row.current_status||row.status;
+ return value==='skip'&&['not_executed','local_fixture_pass','deferred','paused','timeout'].includes(row.kind)?row.kind:value;
+};
+export const eligible=row=>['pass','fail','pending_fix','broken'].includes(status(row))&&!['not_executed','local_fixture_pass','deferred','paused','timeout'].includes(row.kind);
+
+const reportSiteBase=new URL('../../',import.meta.url).pathname;
+const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+  '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
+}[char]));
+
+export function installBusinessOverview({environment, sections, modelReports, currentRows, summarize, api}) {
+  const grid = document.getElementById('business-grid');
+  const caption = document.getElementById('business-caption');
+  const total = document.getElementById('business-total');
+  const shortcuts = document.createElement('nav');
+  shortcuts.className = 'business-shortcuts';
+  shortcuts.setAttribute('aria-label','报告入口');
+  shortcuts.innerHTML = '<a>评测指标</a><a>测试报告</a>';
+  document.querySelector('.portal-top-caption')?.after(shortcuts);
+  const [metricsLink,casesLink]=shortcuts.children;
+  let rendered = '';
+
+  function reportLink(section, profiles) {
+    if (!profiles.length) return '';
+    const url = new URL(`${reportSiteBase}requirements/${environment}/agent/`, location.origin);
+    url.searchParams.set('models', profiles.map(profile => profile.id).join(','));
+    url.searchParams.set('section', section.id);
+    if (profiles.length === 1) url.searchParams.set('view', 'cases');
+    url.hash = 'charts';
+    return url.pathname + url.search + url.hash;
+  }
+
+  function uiLink(panel, rows, profiles) {
+    if (!rows.length) return '';
+    const url = new URL(`${reportSiteBase}requirements/${environment}/${panel}/`, location.origin);
+    url.searchParams.set('cases', rows.map(row => row.case_id).join(','));
+    if (profiles.length) url.searchParams.set('models', profiles.map(profile => profile.id).join(','));
+    return `<a href="${escapeHtml(url.pathname + url.search)}">${panel === 'mac' ? 'Mac' : 'iOS'} UI（${rows.length}）</a>`;
+  }
+
+  function statistics(rows) {
+    const summary = summarize(rows);
+    const rate = summary.rate === null ? '—' : `${(summary.rate * 100).toFixed(1)}%`;
+    const state = !rows.length ? ['empty', '暂无用例'] : summary.failed ? ['fail', '存在失败'] :
+      summary.excluded ? ['pending', '存在待处理用例'] : ['pass', '通过'];
+    const counts = api.statusEntries(rows).map(([key, label, count]) =>
+      `<span><i class="dot ${escapeHtml(key)}"></i>${escapeHtml(label)}<b>${count}</b></span>`).join('');
+    return {summary, rate, state, counts};
+  }
+
+  function renderCard(section, profiles, modelRows, uiRows) {
+    const modelData = profiles.map(profile => {
+      const rows = modelRows.get(profile.id).filter(row => sections.models?.[profile.id]?.[row.case_id] === section.id);
+      return {profile, rows, ...statistics(rows)};
+    });
+    const ui = Object.fromEntries(['mac','ios'].map(panel => [panel, uiRows.filter(row =>
+      row.panel === panel && sections.ui?.[panel]?.[row.case_id] === section.id)]));
+    const href = reportLink(section, profiles);
+    const name = escapeHtml(section.name);
+    const title = href ? `<a class="business-card-title" href="${escapeHtml(href)}">${name}</a>` : `<span class="business-card-title">${name}</span>`;
+    const one = modelData.length === 1 ? modelData[0] : null;
+    const ring = one ? `<span class="ring ${one.summary.rate === null ? 'ring-empty' : ''}" style="--ring:${one.summary.rate === null ? '#e7edf2' : `conic-gradient(#32c85c 0 ${one.summary.rate * 100}%,#ff4b55 ${one.summary.rate * 100}% 100%)`}"><b>${one.rate}</b></span>` : '';
+    const state = one ? `<span class="state ${one.state[0]}">${one.state[1]}</span>` : '';
+    const values = one ? `<div class="card-metrics"><span><i class="dot"></i>总计<b>${one.rows.length}</b></span>${one.counts}</div>` :
+      `<div class="business-model-comparison">${modelData.map(item => `<div data-business-model="${escapeHtml(item.profile.id)}"><strong>${escapeHtml(item.profile.label)}</strong><span>通过率 ${item.rate}</span><small>总计 ${item.rows.length} · 通过 ${item.summary.passed} · 失败 ${item.summary.failed}</small></div>`).join('') || '<span>所选模型暂无报告</span>'}</div>`;
+    const action = href ? `<a href="${escapeHtml(href)}">${profiles.length > 1 ? '查看模块对比' : '查看模块报告'} ↗</a>` : '';
+    const uiCount = ui.mac.length + ui.ios.length;
+    return `<article class="module-card business-module-card" data-business-section="${escapeHtml(section.id)}"><div class="card-copy"><span class="card-eyebrow">${environment.toUpperCase()}</span><strong>${title}</strong><span class="description">${escapeHtml(section.description)}</span>${state}</div>${ring}${values}<div class="business-actions">${uiCount ? `<span>UI 用例 ${uiCount} 条</span>` : ''}${uiLink('mac',ui.mac,profiles)}${uiLink('ios',ui.ios,profiles)}${action}</div></article>`;
+  }
+
+  const beginNavigation = event => {
+    const link = event.target.closest('a');
+    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    document.documentElement.dataset.agentLeaving = 'true';
+    document.documentElement.dataset.agentStartup = 'pending';
+  };
+  grid.addEventListener('click',beginNavigation);
+  document.querySelector('.portal-brand')?.addEventListener('click',beginNavigation);
+
+  return {
+    mount() {
+      const profiles = modelReports?.profiles || [];
+      const brand = document.querySelector('.portal-brand');
+      const brandUrl = new URL(`${reportSiteBase}requirements/${environment}/agent/`,location.origin);
+      if (profiles.length) brandUrl.searchParams.set('models',profiles.map(profile => profile.id).join(','));
+      brandUrl.hash='charts';
+      if (brand && brand.href !== brandUrl.href) brand.href=brandUrl.href;
+      if(metricsLink.href!==brandUrl.href)metricsLink.href=brandUrl.href;
+      casesLink.hidden=profiles.length!==1;
+      brandUrl.searchParams.set('view','cases');
+      if(casesLink.href!==brandUrl.href)casesLink.href=brandUrl.href;
+      const modelRows = new Map(profiles.map(profile => [profile.id, modelReports.allRows(profile.id)]));
+      const uiRows = currentRows().filter(row => ['mac','ios'].includes(row.panel));
+      const signature = JSON.stringify([profiles.map(profile => profile.id),
+        [...modelRows.values()].map(rows => rows.map(row => [row.case_id,row.current_status || row.status])),
+        uiRows.map(row => [row.panel,row.case_id,row.current_status || row.status])]);
+      if (signature !== rendered) {
+        rendered = signature;
+        caption.textContent = profiles.length === 1 ? `${environment.toUpperCase()} · ${profiles[0].label}` :
+          profiles.length > 1 ? `${environment.toUpperCase()} · 已选 ${profiles.length} 个模型，分别展示结果` : `${environment.toUpperCase()} · 所选模型暂无报告`;
+        total.textContent = `${sections.sections.length} 个业务模块`;
+        grid.innerHTML = sections.sections.map(section => renderCard(section,profiles,modelRows,uiRows)).join('');
+      }
+      if (!document.documentElement.dataset.agentLeaving && ['pending','failed'].includes(document.documentElement.dataset.agentStartup)) {
+        document.documentElement.dataset.agentStartup = 'ready';
+      }
+    }
+  };
+}
+
+// Bundled into the product overview by product_startup.py.
+const {profiles,default_model,sections,sources,config}=JSON.parse(document.querySelector('#product-home-data').textContent);
+function applyStatus(row,at,value){
+ if(!row.carried_forward_execution&&row.kind!=='not_executed'&&
+    ['pass','fail','pending','pending_qa','timeout'].includes(row.status)&&
+    Date.parse(row.execution_started_at||row.executed_at)>Date.parse(at))return;
+ row.current_status=value||row.originalStatus||row.status;
+ row.reviewed=!!value;
+}
+for(const profile of profiles)for(const row of profile.rows){
+ if(row.savedAt)applyStatus(row,row.savedAt,row.savedStatus);
+}
+const header=document.querySelector('.portal-topbar');
+const picker=document.createElement('details');
+picker.id='agent-model-selector';
+picker.innerHTML='<summary aria-label="选择评测模型（可多选）"><span></span></summary><div class="eg-model-options" role="group" aria-label="评测模型"></div>';
+header.append(picker);
+const options=picker.querySelector('div');
+for(const p of profiles){
+ const label=document.createElement('label');
+ label.innerHTML='<input type="checkbox"><span><b></b><small></small></span>';
+ label.querySelector('input').value=p.id;
+ label.querySelector('b').textContent=p.label;
+ label.querySelector('small').textContent=p.latest_version||'版本未采集';
+ options.append(label);
+}
+const tools=document.createElement('nav');
+tools.className='requirement-tools';
+tools.innerHTML='<span class="requirement-environment">TEST</span><small role="status">已保存的报告快照</small><button type="button">登录复核</button>';
+header.append(tools);
+const login=tools.querySelector('button'),notice=tools.querySelector('small');
+let selected=[];
+const modelReports={
+ get profiles(){return selected;},
+ allRows(id){return profiles.find(p=>p.id===id).rows;}
+};
+function moduleSummary(rows){
+ const valid=rows.filter(eligible),passed=valid.filter(r=>status(r)==='pass').length;
+ return {passed,failed:valid.length-passed,excluded:rows.length-valid.length,rate:valid.length?passed/valid.length:null};
+}
+const overview=installBusinessOverview({environment:'test',sections,modelReports,currentRows:()=>[],summarize:moduleSummary,api:{statusEntries}});
+function render(){
+ const ids=(new URL(location.href).searchParams.get('models')||default_model).split(',');
+ selected=ids.map(id=>profiles.find(p=>p.id===id));
+ if(selected.some(p=>!p))selected=[];
+ picker.querySelector('summary span').textContent=selected.length===1?'评测模型：'+selected[0].label:
+   selected.length?'评测模型：已选 '+selected.length+' 项':'该模型暂无评测报告';
+ for(const input of picker.querySelectorAll('input'))input.checked=selected.some(p=>p.id===input.value);
+ overview.mount();
+}
+picker.onchange=()=>{
+ const next=[...picker.querySelectorAll('input:checked')].map(n=>n.value);
+ if(next.length){
+  const url=new URL(location.href);
+  url.searchParams.set('models',next.join(','));
+  history.replaceState(history.state,'',url);
+ }
+ render();
+};
+document.addEventListener('pointerdown',e=>{if(!picker.contains(e.target))picker.open=false;});
+picker.onkeydown=e=>{if(e.key==='Escape')picker.open=false;};
+window.addEventListener('popstate',render);
+window.addEventListener('pageshow',()=>{delete document.documentElement.dataset.agentLeaving;render();});
+render();
+
+const auth=new window.AIReviewSession(config,{onInvalidated(){notice.textContent='登录已结束，保留已同步结果';}});
+const host=new window.AgentReviewControls.DialogHost({onAuth:sync,onSaved:sync});
+login.onclick=()=>{
+ const source=sources.find(s=>s.assets_url);
+ host.open({url:source.assets_url,reportId:source.identity.report_id,digest:source.identity.source_digest,
+            caseId:'',status:'',mode:'login',loginFirst:false});
+};
+let syncing=false;
+const snapshots=new Map();
+async function sync(){
+ if(syncing||document.hidden)return;
+ syncing=true;
+ try{
+  if(!auth.authenticated&&!await auth.restore())return;
+  for(const source of sources){
+   const identity=source.identity;
+   const response=await auth.request('/rest/v1/rpc/ai_review_snapshot',{p_report_id:identity.report_id,p_source_digest:identity.source_digest});
+   const checked=validateSnapshot(response,{identity,rows:source.case_ids.map(case_id=>({case_id}))},auth.userId);
+   if((snapshots.get(source.id)?.revision??-1)>=checked.revision)continue;
+   snapshots.set(source.id,checked);
+   const saved=new Map(checked.cases.filter(v=>v.version).map(v=>[v.case_id,v]));
+   for(const profile of profiles)for(const row of profile.rows){
+    const update=saved.get(row.case_id);
+    if(!update||row.source.id!==source.id||Date.parse(row.savedAt)>Date.parse(update.updated_at))continue;
+    applyStatus(row,update.updated_at,update.override?.business_status);
+   }
+  }
+  notice.textContent='已同步人工复核';
+ }catch{notice.textContent='同步未完成，保留已确认结果';}
+ finally{syncing=false;login.textContent=auth.authenticated?'复核账号':'登录复核';overview.mount();}
+}
+window.addEventListener('focus',sync);
+document.addEventListener('visibilitychange',sync);
+setInterval(sync,5000);
+sync();
+</script><!--end-product-home--></body></html>
