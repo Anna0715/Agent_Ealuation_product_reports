@@ -2,16 +2,31 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const drillURL=new URL('./evaluation-metrics.mjs',import.meta.url);
 drillURL.search=new URL(import.meta.url).search;
 const {drilldown,readabilityScore,productRetrieval}=await import(drillURL);
+function retrievalProof(data){
+ const proof=data?.breakdown;
+ if(!proof||data.state!=='observed'||!data.actual)return '';
+ const extra=data.actual-data.correct, missed=data.expected-data.correct;
+ const lines=proof.steps.map(s=>'<tr><td>'+esc(toolLabels.get(s.tool)||s.kind)+
+  '<small>'+esc(s.kind)+(s.which?' · '+esc(s.which):'')+'</small></td><td>'+s.count+'</td><td>'+s.added+'</td><td>'+s.correct+'</td></tr>').join('');
+ const messages=proof.messages?.length?'<ol>'+proof.messages.map(m=>'<li><b class="'+(m.hit?'pr-hit':'')+'">'+
+  (m.hit?'命中':'上下文')+'</b> '+esc(m.author)+' · '+esc(m.time)+'<div>'+esc(m.text)+'</div></li>').join('')+'</ol>':'';
+ const range=proof.range_count?'<p>其中 '+proof.range_count+' 条来自其他会话的完整查询范围，已扣除重复消息。该部分只保留范围数量。</p>':'';
+ return '<details class="pr-proof"><summary>检索明细 · 命中 '+data.correct+' 条 · 额外 '+extra+' 条'+
+  (missed?' · 漏召回 '+missed+' 条':'')+'</summary><p>按本次检索的业务记录去重。重复读取只计一次，期望结果列出的是判定依据。</p>'+
+  '<table><thead><tr><th>检索步骤</th><th>返回</th><th>新增</th><th>新增命中</th></tr></thead><tbody>'+lines+
+  '</tbody><tfoot><tr><td>去重合计</td><td></td><td>'+data.actual+'</td><td>'+data.correct+'</td></tr></tfoot></table>'+range+messages+'</details>';
+}
 function retrievalDetail(row){
  if(!row.product_retrieval&&!row.evaluation_metrics?.product_retrieval)return '';
  const data=productRetrieval(row)??(row.kind==='unsupported'?row.product_retrieval:null);
- const absent=data?.state==='not_applicable'?'不适用':'未采集';
- const ratio=n=>n===0?'不适用':data?.state==='observed'?data.correct+'/'+n:absent;
+ const unneeded=data?.state==='not_applicable'||data?.expected===0;
+ const absent=row.kind==='unsupported'?'未执行':unneeded?'无需找回':'未采集';
+ const ratio=n=>unneeded||data?.state!=='observed'?absent:n===0?'未召回':data.correct+'/'+n;
  const fields=[['应召回量',data?.expected],['实际召回量',data?.actual],['召回正确量',data?.correct],
   ['精准率',ratio(data?.actual)],['召回率',ratio(data?.expected)]];
  return '<section class="rb-meta-block pr-retrieval"><h3>业务数据召回</h3><dl>'+
   fields.map(([name,v])=>'<div><dt>'+name+'</dt><dd>'+esc(String(v??absent))+'</dd></div>').join('')+
-  '</dl><p>'+esc(data?.reason||'本次执行缺少可核对的检索记录。')+'</p></section>';
+  '</dl><p>'+esc(data?.reason||'本次执行缺少可核对的检索记录。')+'</p>'+retrievalProof(data)+'</section>';
 }
 const toolLabels=new Map(Object.entries({
  ask_context:'查询上下文',search_context:'搜索上下文',conversation_message_vector_search:'按语义搜索聊天消息',
@@ -409,7 +424,7 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
   if(drill){
    const d=drilldown(rows,drill)||{label:'指标已失效',all:[]};
    const negative=['task_unauthorized','task_hallucination','recall_incomplete'].includes(drill);
-   const options=d.mean?{no:drill==='product_precision'?'有多召回':'有漏召回',yes:drill==='product_precision'?'无多召回':'无漏召回',sample:'计入均值',missing:'待补证',excluded:'不适用',all:'全部适用'}:
+   const options=d.mean?{no:drill==='product_precision'?'有多召回':'有漏召回',yes:drill==='product_precision'?'无多召回':'无漏召回',sample:'计入均值',missing:'待补证',unneeded:'无需找回',...(drill==='product_precision'?{empty:'未召回'}:{}),all:'全部适用'}:
     {yes:d.detail||!d.no?'已采集样本':negative?'发生异常':'计入分子',no:negative?'未发生异常':'未达标',missing:'待补证',all:'全部适用'};
    const requested=params.get('part');
    const hasVerdicts=Array.isArray(d.no)&&(d.yes.length+d.no.length>0);

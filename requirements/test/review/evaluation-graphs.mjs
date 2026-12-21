@@ -280,7 +280,9 @@ export function coreMetrics(summary){
   if(m.caseMean){
    val=ratio?(100*rate).toFixed(2):'—';
    badge=m.unavailable?chip('待补证 '+m.unavailable,'warn'):'';
-   foot='均值 · '+m.covered+' 例'+(m.excluded?' · 不适用 '+m.excluded:'');
+   foot='<span>均值 · '+m.covered+' 例</span>'+
+    (m.unneeded?'<span>无需找回 '+m.unneeded+'</span>':'')+
+    (m.empty?'<span>未召回 '+m.empty+'</span>':'');
   }
   if(m.completionUnknown>0)badge+=chip('完成状态待确认 '+m.completionUnknown,'warn');
   const tag=star?chip(partial?'部分采集':!ratio?'数据不足':color==='good'?'达标':'不达标',color):lower.includes(id)?'<span class="pm-down" title="越低越好">↓</span>':'';

@@ -68,10 +68,15 @@ export function retrievalCounts(row,binding){
 function addRetrievalMetrics(entries,metrics,scopes){
  const samples=entries.map(({row,binding})=>({id:row.case_id,data:retrievalCounts(row,binding)}));
  for(const [id,field] of [['product_precision','actual'],['product_recall','expected']]){
-  const scope={all:[],yes:[],no:[],missing:[],excluded:[],sample:[],mean:true};
+  const scope={all:[],yes:[],no:[],missing:[],excluded:[],unneeded:[],empty:[],sample:[],mean:true};
   let total=0;
   for(const {id:cid,data} of samples){
-   if(data?.state==='not_applicable'||data?.[field]===0){scope.excluded.push(cid);continue;}
+   if(data?.state==='not_applicable'||data?.expected===0){
+    scope.unneeded.push(cid);scope.excluded.push(cid);continue;
+   }
+   if(field==='actual'&&data?.state==='observed'&&data.actual===0){
+    scope.empty.push(cid);scope.excluded.push(cid);continue;
+   }
    scope.all.push(cid);
    if(data?.state!=='observed'){scope.missing.push(cid);continue;}
    total+=data.correct/data[field];
@@ -80,7 +85,8 @@ function addRetrievalMetrics(entries,metrics,scopes){
   }
   const covered=scope.sample.length,unavailable=scope.missing.length,mean=covered?total/covered:null;
   metrics.push({id,...CORE_DEFINITIONS[id],caseMean:true,denominator:scope.all.length,covered,unavailable,
-   excluded:scope.excluded.length,rate:unavailable?null:mean,sampleRate:mean});
+   excluded:scope.excluded.length,unneeded:scope.unneeded.length,empty:scope.empty.length,
+   rate:unavailable?null:mean,sampleRate:mean});
   scopes.set(id,scope);
  }
 }
