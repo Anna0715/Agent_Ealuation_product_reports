@@ -7,6 +7,12 @@ export function installBusinessOverview({environment, sections, modelReports, cu
   const grid = document.getElementById('business-grid');
   const caption = document.getElementById('business-caption');
   const total = document.getElementById('business-total');
+  const shortcuts = document.createElement('nav');
+  shortcuts.className = 'business-shortcuts';
+  shortcuts.setAttribute('aria-label','报告入口');
+  shortcuts.innerHTML = '<a>评测指标</a><a>测试报告</a>';
+  document.querySelector('.portal-top-caption')?.after(shortcuts);
+  const [metricsLink,casesLink]=shortcuts.children;
   let rendered = '';
 
   function reportLink(section, profiles) {
@@ -74,6 +80,10 @@ export function installBusinessOverview({environment, sections, modelReports, cu
       if (profiles.length) brandUrl.searchParams.set('models',profiles.map(profile => profile.id).join(','));
       brandUrl.hash='charts';
       if (brand && brand.href !== brandUrl.href) brand.href=brandUrl.href;
+      if(metricsLink.href!==brandUrl.href)metricsLink.href=brandUrl.href;
+      casesLink.hidden=profiles.length!==1;
+      brandUrl.searchParams.set('view','cases');
+      if(casesLink.href!==brandUrl.href)casesLink.href=brandUrl.href;
       const modelRows = new Map(profiles.map(profile => [profile.id, modelReports.allRows(profile.id)]));
       const uiRows = currentRows().filter(row => ['mac','ios'].includes(row.panel));
       const signature = JSON.stringify([profiles.map(profile => profile.id),

@@ -5,6 +5,25 @@ const env=document.body.dataset.reportEnvironment||'test',panel=document.body.da
 const businessOverview=document.body.hasAttribute('data-business-overview');
 const withModels=panel==='agent'||businessOverview;
 const optionalData=name=>fetch(asset(name),{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+async function productData(){
+ const file=document.querySelector('meta[name="product-startup"]')?.content;
+ if(!productReport||!withModels||!file||document.body.dataset.reportVersion==='previous'||!window.DecompressionStream)return null;
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
+ try{
+  const response=await fetch(asset('./'+file),{signal:controller.signal});
+  if(!response.ok)throw Error('startup');
+  const payload=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json();
+  const byId=new Map(payload.models.profiles.flatMap(p=>p.rows.map(r=>[r.case_id,r])));
+  payload.index.rows=payload.index.rows.map(({case_id,delta,omit})=>{
+   const row={...byId.get(case_id),...delta};
+   for(const k of omit)delete row[k];
+   if(row.case_id!==case_id)throw Error('case mismatch');
+   return row;
+  });
+  return payload;
+ }catch{return null;}finally{clearTimeout(timer);}
+}
+const startup=productData();
 const [{validateSnapshot,automaticReason},
        {installProjection},
        {installStatusControls},
@@ -26,10 +45,17 @@ const [{validateSnapshot,automaticReason},
  import(asset('./model-selector.mjs')),
  import(asset('./business-overview.mjs')),
  import(asset('./report-heading.mjs')),
- Promise.all((panel?[panel]:['agent','mac','ios']).map(async name=>{let r=await fetch(asset('./'+(name==='agent'?'agent-index':name)+'.json'),{cache:'no-cache'});if(!r.ok&&name==='agent')r=await fetch(asset('./agent.json'),{cache:'no-cache'});if(!r.ok)throw Error('需求报告暂时不可用');return r.json();})),
- withModels?optionalData('./model-reports.json'):null,
- withModels?optionalData('./business-sections.json'):null,
- panel==='agent'?optionalData('./evaluation-evidence.json'):null,
+ Promise.all((panel?[panel]:['agent','mac','ios']).map(async name=>{
+  const bundled=await startup;
+  if(bundled)return name==='agent'?bundled.index:bundled[name];
+  for(const file of name==='agent'?['agent-index','agent']:[name]){
+   try{const r=await fetch(asset('./'+file+'.json'),{cache:'no-cache'});if(r.ok)return await r.json();}catch{}
+  }
+  throw Error('报告数据暂时不可用');
+ })),
+ withModels?startup.then(v=>v?.models??optionalData('./model-reports.json')):null,
+ withModels?startup.then(v=>v?.sections??optionalData('./business-sections.json')):null,
+ panel==='agent'&&!productReport?optionalData('./evaluation-evidence.json'):null,
 ]);
 const base=data[0],allRows=data.flatMap(d=>d.rows),sources=[...new Map(data.flatMap(d=>d.sources).map(r=>[r.id,r])).values()];
 // A report may explicitly limit its current view to one executed batch. The
