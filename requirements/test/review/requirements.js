@@ -8,7 +8,7 @@ const optionalData=name=>fetch(asset(name),{cache:'no-cache'}).then(r=>r.ok?r.js
 async function productData(){
  const file=document.querySelector('meta[name="product-startup"]')?.content;
  if(!productReport||!withModels||!file||document.body.dataset.reportVersion==='previous'||!window.DecompressionStream)return null;
- const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),60000);
  try{
   const response=await fetch(asset('./'+file),{signal:controller.signal});
   if(!response.ok)throw Error('startup');
