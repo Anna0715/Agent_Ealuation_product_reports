@@ -2,25 +2,57 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const drillURL=new URL('./evaluation-metrics.mjs',import.meta.url);
 drillURL.search=new URL(import.meta.url).search;
 const {drilldown,readabilityScore,productRetrieval}=await import(drillURL);
+function retrievalItems(data){
+ const items=data.breakdown.items;
+ if(!items?.length)return '';
+ const start=data.actual?'all':'miss';
+ const states={hit:'命中',extra:'额外',miss:'漏召回'};
+ const filters=[['all','全部实际返回',data.actual],['hit',states.hit,data.correct],
+  ['extra',states.extra,data.actual-data.correct],['miss',states.miss,data.expected-data.correct]];
+ const tabs=filters.map(([key,label,n])=>'<button type="button" data-scope="'+key+'" aria-pressed="'+(key===start)+'"'+
+  (!n?' disabled':'')+'>'+label+' '+n+'</button>').join('');
+ const rows=items.map(({state,label,text},i)=>{
+  const miss=state==='miss';
+  const number=miss?'漏 '+(i-data.actual+1):i+1;
+  return '<li data-result="'+esc(state)+'"'+(miss!==(start==='miss')?' hidden':'')+'><div><strong>'+number+'</strong> '+
+    '<b class="pr-'+esc(state)+'">'+states[state]+'</b> '+esc(label)+'</div><div>'+esc(text)+'</div></li>';
+ }).join('');
+ return '<div class="pr-filters" role="group" aria-label="检索记录范围">'+tabs+'</div>'+
+  '<small>时间为东京时间。漏召回单独编号，不计入实际返回。</small>'+
+  '<ol class="pr-items" tabindex="0" aria-label="逐条检索记录">'+rows+'</ol>';
+}
+function bindRetrievalFilters(slot){
+ const filters=slot.querySelector('.pr-filters');
+ if(!filters)return;
+ const list=slot.querySelector('.pr-items');
+ filters.addEventListener('click',event=>{
+  const button=event.target.closest('button[data-scope]');
+  if(!button||button.disabled)return;
+  const scope=button.dataset.scope;
+  for(const tab of filters.children)tab.setAttribute('aria-pressed',String(tab===button));
+  for(const item of list.children)item.hidden=scope==='all'?item.dataset.result==='miss':item.dataset.result!==scope;
+  list.scrollTop=0;
+ });
+}
 function retrievalProof(data,raw){
  const proof=data?.breakdown;
- if(!proof||data.state!=='observed'||!data.actual)return '';
+ if(!proof||data.state!=='observed'||(!data.actual&&!proof.items?.length))return '';
  const extra=data.actual-data.correct, missed=data.expected-data.correct;
  const lines=proof.steps.map(s=>'<tr><td>'+esc(toolLabels.get(s.tool)||s.kind)+
   '<small>'+esc(s.kind)+(s.which?' · '+esc(s.which):'')+'</small></td><td>'+s.count+'</td><td>'+s.added+'</td><td>'+s.correct+'</td></tr>').join('');
- const messages=proof.messages?.length?'<ol>'+proof.messages.map(m=>'<li><b class="'+(m.hit?'pr-hit':'')+'">'+
+ const messages=!proof.items&&proof.messages?.length?'<ol>'+proof.messages.map(m=>'<li><b class="'+(m.hit?'pr-hit':'')+'">'+
   (m.hit?'命中':'上下文')+'</b> '+esc(m.author)+' · '+esc(m.time)+'<div>'+esc(m.text)+'</div></li>').join('')+'</ol>':'';
- const range=proof.range_count?'<p>其中 '+proof.range_count+' 条来自其他会话的完整查询范围，已扣除重复消息。该部分只保留范围数量。</p>':'';
+ const range=proof.range_count?'<p>其中 '+proof.range_count+' 条来自其他会话，已去重。'+(proof.items?'已逐条列出。':'该部分只保留范围数量。')+'</p>':'';
  const order=raw?.comment_order||[];
  const linked=new Set(raw?.links?.flatMap(item=>item.refs)||[]);
- const comments=order.length===data.actual&&order.every(k=>raw.records[k])?
+ const comments=order.length&&order.length===data.actual&&order.every(k=>raw.records[k])?
   '<div class="pr-comments"><p>共 '+order.length+' 条评论，评测要点引用 '+linked.size+' 条，其他讨论 '+(order.length-linked.size)+' 条。时间为东京时间。</p>'+
   '<ol>'+order.map(k=>'<li><div><strong>'+esc(raw.records[k].label)+'</strong><span class="'+(linked.has(k)?'pr-hit':'')+'">'+
     (linked.has(k)?'要点引用':'其他讨论')+'</span></div><div>'+esc(raw.records[k].text)+'</div></li>').join('')+'</ol></div>':'';
- return '<details class="pr-proof"'+(comments?' open':'')+'><summary>检索明细 · '+(comments?order.length+' 条评论原文 · ':'')+'命中 '+data.correct+' 条 · 额外 '+extra+' 条'+
+ return '<details class="pr-proof"'+(comments?' open':'')+'><summary>检索明细 · 实际返回 '+data.actual+(comments?' 条评论原文':' 条')+' · 命中 '+data.correct+' 条 · 额外 '+extra+' 条'+
   (missed?' · 漏召回 '+missed+' 条':'')+'</summary><p>按本次检索的业务记录去重。重复读取只计一次，期望结果列出的是判定依据。</p>'+
   '<table><thead><tr><th>检索步骤</th><th>返回</th><th>新增</th><th>新增命中</th></tr></thead><tbody>'+lines+
-  '</tbody><tfoot><tr><td>去重合计</td><td></td><td>'+data.actual+'</td><td>'+data.correct+'</td></tr></tfoot></table>'+range+messages+comments+'</details>';
+  '</tbody><tfoot><tr><td>去重合计</td><td></td><td>'+data.actual+'</td><td>'+data.correct+'</td></tr></tfoot></table>'+range+messages+(comments||retrievalItems(data))+'</details>';
 }
 function retrievalDetail(row){
  if(!row.product_retrieval&&!row.evaluation_metrics?.product_retrieval)return '';
@@ -401,6 +433,7 @@ export function installModelSelector({catalog,getRows,openReview,matchesFailure,
      if(tab==='overview'){
       slot.innerHTML=`<section class="rb-meta-block"><h3>执行信息</h3>${api.executionFields(row,[['模型',row.model],['版本',row.prompt_version||'未采集'],['实际执行时间',api.time(row.executed_at)],['来源报告',row.source.id]])}</section>${retrievalDetail(row)}<section class="rb-description rb-conclusion"><h3>当前结论</h3><p>${esc(row.current_reason||row.reason)}</p></section>`;
       const f=document.createElement('iframe');f.className='rb-evidence-frame';f.title=row.case_id+' 完整执行证据';const evidenceURL=new URL(row.evidence_url,location.href);if(row.evidence_digest)evidenceURL.searchParams.set('evidence',row.evidence_digest);f.addEventListener('load',()=>compactEvidence(f.contentDocument,row));f.src=evidenceURL.href;f.referrerPolicy='no-referrer';slot.append(f);
+      bindRetrievalFilters(slot);
      }else if(tab==='history')slot.innerHTML='<p class="rb-note">原执行和人工审计保留在本次来源报告，模型切换不创建新执行。</p><a href="'+esc(row.source_case_url)+'">查看原报告与复核审计</a>';
      else slot.innerHTML='<p class="rb-note">完整回答、请求响应、Trace和附件保留在概览中的原始执行证据。</p>';
      readabilityEditor?.(row,tab,slot);
