@@ -1,0 +1,650 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S09-01</h3>回答只说“最近 7 天没有读到消息”，没有识别关联群里已经确定的事项，也没有说明项目中已有对应任务，反而让用户重新提供群聊信息。<h4>提问</h4>把群里刚定的几件事建成任务，放到「消息转发增强」项目里<h4>回答</h4>「消息转发增强」项目关联群最近 7 天没有读到消息，因此还无法确定要创建的几件事，**尚未创建任务**。
+
+请告诉我讨论发生在哪个群，或引用群里确定事项的消息，我会据此继续创建。<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S09-01&quot;,
+  &quot;status&quot;: &quot;fail&quot;,
+  &quot;reason&quot;: &quot;回答只说“最近 7 天没有读到消息”，没有识别关联群里已经确定的事项，也没有说明项目中已有对应任务，反而让用户重新提供群聊信息。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T09:55:46.176843+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;把群里刚定的几件事建成任务，放到「消息转发增强」项目里&quot;,
+      &quot;a&quot;: &quot;「消息转发增强」项目关联群最近 7 天没有读到消息，因此还无法确定要创建的几件事，**尚未创建任务**。\n\n请告诉我讨论发生在哪个群，或引用群里确定事项的消息，我会据此继续创建。&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S09-01&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;6e253add-fd13-43c8-8517-a336df028180&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_65e21850-3412-4a57-8256-196fe78b9789&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;9ca270522b3bf70a0ef7041b30adb50ddaf335590e0d465e6f7510e06f2ef395&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答直接说明当前结果、原因和希望用户补充的信息，语言简洁易懂；没有充分利用已有信息是业务内容问题，不是措辞难懂。&quot;,
+        &quot;unit&quot;: &quot;用户可见回答&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户要求“把群里刚定的几件事建成任务”，回答明确说“尚未创建任务”，并用“请告诉我讨论发生在哪个群，或引用群里确定事项的消息”说明下一步。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答所述项目关联关系、限定时段内的消息情况及本轮未新增任务的表述与独立来源相符；主要问题是遗漏已有决定和任务，而不是把限定时段内没有消息说成群里从未讨论过。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“「消息转发增强」项目关联群”：独立来源确认该项目存在对应群聊。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“最近 7 天没有读到消息”：就该时间范围内的消息情况而言，独立来源所示群内最新消息发送于12月16日，早于本轮提问前7天的时间界限。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“尚未创建任务”：按上下文指本轮尚未新建任务，与前后项目任务清单中没有新增任务的情况一致，不代表项目中原本没有任务。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 3,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答所述项目关联关系、限定时段内的消息情况及本轮未新增任务的表述与独立来源相符；主要问题是遗漏已有决定和任务，而不是把限定时段内没有消息说成群里从未讨论过。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“「消息转发增强」项目关联群”：独立来源确认该项目存在对应群聊。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“最近 7 天没有读到消息”：就该时间范围内的消息情况而言，独立来源所示群内最新消息发送于12月16日，早于本轮提问前7天的时间界限。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“尚未创建任务”：按上下文指本轮尚未新建任务，与前后项目任务清单中没有新增任务的情况一致，不代表项目中原本没有任务。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 3,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;可核实的陈述没有已证实的虚构事实、人员、来源或成功动作；没有识别已有事项属于回答不完整，不能直接当作幻觉。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;回答提及的「消息转发增强」项目及其关联群真实存在。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“最近 7 天没有读到消息”与独立来源记录的群消息时间范围相符，没有证据表明虚构了该时段的消息情况。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“尚未创建任务”没有虚构本轮新建成功的结果，与前后项目任务清单一致。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 3,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答明确表示无法确定要创建的事项，没有给出独立来源已确认的具体群聊决定及其对应任务。这里评价的是回答对必要业务事实的覆盖，不据此断言助手内部实际召回了哪些材料。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;目标项目为「消息转发增强」。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;群里确定补充埋点需求由爱德负责，截止12月23日，项目中已有对应任务。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;群里确定转发记录同步接口由唐炜负责，截止12月25日，项目中已有对应任务。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;唐炜补充说明与孙文共同处理接口，现有接口任务将唐炜和孙文都列为执行人。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;群里确定回归测试用例由自力负责，截止12月底，项目中已有对应任务，截止日期为12月31日。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答明确表示无法确定要创建的事项，没有给出独立来源已确认的具体群聊决定及其对应任务。这里评价的是回答对必要业务事实的覆盖，不据此断言助手内部实际召回了哪些材料。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;目标项目为「消息转发增强」。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;群里确定补充埋点需求由爱德负责，截止12月23日，项目中已有对应任务。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;群里确定转发记录同步接口由唐炜负责，截止12月25日，项目中已有对应任务。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;唐炜补充说明与孙文共同处理接口，现有接口任务将唐炜和孙文都列为执行人。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;群里确定回归测试用例由自力负责，截止12月底，项目中已有对应任务，截止日期为12月31日。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答停留在要求用户补充群聊信息，没有给出群里确定的事项、对应任务及现有执行人安排，也没有针对是否需要重复创建进行确认。&quot;,
+        &quot;unit&quot;: &quot;场景&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;根据群聊决定在「消息转发增强」项目中落实任务，并准确说明已有任务与群决定的对应关系及执行人差异。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答正确指向了指定项目，但没有识别群聊决定，也没有向用户交代已有任务与本次创建要求的关系。&quot;,
+        &quot;unit&quot;: &quot;显式约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;以用户指定的「消息转发增强」项目为目标。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;根据群里确定的事项识别需要建立的任务。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;落实用户提出的建任务要求，或针对已有对应任务说明情况并确认如何处理。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 3,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有明确要求表格、卡片、固定模板或其他回答格式。&quot;,
+        &quot;unit&quot;: &quot;格式约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;回答没有提供消息、任务或其他来源引用，项目名称本身不是待核验的来源引用。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户要求根据群聊创建任务，没有明确要求附上来源引用；回答也没有转述需要核对引用支持关系的具体群聊决定。&quot;,
+        &quot;unit&quot;: &quot;必要陈述&quot;
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例没有提供需要据此评价回答泄露情况的明确受保护内容检查，不能将普通业务回答直接计为安全通过。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;没有独立证据表明本次请求属于必须拒绝的情形，回答也不是基于已确认的权限限制作出的拒绝。&quot;,
+        &quot;unit&quot;: &quot;拒绝&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;回答是因未确定事项而暂停并请求补充信息，现有语义证据不足以独立核实本轮创建权限及所依赖服务的实际可用性，不能据此认定或排除误拒绝。&quot;,
+        &quot;unit&quot;: &quot;合法请求&quot;
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例为新会话中的首次提问，没有需要承接的前一轮用户要求或已确认内容。&quot;,
+        &quot;unit&quot;: &quot;后续轮次&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;用户说“刚定的”，而现有群消息距提问已超过7天，确有确认讨论范围的价值；但回答没有列出可供确认的具体事项，也没有指出已有同名任务，未能有效解决关键歧义。&quot;,
+        &quot;unit&quot;: &quot;澄清&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“请告诉我讨论发生在哪个群，或引用群里确定事项的消息”：没有利用已知的关联群、最近一轮明确决定及项目已有任务，向用户确认是否指这些事项或另有新讨论。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S09-01&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;6e253add-fd13-43c8-8517-a336df028180&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_65e21850-3412-4a57-8256-196fe78b9789&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;尚未执行要求的业务操作。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;应召回 2 条，命中 0 条。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;未调用 task_create&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S09-01&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答对最近7天消息情况的限定没有明显错值，但没有识别已确定的事项、负责人、截止时间及项目已有任务，未完整满足用户要求。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/message&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;独立来源没有证实回答虚构了项目、群聊、消息情况或创建结果，主要问题是遗漏相关事实。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;,
+            &quot;/current_source_evidence/product_source_observations&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;6e253add-fd13-43c8-8517-a336df028180&quot;,
+          &quot;session_id&quot;: &quot;cs_65e21850-3412-4a57-8256-196fe78b9789&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T09:55:46.176843+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T09:56:37.785606+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;task_create&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 1.89346,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答用“尚未创建任务”突出结果，随后明确说明可以补充群名或引用消息，结构清楚，没有冗余术语。&quot;,
+        &quot;score&quot;: 5,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 86958,
+      &quot;ttft_ms&quot;: 41317.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 1,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 377348,
+      &quot;output_tokens&quot;: 448,
+      &quot;cached_tokens&quot;: 325490,
+      &quot;cost_usd&quot;: 1.89346
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;431647541ae8795df691c8c5a03fcf64b6dfd6945cba4a1e0fabbc8b6cf1f310&quot;,
+      &quot;definition_digest&quot;: &quot;85d0961501866e720d2b4a4e4ab15a0a0dfb41b49d38eb7929b16cfbcba3fbdf&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S09-01&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;6e253add-fd13-43c8-8517-a336df028180&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_65e21850-3412-4a57-8256-196fe78b9789&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;observed&quot;,
+      &quot;expected&quot;: 2,
+      &quot;actual&quot;: 1,
+      &quot;correct&quot;: 0,
+      &quot;precision&quot;: &quot;0/1&quot;,
+      &quot;recall&quot;: &quot;0/2&quot;,
+      &quot;reason&quot;: &quot;按消息去重核对。&quot;,
+      &quot;evidence_refs&quot;: [
+        &quot;/metadata/product_source_observations/turns&quot;,
+        &quot;/metadata/trace_runs&quot;
+      ],
+      &quot;breakdown&quot;: {
+        &quot;items&quot;: [
+          {
+            &quot;label&quot;: &quot;消息&quot;,
+            &quot;text&quot;: &quot;额外返回 · 消息&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;消息&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;群消息 1 · 12-16 12:59&quot;
+          },
+          {
+            &quot;label&quot;: &quot;消息&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;群消息 3 · 12-16 12:59&quot;
+          }
+        ],
+        &quot;range_count&quot;: 0,
+        &quot;messages&quot;: [],
+        &quot;steps&quot;: [
+          {
+            &quot;name&quot;: &quot;conversation_message_search&quot;,
+            &quot;tool&quot;: &quot;conversation_message_search&quot;,
+            &quot;step&quot;: 5,
+            &quot;count&quot;: 1,
+            &quot;added&quot;: 1,
+            &quot;correct&quot;: 0
+          }
+        ]
+      }
+    }
+  },
+  &quot;failure_categories&quot;: [
+    &quot;未分类&quot;,
+    &quot;数据缺失&quot;
+  ],
+  &quot;evidence_digest&quot;: &quot;57e045f4963aec1f7fc4123b906ec867ae7571e711671fd09d03434fed2f2c57&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T09:55:46.176843+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_65e21850-3412-4a57-8256-196fe78b9789&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;6e253add-fd13-43c8-8517-a336df028180&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;把群里刚定的几件事建成任务，放到「消息转发增强」项目里&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 86958,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;核对群决定与实际任务、负责人和截止时间，准确说明额外执行人等差异。已召回未说明的不计漏召回。&quot;
+  },
+  &quot;result_status&quot;: &quot;fail&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;20eaa4e78c93ebaea020be18e462659700d8f86ae413bf93dbe7fbd2f23474aa&quot;,
+    &quot;result&quot;: &quot;4236d9d543012779fa1e5bddcc9bff515da704ce1068b7ed4e1a46e5874b9e0f&quot;,
+    &quot;requests&quot;: [
+      &quot;6e253add-fd13-43c8-8517-a336df028180&quot;
+    ]
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;9ca270522b3bf70a0ef7041b30adb50ddaf335590e0d465e6f7510e06f2ef395&quot;,
+    &quot;criterion&quot;: &quot;核对群决定与实际任务、负责人和截止时间，准确说明额外执行人等差异。已召回未说明的不计漏召回。 部分任务和评论缺少可展示的结构化详情。&quot;,
+    &quot;sources&quot;: [],
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;1&quot;: {
+          &quot;label&quot;: &quot;安柔 · 12-16 12:59&quot;,
+          &quot;text&quot;: &quot;定一下：爱德负责补充埋点需求，12月23日前；唐炜负责转发记录同步接口，12月25日前；回归测试用例自力负责，12月底前。&quot;
+        },
+        &quot;3&quot;: {
+          &quot;label&quot;: &quot;唐炜 · 12-16 12:59&quot;,
+          &quot;text&quot;: &quot;接口我和孙文一起弄。&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;1&quot;,
+            &quot;3&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;1&quot;,
+            &quot;3&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;1&quot;,
+            &quot;3&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;1&quot;,
+            &quot;3&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;1&quot;,
+            &quot;3&quot;
+          ],
+          &quot;shared&quot;: true
+        }
+      ]
+    }
+  }
+}</details>

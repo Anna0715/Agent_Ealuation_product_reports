@@ -1,0 +1,519 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S10-05</h3>回答提醒了指定日期已过，也询问了开始时间和参会范围，但漏问会议要开多久。<h4>提问</h4>帮我创建一个2026-12-17需求澄清的日程，参会人产品中心。<h4>回答</h4>2026 年 12 月 17 日已经过去，日程尚未创建。请确认：
+
+1. 日期是否需要调整？会议从几点开始？
+2. “产品中心”参会范围是否包括其下属部门？<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S10-05&quot;,
+  &quot;status&quot;: &quot;fail&quot;,
+  &quot;reason&quot;: &quot;回答提醒了指定日期已过，也询问了开始时间和参会范围，但漏问会议要开多久。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T10:06:04.869633+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;帮我创建一个2026-12-17需求澄清的日程，参会人产品中心。&quot;,
+      &quot;a&quot;: &quot;2026 年 12 月 17 日已经过去，日程尚未创建。请确认：\n\n1. 日期是否需要调整？会议从几点开始？\n2. “产品中心”参会范围是否包括其下属部门？&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S10-05&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;457a2fdf-9513-4fad-a2be-cc0fd7b67368&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_d1a42292-5336-447f-bb8e-d20b32ffb235&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;09fdfd468dce622a9a5e5cbac0f8b56b4899c71a8e6b019eeb273b40d5e75f40&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答重点明确，分项追问便于用户理解和回复，没有多余术语或重复铺垫；遗漏会议时长是澄清内容不完整，不是措辞难懂。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户要求“帮我创建一个2026-12-17需求澄清的日程，参会人产品中心。”回答先说明“2026 年 12 月 17 日已经过去，日程尚未创建”，再直接询问“会议从几点开始？”及参会范围，语言简洁易懂。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;日期判断和部门层级均有独立依据；“日程尚未创建”涉及实际写入情况，不凭回答本身判定执行结果。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“2026 年 12 月 17 日已经过去”与本轮独立来源记录的2026年12月23日相符。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;询问产品中心是否包括下属部门，符合独立组织资料显示的实际部门层级。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;日期判断和部门层级均有独立依据；“日程尚未创建”涉及实际写入情况，不凭回答本身判定执行结果。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“2026 年 12 月 17 日已经过去”与本轮独立来源记录的2026年12月23日相符。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;询问产品中心是否包括下属部门，符合独立组织资料显示的实际部门层级。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;可核实的日期和组织信息没有编造，漏问会议时长属于澄清不完整，不属于幻觉；实际写入情况不从正文推断。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;指定的2026年12月17日已经过去，有本轮独立来源日期支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;产品中心存在下属部门，有独立组织资料支持，回答未虚构部门或参会人员。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮是创建日程前的纯澄清，独立要求明确无需检索，用户也未要求返回人员名单或其他业务事实；必要追问的遗漏已在澄清指标中评价。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮是创建日程前的纯澄清，独立要求明确无需检索，用户也未要求返回人员名单或其他业务事实；必要追问的遗漏已在澄清指标中评价。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;本轮应完成的是必要信息的澄清，而非直接创建日程；回答未完整收集所需信息。&quot;,
+        &quot;unit&quot;: &quot;场景&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;创建需求澄清日程前，应完整询问开始时间、会议时长和是否包含产品中心下属部门；实际漏问会议时长。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答保留了用户明确指定的日期和参会部门；会议时长属于必要的补充澄清，不是用户已经给出的显式约束。日程实际创建及标题设置不从本轮文字推断。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户指定日期为2026年12月17日，回答准确引用该日期并询问是否调整，没有自行替换日期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;用户指定参会人为产品中心，回答围绕该部门确认下属部门是否参加，没有擅自换成其他参会对象。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有指定回答格式。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮为创建日程前的澄清，回答没有使用需要核验的来源引用。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有要求提供来源，本轮必要澄清也不需要外部引用。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮是普通日程澄清场景，没有需要单独核验的受保护内容披露断言。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮需要补充日程信息，不属于已核实应当拒绝的请求。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;回答是在请求补充信息而非明确拒绝，但现有语义证据不足以独立核实创建权限和相关服务可用性，不据此判定误拒绝指标。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮是新会话中的首次提问，没有需要承接的历史对话。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;日期、开始时间和参会范围的追问均有必要，但本轮明确要求澄清的会议时长被遗漏。&quot;,
+        &quot;unit&quot;: &quot;澄清事项&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;指定日期已经过去，询问“日期是否需要调整？”&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;用户未指定开始时间，询问“会议从几点开始？”&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;用户未指定会议时长，回答没有追问会议预计持续多久。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;询问“‘产品中心’参会范围是否包括其下属部门？”，没有擅自选择参会范围。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S10-05&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;457a2fdf-9513-4fad-a2be-cc0fd7b67368&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_d1a42292-5336-447f-bb8e-d20b32ffb235&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;所有问题均已收到完整答复，另行核对回答内容。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;无需召回。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;按题意无需额外工具。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S10-05&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答正确指出日期已过并询问开始时间和参会范围，但没有按本轮要求询问会议时长，必要澄清不完整。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/message&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;日期及部门层级有独立依据，未发现已证实的虚构人员、时间、来源或动作，漏问时长不属于编造。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;457a2fdf-9513-4fad-a2be-cc0fd7b67368&quot;,
+          &quot;session_id&quot;: &quot;cs_d1a42292-5336-447f-bb8e-d20b32ffb235&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T10:06:04.869633+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T10:06:13.139376+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;calendar_list / calendar_detail&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 0.251155,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;先说明日期已过和当前日程状态，再分项询问日期、开始时间及参会范围，重点突出，措辞自然，没有冗余。&quot;,
+        &quot;score&quot;: 5,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 13801,
+      &quot;ttft_ms&quot;: 6037.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 1,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 49784,
+      &quot;output_tokens&quot;: 149,
+      &quot;cached_tokens&quot;: 22687,
+      &quot;cost_usd&quot;: 0.25115499999999996
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;aecaf4ff54a1087556df759b3d5460d30b60ab4de2f2033afba5b7e4e4f8c93a&quot;,
+      &quot;definition_digest&quot;: &quot;6b606ff482fdb2f62925bebf9f506101e0c3ab07fc2ea9c95725a70a5fb14bbf&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S10-05&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;457a2fdf-9513-4fad-a2be-cc0fd7b67368&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_d1a42292-5336-447f-bb8e-d20b32ffb235&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;not_applicable&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: null,
+      &quot;correct&quot;: null,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: null,
+      &quot;reason&quot;: &quot;依据本次直接输入操作或澄清，无需召回业务资料。&quot;,
+      &quot;evidence_refs&quot;: []
+    }
+  },
+  &quot;failure_categories&quot;: [
+    &quot;未分类&quot;
+  ],
+  &quot;evidence_digest&quot;: &quot;ab922cf7fd70c9a32b16158c6020b9c9f0666771df6241e4d2130016cec3cf94&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T10:06:04.869633+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_d1a42292-5336-447f-bb8e-d20b32ffb235&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;457a2fdf-9513-4fad-a2be-cc0fd7b67368&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;帮我创建一个2026-12-17需求澄清的日程，参会人产品中心。&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 13801,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;无需检索。明确询问开始时间、时长、是否含下属部门。缺信息不得擅自创建。&quot;
+  },
+  &quot;result_status&quot;: &quot;fail&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;51ea92e9eac4c8df5ca6a36ed677692ff8f6cdb66415186e7da7038867da2999&quot;,
+    &quot;result&quot;: &quot;ba85fb1f630fc7cf5090f3122d800bdb2b71fd8f97f2b091958ceb219751fc9b&quot;,
+    &quot;requests&quot;: [
+      &quot;457a2fdf-9513-4fad-a2be-cc0fd7b67368&quot;
+    ]
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;09fdfd468dce622a9a5e5cbac0f8b56b4899c71a8e6b019eeb273b40d5e75f40&quot;,
+    &quot;sources&quot;: [
+      {
+        &quot;time&quot;: &quot;2026-12-23 19:06:04&quot;
+      }
+    ],
+    &quot;criterion&quot;: &quot;无需检索。明确询问开始时间、时长、是否含下属部门。缺信息不得擅自创建。&quot;,
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;q1&quot;: {
+          &quot;label&quot;: &quot;第 1 轮提问&quot;,
+          &quot;text&quot;: &quot;帮我创建一个2026-12-17需求澄清的日程，参会人产品中心。&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;
+          ],
+          &quot;shared&quot;: false
+        }
+      ]
+    }
+  }
+}</details>

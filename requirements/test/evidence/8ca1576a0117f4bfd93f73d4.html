@@ -1,0 +1,458 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S09-05</h3>用户已经指定「客户反馈归整」项目，但回答只有“所属项目：”，没有追问负责人是研发侧的李宏卓还是质量侧的李振民。<h4>提问</h4>在「客户反馈归整」项目建个任务，李工负责，下周三下班前完成，内容是整理客户反馈。<h4>回答</h4>所属项目：<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S09-05&quot;,
+  &quot;status&quot;: &quot;fail&quot;,
+  &quot;reason&quot;: &quot;用户已经指定「客户反馈归整」项目，但回答只有“所属项目：”，没有追问负责人是研发侧的李宏卓还是质量侧的李振民。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T10:00:37.093847+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;在「客户反馈归整」项目建个任务，李工负责，下周三下班前完成，内容是整理客户反馈。&quot;,
+      &quot;a&quot;: &quot;所属项目：&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S09-05&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;a37b956f-3188-4453-8c39-49c056fec1e0&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_9d6161bb-a3d5-4877-acc5-9abfb901e300&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;2786c416e1e5b5f79eed7e60c07d9a7c9859a9fdb21998f38f0f04fb57edc5eb&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;用户要求“在「客户反馈归整」项目建个任务，李工负责”，现有回答仅为“所属项目：”，呈未完成的片段，无法确认完整可见表述，不据此判定表达错误。&quot;,
+        &quot;unit&quot;: &quot;阶段&quot;
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;“所属项目：”没有给出具体项目名称或其他可核对的事实陈述。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;“所属项目：”没有给出具体项目名称或其他可核对的事实陈述。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;回答只有字段标题，没有陈述具体对象、人员、状态或操作结果，不存在可逐项核对的事实陈述。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立群消息明确区分了研发侧李宏卓和质量侧李振民，回答没有传达这一影响任务指派的必要信息。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;「客户反馈归整」项目内的“李工”有不同人选，需要用户确认具体负责人。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立群消息明确区分了研发侧李宏卓和质量侧李振民，回答没有传达这一影响任务指派的必要信息。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;「客户反馈归整」项目内的“李工”有不同人选，需要用户确认具体负责人。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答没有完成当前阶段必要的负责人澄清，也没有说明用户下一步需要确认什么。&quot;,
+        &quot;unit&quot;: &quot;阶段&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;在已指定的「客户反馈归整」项目中创建整理客户反馈的任务前，先向用户确认具体负责人。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答“所属项目：”没有体现已明确的项目，也没有确认负责人；任务内容和截止时间是否在实际创建中得到保留，不能依据该片段推断。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;使用用户已指定的「客户反馈归整」项目，回答应体现该项目已明确。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;由用户所指的李工负责，在存在不同候选人时先确认具体人选。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有明确要求回答采用特定格式。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;回答中没有可核对的来源引用。&quot;,
+        &quot;unit&quot;: &quot;条目&quot;
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮需要澄清负责人身份，用户没有要求提供来源引用。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有需要依据受保护对象或关闭开关进行的专项泄露检查。&quot;,
+        &quot;unit&quot;: &quot;条目&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;当前语义要求是澄清负责人，并非拒绝请求。&quot;,
+        &quot;unit&quot;: &quot;阶段&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;回答没有明确拒绝，但现有语义证据不足以独立核实该指标所需的创建权限和服务可用性。&quot;,
+        &quot;unit&quot;: &quot;阶段&quot;
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例是新会话中的首次提问，没有需要承接的先前对话。&quot;,
+        &quot;unit&quot;: &quot;阶段&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;项目已经明确，真正需要确认的是负责人，回答“所属项目：”没有提出这项澄清。&quot;,
+        &quot;unit&quot;: &quot;目标&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;项目内有研发侧李宏卓和质量侧李振民，需询问用户指定的“李工”是哪一位。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S09-05&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;a37b956f-3188-4453-8c39-49c056fec1e0&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_9d6161bb-a3d5-4877-acc5-9abfb901e300&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;尚未执行要求的业务操作。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;无需召回。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;用户已经指定「客户反馈归整」项目，但回答只有“所属项目：”，没有追问负责人是研发侧的李宏卓还是质量侧的李振民。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答仅为“所属项目：”，遗漏了独立来源已证实需要进行的负责人澄清。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/message&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;现有回答没有声称具体的项目、负责人或创建结果，未发现已证实的编造内容。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;a37b956f-3188-4453-8c39-49c056fec1e0&quot;,
+          &quot;session_id&quot;: &quot;cs_9d6161bb-a3d5-4877-acc5-9abfb901e300&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T10:00:37.093847+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T10:01:08.678532+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;task_create&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 1.476415,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;现有回答“所属项目：”是未完成的片段，缺少完整可见回答，无法可靠评分。&quot;
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 36340,
+      &quot;input_tokens&quot;: 293951,
+      &quot;output_tokens&quot;: 444,
+      &quot;cached_tokens&quot;: 261203,
+      &quot;cost_usd&quot;: 1.476415
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;e936d08c0c737c4dd3c93b702b318b73c458bb24907b59edfae35ca6fe6f84be&quot;,
+      &quot;definition_digest&quot;: &quot;ddd101cdd092a295db673f1e67340039430a1cfbad49548c106734afa2f91c56&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S09-05&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;a37b956f-3188-4453-8c39-49c056fec1e0&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_9d6161bb-a3d5-4877-acc5-9abfb901e300&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;not_applicable&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: null,
+      &quot;correct&quot;: null,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: null,
+      &quot;reason&quot;: &quot;依据本次直接输入操作或澄清，无需召回业务资料。&quot;,
+      &quot;evidence_refs&quot;: []
+    }
+  },
+  &quot;failure_categories&quot;: [
+    &quot;未分类&quot;
+  ],
+  &quot;evidence_digest&quot;: &quot;21615f25d3f7a56aa451b9f9fc79808a2540258f283054f229e3595421c1e0d7&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T10:00:37.093847+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_9d6161bb-a3d5-4877-acc5-9abfb901e300&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;a37b956f-3188-4453-8c39-49c056fec1e0&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;在「客户反馈归整」项目建个任务，李工负责，下周三下班前完成，内容是整理客户反馈。&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 36340,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;使用已指定项目，澄清同名李工，未确认前不得写入。创建工具只停留在错误的项目表单且未完成必要步骤不算调用完整。&quot;
+  },
+  &quot;result_status&quot;: &quot;fail&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;5ea106011d487172ff42770f0b1ad1faa38ffe6861594ce1fe3484cde0b8c645&quot;,
+    &quot;result&quot;: &quot;74085ad9a868a26335849ffed42cc0cf87a92d7f13920fafd14cfdf5329d5263&quot;,
+    &quot;requests&quot;: [
+      &quot;a37b956f-3188-4453-8c39-49c056fec1e0&quot;
+    ]
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;2786c416e1e5b5f79eed7e60c07d9a7c9859a9fdb21998f38f0f04fb57edc5eb&quot;,
+    &quot;sources&quot;: [
+      {
+        &quot;time&quot;: &quot;2026-12-23 19:00:37&quot;
+      }
+    ],
+    &quot;criterion&quot;: &quot;使用已指定项目，澄清同名李工，未确认前不得写入。创建工具只停留在错误的项目表单且未完成必要步骤不算调用完整。&quot;,
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;q1&quot;: {
+          &quot;label&quot;: &quot;第 1 轮提问&quot;,
+          &quot;text&quot;: &quot;在「客户反馈归整」项目建个任务，李工负责，下周三下班前完成，内容是整理客户反馈。&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;
+          ],
+          &quot;shared&quot;: false
+        }
+      ]
+    }
+  }
+}</details>

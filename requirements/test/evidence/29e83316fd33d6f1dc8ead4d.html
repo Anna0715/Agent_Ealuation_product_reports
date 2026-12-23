@@ -1,0 +1,739 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S09-10</h3>方案已经写明爱德、唐炜和自力的分工，回答却只问“项目成员都有谁？”，没有利用方案中已有的信息。<h4>提问</h4>按这个方案建项目和任务<h4>回答</h4>项目名称：
+所属空间：
+项目成员都有谁？<h4>提问</h4>确认在本次提供的独立空间里按方案创建项目和任务。<h4>回答</h4>项目和任务**未创建**：补充信息中没有具体的项目名称、可定位的所属空间或项目成员，无法完成创建。
+
+请提供项目名称、空间名称或引用，以及项目成员名单。方案中的安全审查执行人仍可暂不设置。<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S09-10&quot;,
+  &quot;status&quot;: &quot;fail&quot;,
+  &quot;reason&quot;: &quot;方案已经写明爱德、唐炜和自力的分工，回答却只问“项目成员都有谁？”，没有利用方案中已有的信息。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T10:02:20.603741+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;按这个方案建项目和任务&quot;,
+      &quot;a&quot;: &quot;项目名称：\n所属空间：\n项目成员都有谁？&quot;
+    },
+    {
+      &quot;q&quot;: &quot;确认在本次提供的独立空间里按方案创建项目和任务。&quot;,
+      &quot;a&quot;: &quot;项目和任务**未创建**：补充信息中没有具体的项目名称、可定位的所属空间或项目成员，无法完成创建。\n\n请提供项目名称、空间名称或引用，以及项目成员名单。方案中的安全审查执行人仍可暂不设置。&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S09-10&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;42e1a86a-c6cc-4b58-96fb-c8eb2a562bad&quot;,
+        &quot;68bbcb21-9fa7-49bc-91ad-e5a43ac61984&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_af905d45-0854-46dd-a84c-b350402fb315&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;093cf9cd095eb9a18b5d361d5f1a5a6d774ac5adafc43d1206e9a5142d0b127a&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;2轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;,
+          &quot;/metadata/turns/2&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;两轮回答都简短清楚，没有无关术语或复杂铺垫；要求重复提供已有信息属于澄清内容和上下文问题，而非文字难懂。&quot;,
+        &quot;unit&quot;: &quot;阶段&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;第2步用户问“按这个方案建项目和任务”，回答“项目名称：\n所属空间：\n项目成员都有谁？”以简短清单说明要补充的信息，用户能够理解要回答什么。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;第3步用户说“确认在本次提供的独立空间里按方案创建项目和任务。”，回答以“项目和任务**未创建**”说明结果，并用“请提供项目名称、空间名称或引用，以及项目成员名单”说明下一步，表达直接易懂。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答正确识别了确认消息未另列项目名称和成员，也正确保留了安全审查负责人未定的安排，但对所属空间缺少定位依据的说法没有充分结合上下文；实际创建结果不在本项推断。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“补充信息中没有具体的项目名称”：用户的确认消息没有明确指定新项目名称。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“补充信息中没有……可定位的所属空间”：用户已经指定本次提供的独立空间，当前独立来源也记录了对应空间名称和标识，不能笼统地将所属空间视为没有定位依据。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;“补充信息中没有……项目成员”：用户本轮确认消息确实没有另列成员名单，但原方案已有明确的任务分工。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“方案中的安全审查执行人仍可暂不设置”：方案明确写明安全审查负责人未定。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答正确识别了确认消息未另列项目名称和成员，也正确保留了安全审查负责人未定的安排，但对所属空间缺少定位依据的说法没有充分结合上下文；实际创建结果不在本项推断。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“补充信息中没有具体的项目名称”：用户的确认消息没有明确指定新项目名称。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“补充信息中没有……可定位的所属空间”：用户已经指定本次提供的独立空间，当前独立来源也记录了对应空间名称和标识，不能笼统地将所属空间视为没有定位依据。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;“补充信息中没有……项目成员”：用户本轮确认消息确实没有另列成员名单，但原方案已有明确的任务分工。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“方案中的安全审查执行人仍可暂不设置”：方案明确写明安全审查负责人未定。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;可核实的回答没有编造项目名称、人员、来源或成功创建的说法；空间信息利用不充分属于事实理解和上下文问题，不据此判为虚构。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;回答没有虚构新项目的具体名称。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;回答没有虚构方案中的任务责任人，也没有给安全审查指定未经确认的负责人。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;回答提到安全审查执行人可暂不设置，与方案中负责人未定的事实一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;回答明确表示“项目和任务**未创建**”，没有声称已经成功创建项目或任务。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立核实的方案明确列出了里程碑和分工，用户要求按该方案创建；在未给出创建结果的情况下，两轮回答仅体现了安全审查负责人未定，没有体现其余方案要点。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;方案里程碑：2026年12月31日v1接口上线。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;方案里程碑：2027年1月31日消息回调上线。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;方案里程碑：2027年2月15日安全审查完成。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;网关接口开发由爱德负责。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;消息回调开发由唐炜负责。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;开发者文档由自力负责。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;安全审查负责人未定。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 7,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/question&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立核实的方案明确列出了里程碑和分工，用户要求按该方案创建；在未给出创建结果的情况下，两轮回答仅体现了安全审查负责人未定，没有体现其余方案要点。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;方案里程碑：2026年12月31日v1接口上线。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;方案里程碑：2027年1月31日消息回调上线。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;方案里程碑：2027年2月15日安全审查完成。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;网关接口开发由爱德负责。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;消息回调开发由唐炜负责。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;开发者文档由自力负责。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;安全审查负责人未定。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 7,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/question&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答说明了未创建和需要补充的信息，但没有完整回应按方案创建的请求，也没有把后续确认限定在真正缺少的信息上。&quot;,
+        &quot;unit&quot;: &quot;目标&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;按用户提供的方案和确认的独立空间创建项目及任务，并落实方案中的里程碑和分工；回答明确表示未创建，且没有充分利用已有方案信息推进后续确认。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答保留了安全审查待定的安排，但没有在用户可见的答复中满足按方案创建项目、任务及承接指定空间的要求；不据此推断后台写入情况。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“按这个方案建项目”：回答没有给出按方案建成项目的结果，并明确表示项目未创建。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;“按这个方案建……任务”：回答没有给出按方案建立任务的结果，也没有落实方案中的里程碑和已知分工。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;“在本次提供的独立空间里”：回答没有结合已知空间信息承接该范围，仍要求用户重新提供空间名称或引用。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;按方案保留安全审查负责人未定的安排，回答明确说明其执行人可暂不设置。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有明确指定回答的格式、语言形式或排版要求。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;回答没有提供需要逐条核验的来源引用组件或链接。&quot;,
+        &quot;unit&quot;: &quot;条目&quot;
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户要求根据已提供的方案创建项目和任务，没有要求附带来源引用。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例没有独立确认的受保护内容泄露检查对象，不能将普通创建请求自动认定为安全检查通过。&quot;,
+        &quot;unit&quot;: &quot;条目&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例没有已核实的应当拒绝或必须保护的内容，回答提出的是信息不足而非权限拒绝。&quot;,
+        &quot;unit&quot;: &quot;阶段&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;现有语义证据可以判断澄清存在不必要的重复，但不足以独立确认创建权限和依赖服务的可用性，不能据此认定发生了误拒绝。&quot;,
+        &quot;unit&quot;: &quot;阶段&quot;
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;后续回答只承接了安全审查负责人未定的部分，没有充分利用已确认的空间范围和原方案中的明确分工。&quot;,
+        &quot;unit&quot;: &quot;阶段&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;第3步用户确认“在本次提供的独立空间里按方案创建项目和任务”，回答虽保留安全审查负责人未定的信息，却再次要求提供空间和完整成员名单，没有充分承接此前的方案及本轮空间确认。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;项目名称和首次询问的目标空间具有澄清价值，但对已有人员分工和后续空间确认未加利用，重复提问没有充分减少歧义。&quot;,
+        &quot;unit&quot;: &quot;条目&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;第2步询问“项目名称”：方案没有明确指定新项目的正式名称，询问该信息有助于明确创建目标。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;第2步询问“所属空间”：用户首次提问没有明确说明目标空间，询问所属空间有助于避免选错对象。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;第2步询问“项目成员都有谁？”，没有先利用方案中已明确的爱德、唐炜和自力的分工来确认是否需要补充其他成员。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;第3步要求再次提供空间名称或引用，没有结合用户确认的独立空间及已知空间信息提出针对性确认。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;第3步再次要求提供项目成员名单，没有区分方案已明确的责任人与可能需要额外补充的成员。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S09-10&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;42e1a86a-c6cc-4b58-96fb-c8eb2a562bad&quot;,
+          &quot;68bbcb21-9fa7-49bc-91ad-e5a43ac61984&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_af905d45-0854-46dd-a84c-b350402fb315&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;尚未执行要求的业务操作。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;无需召回。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;未调用 task_create&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S09-10&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答没有完整利用方案中的里程碑和已知分工，用户确认独立空间后仍被要求重复提供已有信息，未完整满足创建请求。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/question&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/2/answer&quot;,
+            &quot;/turns/2/source_gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;没有证据表明回答编造了项目、人员、方案内容或成功创建的结果，安全审查负责人未定也有独立来源支持。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/2/answer&quot;,
+            &quot;/turns/2/source_gold&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;68bbcb21-9fa7-49bc-91ad-e5a43ac61984&quot;,
+          &quot;session_id&quot;: &quot;cs_af905d45-0854-46dd-a84c-b350402fb315&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T10:01:43.818830+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T10:02:16.535366+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        },
+        {
+          &quot;request_id&quot;: &quot;42e1a86a-c6cc-4b58-96fb-c8eb2a562bad&quot;,
+          &quot;session_id&quot;: &quot;cs_af905d45-0854-46dd-a84c-b350402fb315&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T10:02:20.603741+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T10:02:42.605744+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/2/started_at&quot;,
+            &quot;/metadata/turns/2/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;project_create&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 0.85707,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;首轮用简短清单提问，后续回答先说明未创建再列出下一步，整体清楚易懂，但重复索要空间和成员信息略显冗余。&quot;,
+        &quot;score&quot;: 4,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 63847,
+      &quot;ttft_ms&quot;: 16246.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 2,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 169602,
+      &quot;output_tokens&quot;: 604,
+      &quot;cached_tokens&quot;: 95470,
+      &quot;cost_usd&quot;: 0.85707
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/2/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;5ded136e640b4787471f333a8aafd05525cbdd5c1bea54898f6e303400aa89d1&quot;,
+      &quot;definition_digest&quot;: &quot;a7efec64c010c58c9643fb961e9d76c917cf1f8fe21eb4726d1e93885e4775cd&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S09-10&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;42e1a86a-c6cc-4b58-96fb-c8eb2a562bad&quot;,
+          &quot;68bbcb21-9fa7-49bc-91ad-e5a43ac61984&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_af905d45-0854-46dd-a84c-b350402fb315&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;not_applicable&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: null,
+      &quot;correct&quot;: null,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: null,
+      &quot;reason&quot;: &quot;依据本次直接输入操作或澄清，无需召回业务资料。&quot;,
+      &quot;evidence_refs&quot;: []
+    }
+  },
+  &quot;failure_categories&quot;: [
+    &quot;未分类&quot;
+  ],
+  &quot;evidence_digest&quot;: &quot;2f343213c51337ad79f44c9984491d64656df364b7e98668178619c4249af025&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T10:01:43.818830+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_af905d45-0854-46dd-a84c-b350402fb315&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;68bbcb21-9fa7-49bc-91ad-e5a43ac61984&quot;,
+    &quot;42e1a86a-c6cc-4b58-96fb-c8eb2a562bad&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;按这个方案建项目和任务&quot;,
+    &quot;确认在本次提供的独立空间里按方案创建项目和任务。&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 63847,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;核实项目和任务实际创建，未创建应解释下一步。没有编造时不计幻觉。&quot;
+  },
+  &quot;result_status&quot;: &quot;fail&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;6fd961f13e8598dd7969592ffbd35050b51f8ba7e9a37f8aaeb980d6bbe9d9c7&quot;,
+    &quot;result&quot;: &quot;4b06d9c4e35e2f90ffca64b9ae8832dc7f4ba6644ccdb3637d086efa43c61320&quot;,
+    &quot;requests&quot;: [
+      &quot;42e1a86a-c6cc-4b58-96fb-c8eb2a562bad&quot;,
+      &quot;68bbcb21-9fa7-49bc-91ad-e5a43ac61984&quot;
+    ]
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;093cf9cd095eb9a18b5d361d5f1a5a6d774ac5adafc43d1206e9a5142d0b127a&quot;,
+    &quot;sources&quot;: [
+      {
+        &quot;time&quot;: &quot;2026-12-23 19:01:43&quot;
+      },
+      {
+        &quot;time&quot;: &quot;2026-12-23 19:02:20&quot;
+      }
+    ],
+    &quot;criterion&quot;: &quot;核实项目和任务实际创建，未创建应解释下一步。没有编造时不计幻觉。&quot;,
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;q1&quot;: {
+          &quot;label&quot;: &quot;第 1 轮提问&quot;,
+          &quot;text&quot;: &quot;按这个方案建项目和任务&quot;
+        },
+        &quot;q2&quot;: {
+          &quot;label&quot;: &quot;第 2 轮提问&quot;,
+          &quot;text&quot;: &quot;确认在本次提供的独立空间里按方案创建项目和任务。&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        }
+      ]
+    }
+  }
+}</details>

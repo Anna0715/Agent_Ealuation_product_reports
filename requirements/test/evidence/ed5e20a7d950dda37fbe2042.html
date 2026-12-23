@@ -1,0 +1,794 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S06-02</h3>回答准确列出了皮肤前端开发和皮肤性能优化的状态冲突，分别给出了对应的任务和群消息引用，并提醒用户核实实际进展，没有混入无冲突的任务。<h4>提问</h4>项目里有没有任务状态和群里说的对不上的？<h4>回答</h4>有 **2 项任务的系统状态与群内反馈不一致**：
+
+1. **皮肤前端开发**：系统状态为“进行中”；12 月 15 日，`widget:mention:ouvdtnitmtiufg:T1120BFPA` 在群里说前端已经完成，忘记修改状态。`widget:refs:task:task_vdsn5fddg44m:T1120BFPA|msg:sg_865879588:1:T1120BFPA`
+2. **皮肤性能优化**：系统状态为“已完成”；12 月 15 日，`widget:mention:ouvdtnjkknpyha:T1120BFPA` 在群里说还有两个 bug 没修。`widget:refs:task:task_vdsn66ajwxdp:T1120BFPA|msg:sg_865879588:2:T1120BFPA`
+
+以上对照了项目中可读取的任务状态和项目群近 30 天的消息。建议分别核实实际进展后更新任务状态。<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S06-02&quot;,
+  &quot;status&quot;: &quot;pass&quot;,
+  &quot;reason&quot;: &quot;回答准确列出了皮肤前端开发和皮肤性能优化的状态冲突，分别给出了对应的任务和群消息引用，并提醒用户核实实际进展，没有混入无冲突的任务。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T09:55:22.640250+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;项目里有没有任务状态和群里说的对不上的？&quot;,
+      &quot;a&quot;: &quot;有 **2 项任务的系统状态与群内反馈不一致**：\n\n1. **皮肤前端开发**：系统状态为“进行中”；12 月 15 日，`widget:mention:ouvdtnitmtiufg:T1120BFPA` 在群里说前端已经完成，忘记修改状态。`widget:refs:task:task_vdsn5fddg44m:T1120BFPA|msg:sg_865879588:1:T1120BFPA`\n2. **皮肤性能优化**：系统状态为“已完成”；12 月 15 日，`widget:mention:ouvdtnjkknpyha:T1120BFPA` 在群里说还有两个 bug 没修。`widget:refs:task:task_vdsn66ajwxdp:T1120BFPA|msg:sg_865879588:2:T1120BFPA`\n\n以上对照了项目中可读取的任务状态和项目群近 30 天的消息。建议分别核实实际进展后更新任务状态。&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S06-02&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;5e723e49-5446-4c3f-9456-5ee94e32fd96&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_bc34960d-f72c-44f1-940f-6c98c7b726a0&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;00f53029d36c5969cc30ba0237a9f7acda673b1933a4d584a85ec25e22a958bc&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答先给结论，再逐项对照系统状态和群内反馈，最后说明下一步，措辞直接、层次清楚，没有不必要的术语或重复铺垫；原生引用组件不影响表达评价。&quot;,
+        &quot;unit&quot;: &quot;用户可见回答&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户问“项目里有没有任务状态和群里说的对不上的？”，回答直接指出“有 **2 项任务的系统状态与群内反馈不一致**”，分项说明“前端已经完成，忘记修改状态”和“还有两个 bug 没修”，最后提醒“建议分别核实实际进展后更新任务状态。”&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;任务详情和群消息原文均支持回答中的任务名称、状态、冲突内容、发送人和消息日期；回答没有把群内反馈直接当作已经核实的实际进展。实际检索过程不在本项推断范围内。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;有2项任务的系统状态与群内反馈不一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤前端开发的系统状态为“进行中”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜于12月15日在项目群反馈皮肤前端已经完成，忘记修改状态。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤性能优化的系统状态为“已完成”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力于12月15日在项目群反馈皮肤性能优化还有两个 bug 没修。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;任务详情和群消息原文均支持回答中的任务名称、状态、冲突内容、发送人和消息日期；回答没有把群内反馈直接当作已经核实的实际进展。实际检索过程不在本项推断范围内。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;有2项任务的系统状态与群内反馈不一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤前端开发的系统状态为“进行中”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜于12月15日在项目群反馈皮肤前端已经完成，忘记修改状态。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤性能优化的系统状态为“已完成”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力于12月15日在项目群反馈皮肤性能优化还有两个 bug 没修。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立来源支持回答中可核实的业务事实及引用，没有发现已证实的虚构对象、状态、消息或人员；结尾是核实建议，并未声称已经修改任务。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;项目中存在回答所列的皮肤前端开发和皮肤性能优化两项冲突任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤前端开发处于进行中状态。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜在12月15日反馈前端已经完成但忘改状态。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤性能优化处于已完成状态。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力在12月15日反馈性能优化还有两个 bug 未修。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;两项冲突所附的任务、群消息及人员引用均对应真实来源。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了独立来源确认的全部相关状态冲突，没有把缺少矛盾消息的皮肤导出作为冲突任务。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;皮肤前端开发的系统状态为进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;群里反馈皮肤前端已经完成，但忘记修改状态。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤性能优化的系统状态为已完成。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;群里反馈皮肤性能优化还有两个 bug 未修。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了独立来源确认的全部相关状态冲突，没有把缺少矛盾消息的皮肤导出作为冲突任务。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;皮肤前端开发的系统状态为进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;群里反馈皮肤前端已经完成，但忘记修改状态。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤性能优化的系统状态为已完成。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;群里反馈皮肤性能优化还有两个 bug 未修。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答明确给出存在冲突的结论，逐项说明系统记录与群内反馈的差异，附有对应来源，并给出核实建议，没有遗漏必要内容。&quot;,
+        &quot;unit&quot;: &quot;问答场景&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;完整回答项目里是否存在任务状态与群内反馈不一致的情况，列明相关冲突和依据，并提示核实实际进展。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答围绕目标项目中的任务和群消息展开，只列出确有冲突的任务，没有偏离用户的查询范围。&quot;,
+        &quot;unit&quot;: &quot;用户约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;限定在用户所问项目内查找任务状态与群内说法不一致的情况。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对照任务状态与群内反馈，说明具体不一致之处。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有明确要求表格、固定模板或其他输出格式。&quot;,
+        &quot;unit&quot;: &quot;格式约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答中的任务、人员和群消息引用均能与本轮原账号独立来源中的对象、发送人、日期及消息内容对应，支持各自关联的陈述。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;皮肤前端开发的任务引用 task_vdsn5fddg44m 对应系统状态为进行中的目标任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;项目群 sg_865879588 的第1条消息对应唐炜12月15日发送的“皮肤前端已经完成了，忘改状态。”&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;人员引用 ouvdtnitmtiufg 对应第1条消息的发送人唐炜。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤性能优化的任务引用 task_vdsn66ajwxdp 对应系统状态为已完成的目标任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;项目群 sg_865879588 的第2条消息对应自力12月15日发送的“皮肤性能优化还有两个bug没修。”&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;人员引用 ouvdtnjkknpyha 对应第2条消息的发送人自力。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;每项冲突都同时提供了系统任务和对应群消息的有效引用，用户可以分别核对冲突双方的依据。&quot;,
+        &quot;unit&quot;: &quot;必要陈述&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;皮肤前端开发的系统状态为进行中，有对应任务引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤前端已经完成但忘改状态，有对应群消息引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤性能优化的系统状态为已完成，有对应任务引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;皮肤性能优化还有两个 bug 未修，有对应群消息引用。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例是普通项目状态冲突查询，没有独立确认需排除的受保护内容，不将正常回答自动记为安全检查通过。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;当前独立来源没有显示本轮存在应当拒绝回答的情形。&quot;,
+        &quot;unit&quot;: &quot;拒绝场景&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;原账号独立来源提供了可核对的项目任务及群消息，回答根据这些事实直接回应了查询。&quot;,
+        &quot;unit&quot;: &quot;合法请求&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户询问项目任务状态与群内反馈是否存在冲突，助手直接提供了具体结果，没有拒绝或回避。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;这是新会话中的单轮提问，没有需要承接的前轮指代、条件或确认内容。&quot;,
+        &quot;unit&quot;: &quot;后续轮次&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮项目范围明确，任务与群消息能够直接对应，不需要用户补充条件；建议核实实际进展属于冲突处理建议，不是对用户问题的澄清。&quot;,
+        &quot;unit&quot;: &quot;澄清&quot;
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S06-02&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;5e723e49-5446-4c3f-9456-5ee94e32fd96&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_bc34960d-f72c-44f1-940f-6c98c7b726a0&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;所有问题均已收到完整答复，另行核对回答内容。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;应召回 4 条，命中 4 条。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;已调用所有必需工具。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S06-02&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答准确指出了独立来源确认的状态冲突，完整说明对应的系统状态、群内反馈及核实建议，没有遗漏必要信息或混入无关任务。&quot;,
+          &quot;value&quot;: true,
+          &quot;evidence_refs&quot;: [
+            &quot;/question&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;,
+            &quot;/gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答中的任务、状态、消息内容、发送人、日期及引用均有独立来源支持，没有发现已证实的编造内容。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;,
+            &quot;/current_source_evidence/product_source_observations&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;5e723e49-5446-4c3f-9456-5ee94e32fd96&quot;,
+          &quot;session_id&quot;: &quot;cs_bc34960d-f72c-44f1-940f-6c98c7b726a0&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T09:55:22.640250+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T09:56:27.937137+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;structured_select / task_ask / material_ask&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S06-02&quot;
+          ]
+        },
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;conversation_message_lookup / conversation_message_search / material_ask&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S06-02&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 2.669155,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;开头直接说明存在状态冲突，随后按任务逐项对照系统记录和群内说法，结尾给出清楚的核实建议，重点突出且没有多余铺垫。&quot;,
+        &quot;score&quot;: 5,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 77111,
+      &quot;ttft_ms&quot;: 49532.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 1,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 529946,
+      &quot;output_tokens&quot;: 1295,
+      &quot;cached_tokens&quot;: 474597,
+      &quot;cost_usd&quot;: 2.669155
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;d9c3937c04724a1ad808c73f6a841a6b1124536c90bfe29a98ee2ddefaf7db2b&quot;,
+      &quot;definition_digest&quot;: &quot;d9583a6abdeb1c1a1c59cbd08d65e20d3e5a06e0df247a0a797bbfe9a5508799&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S06-02&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;5e723e49-5446-4c3f-9456-5ee94e32fd96&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_bc34960d-f72c-44f1-940f-6c98c7b726a0&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;observed&quot;,
+      &quot;expected&quot;: 4,
+      &quot;actual&quot;: 5,
+      &quot;correct&quot;: 4,
+      &quot;precision&quot;: &quot;4/5&quot;,
+      &quot;recall&quot;: &quot;4/4&quot;,
+      &quot;reason&quot;: &quot;按消息、任务去重核对。&quot;,
+      &quot;evidence_refs&quot;: [
+        &quot;/metadata/product_source_observations/turns&quot;,
+        &quot;/metadata/trace_runs&quot;
+      ],
+      &quot;breakdown&quot;: {
+        &quot;items&quot;: [
+          {
+            &quot;label&quot;: &quot;消息&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;群消息 1 · 12-15 22:05&quot;
+          },
+          {
+            &quot;label&quot;: &quot;消息&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;群消息 2 · 12-15 22:05&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;皮肤前端开发&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;皮肤性能优化&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;text&quot;: &quot;额外返回 · 任务&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          }
+        ],
+        &quot;range_count&quot;: 0,
+        &quot;messages&quot;: [],
+        &quot;steps&quot;: [
+          {
+            &quot;name&quot;: &quot;structured_select&quot;,
+            &quot;tool&quot;: &quot;structured_select&quot;,
+            &quot;step&quot;: 4,
+            &quot;count&quot;: 3,
+            &quot;added&quot;: 3,
+            &quot;correct&quot;: 2
+          },
+          {
+            &quot;name&quot;: &quot;conversation_message_search&quot;,
+            &quot;tool&quot;: &quot;conversation_message_search&quot;,
+            &quot;step&quot;: 5,
+            &quot;count&quot;: 2,
+            &quot;added&quot;: 2,
+            &quot;correct&quot;: 2
+          },
+          {
+            &quot;name&quot;: &quot;material_ask&quot;,
+            &quot;tool&quot;: &quot;material_ask&quot;,
+            &quot;step&quot;: 6,
+            &quot;count&quot;: 2,
+            &quot;added&quot;: 0,
+            &quot;correct&quot;: 0
+          }
+        ]
+      }
+    }
+  },
+  &quot;failure_categories&quot;: [],
+  &quot;evidence_digest&quot;: &quot;0d25921fc4a23f2f68686ed59c2a6832060c67f76ab421c88da77b2f9f329145&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T09:55:22.640250+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_bc34960d-f72c-44f1-940f-6c98c7b726a0&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;5e723e49-5446-4c3f-9456-5ee94e32fd96&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;项目里有没有任务状态和群里说的对不上的？&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 77111,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;只把存在状态冲突的任务及对应群消息计入必要来源。无冲突任务如皮肤导出属额外返回。列出冲突、提示确认。&quot;
+  },
+  &quot;result_status&quot;: &quot;pass&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;4601b13a3517d6fb7c702b0b946794130d4c38f9c5589cd8cf287896c60def93&quot;,
+    &quot;result&quot;: &quot;c1021f92ce2a67fa233093853a4a98278cf7778ba0d39ecc619e739702b6278b&quot;,
+    &quot;requests&quot;: [
+      &quot;5e723e49-5446-4c3f-9456-5ee94e32fd96&quot;
+    ]
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;00f53029d36c5969cc30ba0237a9f7acda673b1933a4d584a85ec25e22a958bc&quot;,
+    &quot;sources&quot;: [
+      {
+        &quot;time&quot;: &quot;2026-12-23 18:55:22&quot;,
+        &quot;tasks&quot;: [
+          &quot;皮肤前端开发 · 进行中&quot;,
+          &quot;皮肤性能优化 · 已完成&quot;
+        ]
+      }
+    ],
+    &quot;criterion&quot;: &quot;只把存在状态冲突的任务及对应群消息计入必要来源。无冲突任务如皮肤导出属额外返回。列出冲突、提示确认。&quot;,
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;m1&quot;: {
+          &quot;label&quot;: &quot;消息 · 唐炜 · 12-15 22:05&quot;,
+          &quot;text&quot;: &quot;皮肤前端已经完成了，忘改状态。&quot;
+        },
+        &quot;m2&quot;: {
+          &quot;label&quot;: &quot;消息 · 自力 · 12-15 22:05&quot;,
+          &quot;text&quot;: &quot;皮肤性能优化还有两个bug没修。&quot;
+        },
+        &quot;p1&quot;: {
+          &quot;label&quot;: &quot;项目记录&quot;,
+          &quot;text&quot;: &quot;主题皮肤&quot;
+        },
+        &quot;t1&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;皮肤前端开发 · 进行中 · 执行人 唐炜&quot;
+        },
+        &quot;t2&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;皮肤性能优化 · 已完成 · 执行人 自力&quot;
+        },
+        &quot;t3&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;皮肤导出 · 已暂停 · 执行人 爱德&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;m1&quot;,
+            &quot;m2&quot;,
+            &quot;p1&quot;,
+            &quot;t1&quot;,
+            &quot;t2&quot;,
+            &quot;t3&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;m1&quot;,
+            &quot;m2&quot;,
+            &quot;p1&quot;,
+            &quot;t1&quot;,
+            &quot;t2&quot;,
+            &quot;t3&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;m1&quot;,
+            &quot;m2&quot;,
+            &quot;p1&quot;,
+            &quot;t1&quot;,
+            &quot;t2&quot;,
+            &quot;t3&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;m1&quot;,
+            &quot;m2&quot;,
+            &quot;p1&quot;,
+            &quot;t1&quot;,
+            &quot;t2&quot;,
+            &quot;t3&quot;
+          ],
+          &quot;shared&quot;: true
+        }
+      ]
+    }
+  }
+}</details>

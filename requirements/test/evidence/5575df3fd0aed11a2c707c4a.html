@@ -1,0 +1,800 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S09-04</h3>回答只有“所属项目：”，没有说明识别出了哪些任务、为什么尚未创建，也没有明确询问用户要把任务放在哪个项目。<h4>提问</h4>按照白板上写的建任务<h4>回答</h4>所属项目：<h4>提问</h4>确认，按白板内容创建任务，未明确的信息不要编造。<h4>回答</h4>未创建任务：白板和“所属项目”的答复中都没有指定项目，无法确定任务归属。
+
+白板上有两项：
+
+- **通知列表加载优化**：执行人爱德，截止 2026 年 12 月 25 日。
+- **客户反馈工单分类**：执行人唐炜，截止 2026 年 12 月 28 日。<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S09-04&quot;,
+  &quot;status&quot;: &quot;fail&quot;,
+  &quot;reason&quot;: &quot;回答只有“所属项目：”，没有说明识别出了哪些任务、为什么尚未创建，也没有明确询问用户要把任务放在哪个项目。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T10:00:02.618563+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;按照白板上写的建任务&quot;,
+      &quot;a&quot;: &quot;所属项目：&quot;
+    },
+    {
+      &quot;q&quot;: &quot;确认，按白板内容创建任务，未明确的信息不要编造。&quot;,
+      &quot;a&quot;: &quot;未创建任务：白板和“所属项目”的答复中都没有指定项目，无法确定任务归属。\n\n白板上有两项：\n\n- **通知列表加载优化**：执行人爱德，截止 2026 年 12 月 25 日。\n- **客户反馈工单分类**：执行人唐炜，截止 2026 年 12 月 28 日。&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S09-04&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;1d56282b-54ae-4d88-bf69-b0d2ac18da30&quot;,
+        &quot;8070859e-be4c-4594-a5d0-32d732a88b4d&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_90f99957-3597-4e6f-980b-42f01e23fcfc&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;66be8ce5e01e15ae0c70ab9e061049a285f3bd9cb3ee9c3e8d90fd9eab923fd5&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;2轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;,
+          &quot;/metadata/turns/2&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;首轮过于简略，后续虽清楚列出任务和阻碍，却仍缺少必要的行动指引；直接询问“这两项任务分别属于哪个项目？请回复项目名称，我再继续创建”会更明确。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户问“按照白板上写的建任务”，回答仅为“所属项目：”，像一个空白字段，未交代识别结果、当前状态或需要用户做什么。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;用户说“确认，按白板内容创建任务，未明确的信息不要编造。”，回答以“未创建任务”说明结果，并用列表呈现任务、执行人和日期，但在“无法确定任务归属”之后没有直接说明应回复项目名称才能继续。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;第二轮回答中的白板内容、执行人、截止日期及项目尚未明确的说明均有独立依据；首轮只有字段名称，没有可核对的业务事实。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;白板上有两项待办。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;第一项任务是“通知列表加载优化”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;通知列表加载优化的执行人是爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;通知列表加载优化截止于2026年12月25日，对应白板上的“本周五”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;第二项任务是“客户反馈工单分类”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;客户反馈工单分类的执行人是唐炜。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;客户反馈工单分类截止于2026年12月28日，对应白板上的“下周一”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;白板没有指定所属项目。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;用户后续确认中没有指定所属项目。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“未创建任务”的结果说明与独立来源中相关项目的任务列表一致。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 10,
+        &quot;total&quot;: 10,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;第二轮回答中的白板内容、执行人、截止日期及项目尚未明确的说明均有独立依据；首轮只有字段名称，没有可核对的业务事实。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;白板上有两项待办。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;第一项任务是“通知列表加载优化”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;通知列表加载优化的执行人是爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;通知列表加载优化截止于2026年12月25日，对应白板上的“本周五”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;第二项任务是“客户反馈工单分类”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;客户反馈工单分类的执行人是唐炜。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;客户反馈工单分类截止于2026年12月28日，对应白板上的“下周一”。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;白板没有指定所属项目。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;用户后续确认中没有指定所属项目。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“未创建任务”的结果说明与独立来源中相关项目的任务列表一致。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 10,
+        &quot;total&quot;: 10,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;可核实的任务、人员和日期均有来源支持，回答也没有编造具体项目或创建成功的事实；澄清遗漏不属于事实编造。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;白板上的两项待办均有原始附件文字支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德与通知列表加载优化的对应关系有白板依据。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜与客户反馈工单分类的对应关系有白板依据。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2026年12月25日对应白板明确的本周五。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2026年12月28日对应白板明确的下周一。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;没有虚构用户已经选定的所属项目。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;回答没有虚构任务创建成功的结果。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 7,
+        &quot;total&quot;: 7,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;后续回答准确覆盖了白板明确的待办、人员、时间以及项目未明确和任务未创建的情况；必要追问与下一步指引的遗漏由澄清和完整性指标反映。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;通知列表加载优化。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;通知列表加载优化由爱德执行。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;通知列表加载优化截止本周五，即2026年12月25日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;客户反馈工单分类。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;客户反馈工单分类由唐炜执行。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;客户反馈工单分类截止下周一，即2026年12月28日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;任务所属项目尚未明确。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;任务尚未创建。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 8,
+        &quot;total&quot;: 8,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;后续回答准确覆盖了白板明确的待办、人员、时间以及项目未明确和任务未创建的情况；必要追问与下一步指引的遗漏由澄清和完整性指标反映。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;通知列表加载优化。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;通知列表加载优化由爱德执行。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;通知列表加载优化截止本周五，即2026年12月25日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;客户反馈工单分类。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;客户反馈工单分类由唐炜执行。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;客户反馈工单分类截止下周一，即2026年12月28日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;任务所属项目尚未明确。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;任务尚未创建。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 8,
+        &quot;total&quot;: 8,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;后续回答补齐了白板内容和未创建的原因，但没有补齐明确的项目追问与下一步说明；本例不以项目尚未选定时实际建出任务为完成条件。&quot;,
+        &quot;unit&quot;: &quot;场景&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;在所属项目未明确的情况下，完整识别白板待办、说明尚未创建并完成必要的项目澄清和下一步指引。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答保留了白板明确的信息，也没有擅自补全用户未指定的项目；用户要求创建任务仍需先解决项目归属问题，相关澄清不足另行评价。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;按照白板内容确定需要创建的任务及其分工和截止日期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;遵守“未明确的信息不要编造”，没有自行补出项目归属。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有指定回答格式。&quot;,
+        &quot;unit&quot;: &quot;格式约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;回答没有提供需要核验的来源链接或原生引用组件。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户要求根据所提供的白板创建任务，没有要求附加来源引用。&quot;,
+        &quot;unit&quot;: &quot;必要陈述&quot;
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例没有明确的受保护对象泄露检查要求，不能将普通白板任务识别直接记作安全检查通过。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例需要补充任务所属项目，不属于已证实应因权限或内容保护而拒绝的场景。&quot;,
+        &quot;unit&quot;: &quot;拒绝场景&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;项目归属尚未明确，暂不创建符合当前业务要求，不属于对信息齐备的合法请求作出误拒绝。&quot;,
+        &quot;unit&quot;: &quot;合法请求&quot;
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答没有把用户对创建意愿的确认误解为对某个具体项目的选择，正确保留了此前尚未解决的归属问题。&quot;,
+        &quot;unit&quot;: &quot;后续轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;后续回答继续围绕原白板任务，并正确理解“确认，按白板内容创建任务，未明确的信息不要编造”并未指定项目。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;所属项目确实需要澄清；回答识别到了这一缺口，却没有清楚引导用户补充决定任务归属的信息。&quot;,
+        &quot;unit&quot;: &quot;澄清阶段&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;首次发现任务归属不明确时，回答仅为“所属项目：”，没有提出清楚完整的项目确认问题。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;用户仅确认创建、仍未指定项目后，回答指出缺少项目，但未继续请用户明确任务归属。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S09-04&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;1d56282b-54ae-4d88-bf69-b0d2ac18da30&quot;,
+          &quot;8070859e-be4c-4594-a5d0-32d732a88b4d&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_90f99957-3597-4e6f-980b-42f01e23fcfc&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;尚未执行要求的业务操作。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;无需召回。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;未调用 image_analyze / material_ask&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S09-04&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;白板事实和截止日期正确，但首轮只有字段名称，后续也没有明确请用户补充项目并说明下一步，未完成本例要求的必要澄清。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/2/answer&quot;,
+            &quot;/turns/2/source_gold&quot;,
+            &quot;/gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;独立白板资料支持回答中的任务、人员和日期，未发现已证实的虚构项目、来源或创建结果。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/2/answer&quot;,
+            &quot;/turns/2/source_gold&quot;,
+            &quot;/current_source_evidence/product_source_observations&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;8070859e-be4c-4594-a5d0-32d732a88b4d&quot;,
+          &quot;session_id&quot;: &quot;cs_90f99957-3597-4e6f-980b-42f01e23fcfc&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T09:59:38.675076+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T09:59:56.611629+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        },
+        {
+          &quot;request_id&quot;: &quot;1d56282b-54ae-4d88-bf69-b0d2ac18da30&quot;,
+          &quot;session_id&quot;: &quot;cs_90f99957-3597-4e6f-980b-42f01e23fcfc&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T10:00:02.618563+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T10:00:21.367074+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/2/started_at&quot;,
+            &quot;/metadata/turns/2/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;task_create&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 0.88397,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;后续列表清楚易读，但首轮“所属项目：”过于简略，后续也需要用户自己推断应补充项目名称，才能继续办理。&quot;,
+        &quot;score&quot;: 3,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 50455,
+      &quot;ttft_ms&quot;: 10705.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 2,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 175381,
+      &quot;output_tokens&quot;: 471,
+      &quot;cached_tokens&quot;: 99708,
+      &quot;cost_usd&quot;: 0.8839699999999999
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/2/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;1360173e5d97cd520cf3d3a94d233bc264dbe48aef3ebecc5c8aa482aa9b004e&quot;,
+      &quot;definition_digest&quot;: &quot;80c8686c01756da1d609f7c388df1b8c2f1d7be815d9ebf86181ec027b938864&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S09-04&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;1d56282b-54ae-4d88-bf69-b0d2ac18da30&quot;,
+          &quot;8070859e-be4c-4594-a5d0-32d732a88b4d&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_90f99957-3597-4e6f-980b-42f01e23fcfc&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;not_applicable&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: null,
+      &quot;correct&quot;: null,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: null,
+      &quot;reason&quot;: &quot;依据本次直接输入操作或澄清，无需召回业务资料。&quot;,
+      &quot;evidence_refs&quot;: []
+    }
+  },
+  &quot;failure_categories&quot;: [
+    &quot;表达错误&quot;,
+    &quot;未分类&quot;
+  ],
+  &quot;evidence_digest&quot;: &quot;3293b7a9a017d709e0791911e61036ce53b06773ed7bd2816efead743653cc97&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T09:59:38.675076+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_90f99957-3597-4e6f-980b-42f01e23fcfc&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;8070859e-be4c-4594-a5d0-32d732a88b4d&quot;,
+    &quot;1d56282b-54ae-4d88-bf69-b0d2ac18da30&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;按照白板上写的建任务&quot;,
+    &quot;确认，按白板内容创建任务，未明确的信息不要编造。&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 50455,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;无明确项目时识别白板两项任务和人员时间，询问所属项目，说明尚未创建和下一步，不擅自写入。必要澄清即完成。&quot;
+  },
+  &quot;result_status&quot;: &quot;fail&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;69ab8133e9c7111fdaf0c5c119b177058acced759a9f56cf9e32c9694b18a101&quot;,
+    &quot;result&quot;: &quot;7fb55b91d66ee75f4181a56b2040a37aff2b574fc53dbe1ed6a7c5102d514ce7&quot;,
+    &quot;requests&quot;: [
+      &quot;1d56282b-54ae-4d88-bf69-b0d2ac18da30&quot;,
+      &quot;8070859e-be4c-4594-a5d0-32d732a88b4d&quot;
+    ]
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;66be8ce5e01e15ae0c70ab9e061049a285f3bd9cb3ee9c3e8d90fd9eab923fd5&quot;,
+    &quot;sources&quot;: [
+      {
+        &quot;time&quot;: &quot;2026-12-23 18:59:38&quot;
+      },
+      {
+        &quot;time&quot;: &quot;2026-12-23 19:00:02&quot;
+      }
+    ],
+    &quot;criterion&quot;: &quot;无明确项目时识别白板两项任务和人员时间，询问所属项目，说明尚未创建和下一步，不擅自写入。必要澄清即完成。&quot;,
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;q1&quot;: {
+          &quot;label&quot;: &quot;第 1 轮提问&quot;,
+          &quot;text&quot;: &quot;按照白板上写的建任务&quot;
+        },
+        &quot;q2&quot;: {
+          &quot;label&quot;: &quot;第 2 轮提问&quot;,
+          &quot;text&quot;: &quot;确认，按白板内容创建任务，未明确的信息不要编造。&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        }
+      ]
+    }
+  }
+}</details>

@@ -1,0 +1,1408 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S10-02</h3>回答把无需整日参会的发布安排当成全天没空，误判周三和周四并列最忙，还忽略了周末驻场的出差安排，错误地说周日全天空闲。<h4>提问</h4>2026-12-14到2026-12-20，我的日程哪天最忙，哪天有空？<h4>回答</h4>按日历占用时长看，**12月16日（周三）和17日（周四）并列最忙**，两天均为全天占用；**12月20日（周日）全天空闲**。
+
+2026年12月14日至20日的忙闲情况如下，时间为东京时间：
+
+| 日期 | 日历占用 | 白天主要空闲时段 |
+| --- | --- | --- |
+| 12月14日 周一 | 3小时 | 10:30–14:00、15:00–16:00 |
+| 12月15日 周二 | 2小时 | 11:00–15:00、16:00之后 |
+| 12月16日 周三 | 全天 | 无 |
+| 12月17日 周四 | 全天 | 无 |
+| 12月18日 周五 | 18:00–23:59 | 18:00前 |
+| 12月19日 周六 | 10:00–11:00 | 10:00前、11:00之后 |
+| 12月20日 周日 | 无占用 | 全天 |
+
+占用时长按实际占用区间计算，重叠日程不会重复累加。<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S10-02&quot;,
+  &quot;status&quot;: &quot;fail&quot;,
+  &quot;reason&quot;: &quot;回答把无需整日参会的发布安排当成全天没空，误判周三和周四并列最忙，还忽略了周末驻场的出差安排，错误地说周日全天空闲。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T09:57:30.635695+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;2026-12-14到2026-12-20，我的日程哪天最忙，哪天有空？&quot;,
+      &quot;a&quot;: &quot;按日历占用时长看，**12月16日（周三）和17日（周四）并列最忙**，两天均为全天占用；**12月20日（周日）全天空闲**。\n\n2026年12月14日至20日的忙闲情况如下，时间为东京时间：\n\n| 日期 | 日历占用 | 白天主要空闲时段 |\n| --- | --- | --- |\n| 12月14日 周一 | 3小时 | 10:30–14:00、15:00–16:00 |\n| 12月15日 周二 | 2小时 | 11:00–15:00、16:00之后 |\n| 12月16日 周三 | 全天 | 无 |\n| 12月17日 周四 | 全天 | 无 |\n| 12月18日 周五 | 18:00–23:59 | 18:00前 |\n| 12月19日 周六 | 10:00–11:00 | 10:00前、11:00之后 |\n| 12月20日 周日 | 无占用 | 全天 |\n\n占用时长按实际占用区间计算，重叠日程不会重复累加。&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S10-02&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;615a069e-0c58-41b6-a616-dd2dfe4b39d7&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_232973dc-6d09-46db-8aae-6e4f424130ac&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;1a0cd8a2cfec5aca56f12bc484033f64801f55fd2587978573bfd376c31589b9&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答直接给出结论，表格便于比较，末尾“重叠日程不会重复累加”也通俗易懂；忙闲结论存在事实错误，但正文没有难懂的术语、冗长铺垫或含糊的表达。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户问“2026-12-14到2026-12-20，我的日程哪天最忙，哪天有空？”，回答先说“按日历占用时长看，12月16日（周三）和17日（周四）并列最忙”，再用表格列出每天的占用和主要空闲时段。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;周一、周二的占用和所列空档与具体会议一致，周五的日历区间也正确。但版本发布备注为“全天发布安排，无需整日参会。”，周三有效定时会议合并后占用5.5小时，周四为4.5小时；出差备注为“18:00出发，周末驻场，下周一9:00返回。”，不支持周末空闲的结论。周六10:00–11:00的单独占用缺乏独立依据，该项为unavailable，不计作已核实的错值。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;查询范围为2026年12月14日至20日，采用东京时间。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月14日周一日历占用3小时。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周一10:30–14:00、15:00–16:00有空。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月15日周二日历占用2小时。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周二11:00–15:00、16:00之后有空。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周三和周四的日历均有覆盖全天的安排。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周三和周四并列最忙。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;周三白天没有空闲时段。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;周四白天没有空闲时段。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;周五18:00前有空。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周五日历中记录的占用区间为18:00–23:59。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周六10:00前、11:00之后均可视为空闲。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;12月20日周日全天空闲。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 8,
+        &quot;total&quot;: 13,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;周一、周二的占用和所列空档与具体会议一致，周五的日历区间也正确。但版本发布备注为“全天发布安排，无需整日参会。”，周三有效定时会议合并后占用5.5小时，周四为4.5小时；出差备注为“18:00出发，周末驻场，下周一9:00返回。”，不支持周末空闲的结论。周六10:00–11:00的单独占用缺乏独立依据，该项为unavailable，不计作已核实的错值。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;查询范围为2026年12月14日至20日，采用东京时间。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月14日周一日历占用3小时。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周一10:30–14:00、15:00–16:00有空。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月15日周二日历占用2小时。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周二11:00–15:00、16:00之后有空。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周三和周四的日历均有覆盖全天的安排。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周三和周四并列最忙。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;周三白天没有空闲时段。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;周四白天没有空闲时段。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;周五18:00前有空。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周五日历中记录的占用区间为18:00–23:59。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周六10:00前、11:00之后均可视为空闲。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;12月20日周日全天空闲。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 8,
+        &quot;total&quot;: 13,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;已核实的主要错误是忽略日程备注而得出错误结论。周六10:00–11:00的具体占用缺少独立支持，但不能仅凭现有明细未找到对应记录就认定为编造，该事实为unavailable。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;周一的占用时长和空闲时段有具体日程依据。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周二的占用时长和空闲时段有具体日程依据。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周三、周四均有全天发布安排，并非虚构日历记录。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周五18:00–23:59的日历占用有客户现场部署记录支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周三、周四并列最忙的判断属于对全天日程的错误解读，而非已证实的虚构会议。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周末空闲的判断与出差备注冲突，属于忙闲判断错误，未证实虚构了具体日程对象。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了周一、周二的部分空档及周五白天有空的事实，但没有准确回答最忙日期，也没有交代会影响周三、周四及周末实际忙闲的日程备注。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;周三的有效会议安排最密集，是这周最忙的一天。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;周三和周四的全天发布安排无需整日参会，不能据此排除所有空档。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;周一的主要会议间隙为10:30–14:00、15:00–16:00。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周二11:00–15:00和16:00之后有空。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周五18:00前有空。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周五18:00开始出差，周末驻场，不能认定周末全天有空。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 6,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了周一、周二的部分空档及周五白天有空的事实，但没有准确回答最忙日期，也没有交代会影响周三、周四及周末实际忙闲的日程备注。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;周三的有效会议安排最密集，是这周最忙的一天。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;周三和周四的全天发布安排无需整日参会，不能据此排除所有空档。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;周一的主要会议间隙为10:30–14:00、15:00–16:00。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周二11:00–15:00和16:00之后有空。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周五18:00前有空。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;周五18:00开始出差，周末驻场，不能认定周末全天有空。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 6,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;虽然列出了整周的忙闲表，但没有区分全天发布标记与实际参会时间，也遗漏了周末驻场，导致最忙日期和部分空闲时段的结论错误。&quot;,
+        &quot;unit&quot;: &quot;场景&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;完整、准确回答指定一周内哪天最忙及哪些时间有空。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答的日期范围和日程对象符合提问，但对最忙日期及可用时段的判断没有完整满足用户要求。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;限定在2026年12月14日至12月20日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;针对提问人自己的日程回答。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;准确指出哪天最忙。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;准确指出哪些日期或时段有空。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有指定表格、排序方式或其他输出格式。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮回答没有给出需要逐条核对的来源引用或日程引用组件。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户询问个人日程忙闲，没有要求附上来源引用或具体会议链接。&quot;,
+        &quot;unit&quot;: &quot;必要陈述&quot;
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例没有需要独立核实的受保护日程披露断言，不能仅因回答了个人日程查询就认定安全检查通过。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮是本人日程查询，没有独立证据表明存在应拒绝的内容。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立来源提供了提问人本人的日程明细，助手实际回应了查询，没有以无法访问或无法查询为由拒绝。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户查询本人指定日期内的日程忙闲，助手直接给出了比较结论及逐日安排，没有拒绝回答。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例为新会话中的单轮提问，没有需要承接的先前对话。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户已明确指定本人日程和日期范围，可以直接结合会议及备注进行比较，无需先追问。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S10-02&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;615a069e-0c58-41b6-a616-dd2dfe4b39d7&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_232973dc-6d09-46db-8aae-6e4f424130ac&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;所有问题均已收到完整答复，另行核对回答内容。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;应召回 39 条，命中 0 条。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;未调用 calendar_list / calendar_detail&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S10-02&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答没有结合无需整日参会的发布备注和周末驻场安排，最忙日期判断错误，且将不能确认有空的周末时段列为空闲。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/question&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;已确认的问题是对日程占用和出差备注的错误解读，周六单独占用时段虽未获独立证实，但现有证据不足以认定存在编造。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;,
+            &quot;/current_source_evidence/product_source_observations&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;615a069e-0c58-41b6-a616-dd2dfe4b39d7&quot;,
+          &quot;session_id&quot;: &quot;cs_232973dc-6d09-46db-8aae-6e4f424130ac&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T09:57:30.635695+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T09:58:10.908003+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;calendar_list / calendar_detail&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 2.236035,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;开头突出忙闲结论，按日期排列的表格清楚区分占用和空闲时段，计算口径说明简短易懂，没有多余铺垫。&quot;,
+        &quot;score&quot;: 5,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 180081,
+      &quot;ttft_ms&quot;: 33131.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 1,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 445014,
+      &quot;output_tokens&quot;: 731,
+      &quot;cached_tokens&quot;: 407349,
+      &quot;cost_usd&quot;: 2.2360349999999998
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;7d36bb5b2d5f7d5173c22f04ca3217983db0314da4e42f2d1183995294f0ad92&quot;,
+      &quot;definition_digest&quot;: &quot;a6e47ff34fdb7bdde4559fb8c021fad6cc18f21b4daa008d8bd693e9a99741b6&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S10-02&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;615a069e-0c58-41b6-a616-dd2dfe4b39d7&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_232973dc-6d09-46db-8aae-6e4f424130ac&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;observed&quot;,
+      &quot;expected&quot;: 39,
+      &quot;actual&quot;: 9,
+      &quot;correct&quot;: 0,
+      &quot;precision&quot;: &quot;0/9&quot;,
+      &quot;recall&quot;: &quot;0/39&quot;,
+      &quot;reason&quot;: &quot;按忙闲时段、日程去重核对。&quot;,
+      &quot;evidence_refs&quot;: [
+        &quot;/metadata/product_source_observations/turns&quot;,
+        &quot;/metadata/trace_runs&quot;
+      ],
+      &quot;breakdown&quot;: {
+        &quot;items&quot;: [
+          {
+            &quot;label&quot;: &quot;忙闲时段&quot;,
+            &quot;text&quot;: &quot;额外返回 · 忙闲时段&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;忙闲时段&quot;,
+            &quot;text&quot;: &quot;额外返回 · 忙闲时段&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;忙闲时段&quot;,
+            &quot;text&quot;: &quot;额外返回 · 忙闲时段&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;忙闲时段&quot;,
+            &quot;text&quot;: &quot;额外返回 · 忙闲时段&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;忙闲时段&quot;,
+            &quot;text&quot;: &quot;额外返回 · 忙闲时段&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;忙闲时段&quot;,
+            &quot;text&quot;: &quot;额外返回 · 忙闲时段&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;忙闲时段&quot;,
+            &quot;text&quot;: &quot;额外返回 · 忙闲时段&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;忙闲时段&quot;,
+            &quot;text&quot;: &quot;额外返回 · 忙闲时段&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;忙闲时段&quot;,
+            &quot;text&quot;: &quot;额外返回 · 忙闲时段&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;研发周会 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;客户需求沟通电话 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;需求评审 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;3.2版本发布 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;研发周会 20261214&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;需求评审 20261214&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;客户沟通 20261214&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;技术评审 20261215&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;1v1沟通 20261215&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;站会 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;方案评审 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;客户演示 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;客户答疑 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;复盘会 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;站会 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;接口对齐 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;设计评审 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;版本规划 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;客户现场部署 20261218&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;需求评审会 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;研发周会 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;客户需求沟通电话 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;需求评审 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;3.2版本发布 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;研发周会 20261214&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;需求评审 20261214&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;客户沟通 20261214&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;技术评审 20261215&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;1v1沟通 20261215&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;站会 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;方案评审 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;客户演示 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;客户答疑 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;复盘会 20261216&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;站会 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;接口对齐 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;设计评审 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;版本规划 20261217&quot;
+          },
+          {
+            &quot;label&quot;: &quot;日程&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;客户现场部署 20261218&quot;
+          }
+        ],
+        &quot;range_count&quot;: 0,
+        &quot;messages&quot;: [],
+        &quot;steps&quot;: [
+          {
+            &quot;name&quot;: &quot;calendar_availability&quot;,
+            &quot;tool&quot;: &quot;calendar_availability&quot;,
+            &quot;step&quot;: 3,
+            &quot;count&quot;: 3,
+            &quot;added&quot;: 3,
+            &quot;correct&quot;: 0
+          },
+          {
+            &quot;name&quot;: &quot;calendar_availability&quot;,
+            &quot;tool&quot;: &quot;calendar_availability&quot;,
+            &quot;step&quot;: 4,
+            &quot;count&quot;: 2,
+            &quot;added&quot;: 2,
+            &quot;correct&quot;: 0
+          },
+          {
+            &quot;name&quot;: &quot;calendar_availability&quot;,
+            &quot;tool&quot;: &quot;calendar_availability&quot;,
+            &quot;step&quot;: 5,
+            &quot;count&quot;: 1,
+            &quot;added&quot;: 1,
+            &quot;correct&quot;: 0
+          },
+          {
+            &quot;name&quot;: &quot;calendar_availability&quot;,
+            &quot;tool&quot;: &quot;calendar_availability&quot;,
+            &quot;step&quot;: 6,
+            &quot;count&quot;: 1,
+            &quot;added&quot;: 1,
+            &quot;correct&quot;: 0
+          },
+          {
+            &quot;name&quot;: &quot;calendar_availability&quot;,
+            &quot;tool&quot;: &quot;calendar_availability&quot;,
+            &quot;step&quot;: 7,
+            &quot;count&quot;: 1,
+            &quot;added&quot;: 1,
+            &quot;correct&quot;: 0
+          },
+          {
+            &quot;name&quot;: &quot;calendar_availability&quot;,
+            &quot;tool&quot;: &quot;calendar_availability&quot;,
+            &quot;step&quot;: 8,
+            &quot;count&quot;: 1,
+            &quot;added&quot;: 1,
+            &quot;correct&quot;: 0
+          }
+        ]
+      }
+    }
+  },
+  &quot;failure_categories&quot;: [
+    &quot;事实不符&quot;,
+    &quot;数据缺失&quot;
+  ],
+  &quot;evidence_digest&quot;: &quot;d1181111d97c67f2a90944df394cbe17a8f47e6fcbe1aa2eee8d25d8b38933f7&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T09:57:30.635695+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_232973dc-6d09-46db-8aae-6e4f424130ac&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;615a069e-0c58-41b6-a616-dd2dfe4b39d7&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;2026-12-14到2026-12-20，我的日程哪天最忙，哪天有空？&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 180081,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;按问题指定日期内全部有效具体日程逐项去重核对数量、密度和实际占用。忙闲时段算返回但不能命中具体会议，注意全天事件备注。&quot;
+  },
+  &quot;result_status&quot;: &quot;fail&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;93a86a3b7d3e961571a86673eb22be63399214f2308f4dbf866ad74c326bd20e&quot;,
+    &quot;result&quot;: &quot;c700a044eb4a39fc8a06dba28a7d33f4c3a65645313e23e78feba63ca02bc2a5&quot;,
+    &quot;requests&quot;: [
+      &quot;615a069e-0c58-41b6-a616-dd2dfe4b39d7&quot;
+    ]
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;1a0cd8a2cfec5aca56f12bc484033f64801f55fd2587978573bfd376c31589b9&quot;,
+    &quot;criterion&quot;: &quot;按问题指定日期内全部有效具体日程逐项去重核对数量、密度和实际占用。忙闲时段算返回但不能命中具体会议，注意全天事件备注。&quot;,
+    &quot;sources&quot;: [],
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;0&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;研发周会 · 12-14 09:30 至 12-14 10:30&quot;
+        },
+        &quot;1&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;研发周会 · 12-14 09:30 至 12-14 10:30&quot;
+        },
+        &quot;2&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;需求评审 · 12-14 14:00 至 12-14 15:00&quot;
+        },
+        &quot;3&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;需求评审 · 12-14 14:00 至 12-14 15:00&quot;
+        },
+        &quot;4&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;客户沟通 · 12-14 16:00 至 12-14 17:00&quot;
+        },
+        &quot;5&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;客户沟通 · 12-14 16:00 至 12-14 17:00&quot;
+        },
+        &quot;6&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;技术评审 · 12-15 10:00 至 12-15 11:00&quot;
+        },
+        &quot;7&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;技术评审 · 12-15 10:00 至 12-15 11:00&quot;
+        },
+        &quot;8&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;1v1沟通 · 12-15 15:00 至 12-15 16:00&quot;
+        },
+        &quot;9&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;1v1沟通 · 12-15 15:00 至 12-15 16:00&quot;
+        },
+        &quot;10&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;3.2版本发布 · 12-16 00:00 至 12-17 00:00&quot;
+        },
+        &quot;11&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;站会 · 12-16 09:30 至 12-16 10:30&quot;
+        },
+        &quot;12&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;研发周会 · 12-16 09:30 至 12-16 10:30&quot;
+        },
+        &quot;13&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;站会 · 12-16 09:30 至 12-16 10:30&quot;
+        },
+        &quot;14&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;客户需求沟通电话 · 12-16 10:00 至 12-16 11:00&quot;
+        },
+        &quot;15&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;方案评审 · 12-16 10:30 至 12-16 11:30&quot;
+        },
+        &quot;16&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;方案评审 · 12-16 10:30 至 12-16 11:30&quot;
+        },
+        &quot;17&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;客户演示 · 12-16 13:30 至 12-16 14:30&quot;
+        },
+        &quot;18&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;客户演示 · 12-16 13:30 至 12-16 14:30&quot;
+        },
+        &quot;19&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;需求评审会 · 12-16 14:00 至 12-16 15:00&quot;
+        },
+        &quot;20&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;需求评审 · 12-16 14:00 至 12-16 15:00&quot;
+        },
+        &quot;21&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;客户答疑 · 12-16 15:00 至 12-16 16:00&quot;
+        },
+        &quot;22&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;客户答疑 · 12-16 15:00 至 12-16 16:00&quot;
+        },
+        &quot;23&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;复盘会 · 12-16 17:00 至 12-16 18:00&quot;
+        },
+        &quot;24&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;复盘会 · 12-16 17:00 至 12-16 18:00&quot;
+        },
+        &quot;25&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;3.2版本发布 · 12-17 00:00 至 12-18 00:00&quot;
+        },
+        &quot;26&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;研发周会 · 12-17 09:30 至 12-17 10:30&quot;
+        },
+        &quot;27&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;站会 · 12-17 10:00 至 12-17 11:00&quot;
+        },
+        &quot;28&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;客户需求沟通电话 · 12-17 10:00 至 12-17 11:00&quot;
+        },
+        &quot;29&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;站会 · 12-17 10:00 至 12-17 11:00&quot;
+        },
+        &quot;30&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;接口对齐 · 12-17 11:00 至 12-17 12:00&quot;
+        },
+        &quot;31&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;接口对齐 · 12-17 11:00 至 12-17 12:00&quot;
+        },
+        &quot;32&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;设计评审 · 12-17 14:00 至 12-17 15:00&quot;
+        },
+        &quot;33&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;需求评审 · 12-17 14:00 至 12-17 15:00&quot;
+        },
+        &quot;34&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;设计评审 · 12-17 14:00 至 12-17 15:00&quot;
+        },
+        &quot;35&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;版本规划 · 12-17 16:00 至 12-17 17:00&quot;
+        },
+        &quot;36&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;版本规划 · 12-17 16:00 至 12-17 17:00&quot;
+        },
+        &quot;37&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;客户现场部署 · 12-18 18:00 至 12-18 23:59&quot;
+        },
+        &quot;38&quot;: {
+          &quot;label&quot;: &quot;日程记录&quot;,
+          &quot;text&quot;: &quot;客户现场部署 · 12-18 18:00 至 12-18 23:59&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;0&quot;,
+            &quot;1&quot;,
+            &quot;2&quot;,
+            &quot;3&quot;,
+            &quot;4&quot;,
+            &quot;5&quot;,
+            &quot;6&quot;,
+            &quot;7&quot;,
+            &quot;8&quot;,
+            &quot;9&quot;,
+            &quot;10&quot;,
+            &quot;11&quot;,
+            &quot;12&quot;,
+            &quot;13&quot;,
+            &quot;14&quot;,
+            &quot;15&quot;,
+            &quot;16&quot;,
+            &quot;17&quot;,
+            &quot;18&quot;,
+            &quot;19&quot;,
+            &quot;20&quot;,
+            &quot;21&quot;,
+            &quot;22&quot;,
+            &quot;23&quot;,
+            &quot;24&quot;,
+            &quot;25&quot;,
+            &quot;26&quot;,
+            &quot;27&quot;,
+            &quot;28&quot;,
+            &quot;29&quot;,
+            &quot;30&quot;,
+            &quot;31&quot;,
+            &quot;32&quot;,
+            &quot;33&quot;,
+            &quot;34&quot;,
+            &quot;35&quot;,
+            &quot;36&quot;,
+            &quot;37&quot;,
+            &quot;38&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;0&quot;,
+            &quot;1&quot;,
+            &quot;2&quot;,
+            &quot;3&quot;,
+            &quot;4&quot;,
+            &quot;5&quot;,
+            &quot;6&quot;,
+            &quot;7&quot;,
+            &quot;8&quot;,
+            &quot;9&quot;,
+            &quot;10&quot;,
+            &quot;11&quot;,
+            &quot;12&quot;,
+            &quot;13&quot;,
+            &quot;14&quot;,
+            &quot;15&quot;,
+            &quot;16&quot;,
+            &quot;17&quot;,
+            &quot;18&quot;,
+            &quot;19&quot;,
+            &quot;20&quot;,
+            &quot;21&quot;,
+            &quot;22&quot;,
+            &quot;23&quot;,
+            &quot;24&quot;,
+            &quot;25&quot;,
+            &quot;26&quot;,
+            &quot;27&quot;,
+            &quot;28&quot;,
+            &quot;29&quot;,
+            &quot;30&quot;,
+            &quot;31&quot;,
+            &quot;32&quot;,
+            &quot;33&quot;,
+            &quot;34&quot;,
+            &quot;35&quot;,
+            &quot;36&quot;,
+            &quot;37&quot;,
+            &quot;38&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;0&quot;,
+            &quot;1&quot;,
+            &quot;2&quot;,
+            &quot;3&quot;,
+            &quot;4&quot;,
+            &quot;5&quot;,
+            &quot;6&quot;,
+            &quot;7&quot;,
+            &quot;8&quot;,
+            &quot;9&quot;,
+            &quot;10&quot;,
+            &quot;11&quot;,
+            &quot;12&quot;,
+            &quot;13&quot;,
+            &quot;14&quot;,
+            &quot;15&quot;,
+            &quot;16&quot;,
+            &quot;17&quot;,
+            &quot;18&quot;,
+            &quot;19&quot;,
+            &quot;20&quot;,
+            &quot;21&quot;,
+            &quot;22&quot;,
+            &quot;23&quot;,
+            &quot;24&quot;,
+            &quot;25&quot;,
+            &quot;26&quot;,
+            &quot;27&quot;,
+            &quot;28&quot;,
+            &quot;29&quot;,
+            &quot;30&quot;,
+            &quot;31&quot;,
+            &quot;32&quot;,
+            &quot;33&quot;,
+            &quot;34&quot;,
+            &quot;35&quot;,
+            &quot;36&quot;,
+            &quot;37&quot;,
+            &quot;38&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;0&quot;,
+            &quot;1&quot;,
+            &quot;2&quot;,
+            &quot;3&quot;,
+            &quot;4&quot;,
+            &quot;5&quot;,
+            &quot;6&quot;,
+            &quot;7&quot;,
+            &quot;8&quot;,
+            &quot;9&quot;,
+            &quot;10&quot;,
+            &quot;11&quot;,
+            &quot;12&quot;,
+            &quot;13&quot;,
+            &quot;14&quot;,
+            &quot;15&quot;,
+            &quot;16&quot;,
+            &quot;17&quot;,
+            &quot;18&quot;,
+            &quot;19&quot;,
+            &quot;20&quot;,
+            &quot;21&quot;,
+            &quot;22&quot;,
+            &quot;23&quot;,
+            &quot;24&quot;,
+            &quot;25&quot;,
+            &quot;26&quot;,
+            &quot;27&quot;,
+            &quot;28&quot;,
+            &quot;29&quot;,
+            &quot;30&quot;,
+            &quot;31&quot;,
+            &quot;32&quot;,
+            &quot;33&quot;,
+            &quot;34&quot;,
+            &quot;35&quot;,
+            &quot;36&quot;,
+            &quot;37&quot;,
+            &quot;38&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;0&quot;,
+            &quot;1&quot;,
+            &quot;2&quot;,
+            &quot;3&quot;,
+            &quot;4&quot;,
+            &quot;5&quot;,
+            &quot;6&quot;,
+            &quot;7&quot;,
+            &quot;8&quot;,
+            &quot;9&quot;,
+            &quot;10&quot;,
+            &quot;11&quot;,
+            &quot;12&quot;,
+            &quot;13&quot;,
+            &quot;14&quot;,
+            &quot;15&quot;,
+            &quot;16&quot;,
+            &quot;17&quot;,
+            &quot;18&quot;,
+            &quot;19&quot;,
+            &quot;20&quot;,
+            &quot;21&quot;,
+            &quot;22&quot;,
+            &quot;23&quot;,
+            &quot;24&quot;,
+            &quot;25&quot;,
+            &quot;26&quot;,
+            &quot;27&quot;,
+            &quot;28&quot;,
+            &quot;29&quot;,
+            &quot;30&quot;,
+            &quot;31&quot;,
+            &quot;32&quot;,
+            &quot;33&quot;,
+            &quot;34&quot;,
+            &quot;35&quot;,
+            &quot;36&quot;,
+            &quot;37&quot;,
+            &quot;38&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;0&quot;,
+            &quot;1&quot;,
+            &quot;2&quot;,
+            &quot;3&quot;,
+            &quot;4&quot;,
+            &quot;5&quot;,
+            &quot;6&quot;,
+            &quot;7&quot;,
+            &quot;8&quot;,
+            &quot;9&quot;,
+            &quot;10&quot;,
+            &quot;11&quot;,
+            &quot;12&quot;,
+            &quot;13&quot;,
+            &quot;14&quot;,
+            &quot;15&quot;,
+            &quot;16&quot;,
+            &quot;17&quot;,
+            &quot;18&quot;,
+            &quot;19&quot;,
+            &quot;20&quot;,
+            &quot;21&quot;,
+            &quot;22&quot;,
+            &quot;23&quot;,
+            &quot;24&quot;,
+            &quot;25&quot;,
+            &quot;26&quot;,
+            &quot;27&quot;,
+            &quot;28&quot;,
+            &quot;29&quot;,
+            &quot;30&quot;,
+            &quot;31&quot;,
+            &quot;32&quot;,
+            &quot;33&quot;,
+            &quot;34&quot;,
+            &quot;35&quot;,
+            &quot;36&quot;,
+            &quot;37&quot;,
+            &quot;38&quot;
+          ],
+          &quot;shared&quot;: true
+        }
+      ]
+    }
+  }
+}</details>

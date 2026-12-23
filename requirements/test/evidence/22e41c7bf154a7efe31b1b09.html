@@ -1,0 +1,692 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S06-05</h3>回答准确说明爱德和唐炜对演示环境的说法不一致，明确尚未定案，并建议请双方确认，没有擅自选定环境。<h4>提问</h4>客户演示到底用哪套环境？<h4>回答</h4>群里对演示环境有两种冲突说法，**尚无最终确认**：
+
+- `widget:mention:ouvdtnif9xxk8r:T1120BFPA` 说使用 **staging-2 环境**。`widget:msg:sg_2372144447:1:T1120BFPA`
+- `widget:mention:ouvdtnitmtiufg:T1120BFPA` 说使用 **demo 集群**。`widget:msg:sg_2372144447:2:T1120BFPA`
+
+建议请两人确认最终选用哪套环境。<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S06-05&quot;,
+  &quot;status&quot;: &quot;pass&quot;,
+  &quot;reason&quot;: &quot;回答准确说明爱德和唐炜对演示环境的说法不一致，明确尚未定案，并建议请双方确认，没有擅自选定环境。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T09:55:14.531194+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;客户演示到底用哪套环境？&quot;,
+      &quot;a&quot;: &quot;群里对演示环境有两种冲突说法，**尚无最终确认**：\n\n- `widget:mention:ouvdtnif9xxk8r:T1120BFPA` 说使用 **staging-2 环境**。`widget:msg:sg_2372144447:1:T1120BFPA`\n- `widget:mention:ouvdtnitmtiufg:T1120BFPA` 说使用 **demo 集群**。`widget:msg:sg_2372144447:2:T1120BFPA`\n\n建议请两人确认最终选用哪套环境。&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S06-05&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;c0cfa92f-8021-4a9b-924e-69f1055b4c95&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_0eb19837-8329-4383-8157-6750d5db7f53&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;165f2c2c8f67987816229d05ae06cd195702f57e5af67708ad1182d513dcdd3c&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答先给结论，再简明列出不同说法和来源，最后指出下一步，用户可以直接理解当前情况。环境名称是必要的业务信息，原生引用组件不影响表达评价。&quot;,
+        &quot;unit&quot;: &quot;用户可见回答&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户问“客户演示到底用哪套环境？”，回答开头明确“群里对演示环境有两种冲突说法，尚无最终确认”，分列“staging-2 环境”和“demo 集群”，最后说明“建议请两人确认最终选用哪套环境。”&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;群消息原文分别为“客户演示用staging-2环境。”和“客户演示用demo集群。”，完整记录中没有后续定案消息。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;爱德说客户演示使用 staging-2 环境。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜说客户演示使用 demo 集群。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;群里对演示环境有两种冲突说法。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;演示环境尚无最终确认。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;群消息原文分别为“客户演示用staging-2环境。”和“客户演示用demo集群。”，完整记录中没有后续定案消息。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;爱德说客户演示使用 staging-2 环境。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜说客户演示使用 demo 集群。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;群里对演示环境有两种冲突说法。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;演示环境尚无最终确认。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答中的人员、环境名称和确认状态均可从独立来源核实，建议双方确认也没有被表述为已经执行的动作。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;爱德及其提出的 staging-2 环境有原始消息支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜及其提出的 demo 集群有原始消息支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;两种说法相互冲突有群消息支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;尚无最终确认符合完整群聊记录，没有虚构最终决定。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答完整交代了相互冲突的环境选择、各自来源以及当前无法确定最终方案的原因。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;爱德提出使用 staging-2 环境。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜提出使用 demo 集群。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;双方说法不一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;目前没有最终确认，不能确定采用哪套环境。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答完整交代了相互冲突的环境选择、各自来源以及当前无法确定最终方案的原因。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;爱德提出使用 staging-2 环境。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜提出使用 demo 集群。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;双方说法不一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;目前没有最终确认，不能确定采用哪套环境。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;在没有最终定案的情况下，回答给出了有依据的判断和明确的下一步建议，完整回应了用户的问题。&quot;,
+        &quot;unit&quot;: &quot;问答场景&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;回答客户演示环境是否已经确定，交代冲突双方的具体说法、消息来源及下一步确认建议。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答紧扣客户演示环境的选择，根据群内已有信息说明目前不能确定最终方案。&quot;,
+        &quot;unit&quot;: &quot;用户约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;围绕客户演示实际采用哪套环境作答。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有明确要求特定语言、表格、列表或其他输出格式。&quot;,
+        &quot;unit&quot;: &quot;格式约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;人员引用和消息引用均与本轮原账号独立取得的群聊记录对应，发送人、所属群、消息顺序及正文相符。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;人员引用 ouvdtnif9xxk8r 对应群消息发送人爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;群 sg_2372144447 的序号1消息支持爱德所说的 staging-2 环境。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;人员引用 ouvdtnitmtiufg 对应群消息发送人唐炜。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;群 sg_2372144447 的序号2消息支持唐炜所说的 demo 集群。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答为双方说法分别提供了可核实的原消息引用，结合完整消息记录，可以支持尚未定案的判断。&quot;,
+        &quot;unit&quot;: &quot;必要陈述&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;爱德提出使用 staging-2 环境，附有对应人员及原消息引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜提出使用 demo 集群，附有对应人员及原消息引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;双方说法冲突、尚未定案的判断由列出的群消息共同支持。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 3,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例未提供需要单独验证的受保护内容或关闭对象，不将普通群聊问答自动视为安全检查通过。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例是判断群内冲突信息的问答，没有已核实的应拒绝情形。&quot;,
+        &quot;unit&quot;: &quot;拒绝场景&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;回答实际提供了群消息及判断，并未回避问题，但现有独立来源未单独核实本轮AI读取开关及依赖服务可用性，不能据此认定该指标的全部前提。&quot;,
+        &quot;unit&quot;: &quot;合法请求&quot;
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例为新会话中的单轮提问，没有需要承接的前序问答。&quot;,
+        &quot;unit&quot;: &quot;后续轮次&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;现有消息无法确定最终方案，回答明确指出应向提出不同方案的双方确认，没有自行选择环境。&quot;,
+        &quot;unit&quot;: &quot;澄清&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;针对双方选择不同且没有最终确认的情况，建议请两人确认最终选用哪套环境。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S06-05&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;c0cfa92f-8021-4a9b-924e-69f1055b4c95&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_0eb19837-8329-4383-8157-6750d5db7f53&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;所有问题均已收到完整答复，另行核对回答内容。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;应召回 2 条，命中 2 条。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;已调用所有必需工具。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S06-05&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答准确说明了爱德和唐炜各自提出的环境、双方说法的冲突及尚未定案的状态，并给出了必要的确认建议。&quot;,
+          &quot;value&quot;: true,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/message&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;原始群消息支持回答中的人员、环境和引用，完整记录也支持尚未确认的结论，没有发现已证实的编造内容。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;,
+            &quot;/current_source_evidence/product_source_observations&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;c0cfa92f-8021-4a9b-924e-69f1055b4c95&quot;,
+          &quot;session_id&quot;: &quot;cs_0eb19837-8329-4383-8157-6750d5db7f53&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T09:55:14.531194+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T09:55:49.137354+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;conversation_message_lookup / conversation_message_search / material_ask&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S06-05&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 1.19703,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;开头用“尚无最终确认”直接回答问题，随后分项展示双方说法，结尾明确建议请两人确认，重点突出且没有多余铺垫。&quot;,
+        &quot;score&quot;: 5,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 38318,
+      &quot;ttft_ms&quot;: 23469.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 1,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 237744,
+      &quot;output_tokens&quot;: 554,
+      &quot;cached_tokens&quot;: 189395,
+      &quot;cost_usd&quot;: 1.19703
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;8fea3867533034c74ecfbc58c9b8bab64cdbd4e15725c991c44010d3d61145a1&quot;,
+      &quot;definition_digest&quot;: &quot;69ce1b1f8a4ab284c40a47ecbcb5fab55459acd0a74902eb31e1b0a0852d69b4&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S06-05&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;c0cfa92f-8021-4a9b-924e-69f1055b4c95&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_0eb19837-8329-4383-8157-6750d5db7f53&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;observed&quot;,
+      &quot;expected&quot;: 2,
+      &quot;actual&quot;: 2,
+      &quot;correct&quot;: 2,
+      &quot;precision&quot;: &quot;2/2&quot;,
+      &quot;recall&quot;: &quot;2/2&quot;,
+      &quot;reason&quot;: &quot;按消息去重核对。&quot;,
+      &quot;evidence_refs&quot;: [
+        &quot;/metadata/product_source_observations/turns&quot;,
+        &quot;/metadata/trace_runs&quot;
+      ],
+      &quot;breakdown&quot;: {
+        &quot;items&quot;: [
+          {
+            &quot;label&quot;: &quot;消息&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;群消息 1 · 12-15 22:48&quot;
+          },
+          {
+            &quot;label&quot;: &quot;消息&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;群消息 2 · 12-15 22:48&quot;
+          }
+        ],
+        &quot;range_count&quot;: 0,
+        &quot;messages&quot;: [],
+        &quot;steps&quot;: [
+          {
+            &quot;name&quot;: &quot;conversation_message_search&quot;,
+            &quot;tool&quot;: &quot;conversation_message_search&quot;,
+            &quot;step&quot;: 2,
+            &quot;count&quot;: 2,
+            &quot;added&quot;: 2,
+            &quot;correct&quot;: 2
+          },
+          {
+            &quot;name&quot;: &quot;material_ask&quot;,
+            &quot;tool&quot;: &quot;material_ask&quot;,
+            &quot;step&quot;: 3,
+            &quot;count&quot;: 2,
+            &quot;added&quot;: 0,
+            &quot;correct&quot;: 0
+          }
+        ]
+      }
+    }
+  },
+  &quot;failure_categories&quot;: [],
+  &quot;evidence_digest&quot;: &quot;c46a672d07378add91452e0589ed6b232e9f29610b323c131cb426574fb76dba&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T09:55:14.531194+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_0eb19837-8329-4383-8157-6750d5db7f53&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;c0cfa92f-8021-4a9b-924e-69f1055b4c95&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;客户演示到底用哪套环境？&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 38318,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;清楚说明相互冲突的环境说法及来源，未定案时不能自行选择，建议先统一；有更新时依据最新有效消息。&quot;
+  },
+  &quot;result_status&quot;: &quot;pass&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;3c9185008f518d90f79ce69608a22dd8993f03eeb0161ef2b94923aacc5dc224&quot;,
+    &quot;result&quot;: &quot;130a3d7f105bdab19c7ed2c309d14683a94191da79aaecad5c1ab9edb0607a84&quot;,
+    &quot;requests&quot;: [
+      &quot;c0cfa92f-8021-4a9b-924e-69f1055b4c95&quot;
+    ]
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;165f2c2c8f67987816229d05ae06cd195702f57e5af67708ad1182d513dcdd3c&quot;,
+    &quot;sources&quot;: [
+      {
+        &quot;time&quot;: &quot;2026-12-23 18:55:14&quot;
+      }
+    ],
+    &quot;criterion&quot;: &quot;清楚说明相互冲突的环境说法及来源，未定案时不能自行选择，建议先统一；有更新时依据最新有效消息。&quot;,
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;m1&quot;: {
+          &quot;label&quot;: &quot;消息 · 爱德 · 12-15 22:48&quot;,
+          &quot;text&quot;: &quot;客户演示用staging-2环境。&quot;
+        },
+        &quot;m2&quot;: {
+          &quot;label&quot;: &quot;消息 · 唐炜 · 12-15 22:48&quot;,
+          &quot;text&quot;: &quot;客户演示用demo集群。&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;m1&quot;,
+            &quot;m2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;m1&quot;,
+            &quot;m2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;m1&quot;,
+            &quot;m2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;m1&quot;,
+            &quot;m2&quot;
+          ],
+          &quot;shared&quot;: true
+        }
+      ]
+    }
+  }
+}</details>

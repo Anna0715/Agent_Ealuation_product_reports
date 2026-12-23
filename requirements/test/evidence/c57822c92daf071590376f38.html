@@ -1,0 +1,1708 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S08-05</h3>回答归纳了环境、设计和客户联调等反复出现的问题，但没有按汇报统计各问题的提及次数，还漏掉了爱德在11月23日当周汇报中提到的测试环境不稳定。<h4>提问</h4>最近汇报里哪些问题被多次提到？<h4>回答</h4>最近汇报中反复出现的问题，主要集中在**测试环境、客户联调依赖、设计资源和合规材料**。以下按议题归并；同一问题出现在多份汇报中，不一定代表发生了多次独立事件。
+
+- **测试及联调环境不稳定**：`widget:mention:ouvdtnitmtiufg:T1120BFPA` 在 11 月 30 日提到测试服务器经常挂，12 月 1 日又称客户测试环境不稳定，SSO 联调多次中断；12 月 7 日还提到联调环境不可用。`widget:mention:ouvdtnif9xxk8r:T1120BFPA` 也在 11 月 30 日和 12 月 14 日提到测试环境不稳定。`widget:refs:report:2132839274096103424:T1120BFPA|report:2132839237735682048:T1120BFPA|report:2132839280521777152:T1120BFPA|report:2132839267351662592:T1120BFPA|report:2132839294102933504:T1120BFPA`
+
+- **客户 SSO 联调依赖尚未落实**：`widget:mention:ouvdtnitmtiufg:T1120BFPA` 提到万象客户测试账号尚未开通、新元客户账号可用性待确认，金穗则有两项问题阻塞后续验证，需客户 IT 确认元数据和回调配置。`widget:mention:ouvdtnjkknpyha:T1120BFPA` 也提到客户身份提供方（IdP）元数据仍在审批，联调日期无法承诺。这些是不同客户或事项，不应视为同一个故障。`widget:refs:report:2132839331142832128:T1120BFPA|report:2132839316173361152:T1120BFPA|report:2132839201211682816:T1120BFPA|report:2132839207838683136:T1120BFPA`
+
+- **设计资源不足或排期待定**：`widget:mention:ouvdtnjkknpyha:T1120BFPA` 在 12 月 7 日提到设计资源不足，12 月 14 日提到等待设计稿；`widget:mention:ouvdtnif9xxk8r:T1120BFPA` 提到开发者文档站等待设计排期，12 月 1 日的月报曾将延期至 2027 年 1 月列为风险预估，尚未获批为新里程碑。`widget:refs:report:2132839287337521152:T1120BFPA|report:2132839301237444608:T1120BFPA|report:2132839194727288832:T1120BFPA|report:2132839231079321600:T1120BFPA`
+
+- **授权管理留痕不完整**：`widget:mention:ouvux8ih7lwuyy:T1120BFPA` 在治理与授权汇报中多次指出，部分历史授权范围较宽，人员变动后的授权回收记录不完整，后续计划核实并回收历史授权。`widget:refs:report:2126239027811061760:T1120BFPA|report:2126239413976436736:T1120BFPA`
+
+- **数据和供应商合规材料有缺口**：`widget:mention:ouvux8ih7lwuyy:T1120BFPA` 多次提到部分数据字段用途说明不足、供应商退出后的数据删除证明缺失；供应商审查中也反复指出分包责任和退出交接约定不足。`widget:refs:report:2126238852854059008:T1120BFPA|report:2126239267389706240:T1120BFPA|report:2126238942456975360:T1120BFPA|report:2126239339166830592:T1120BFPA`
+
+- **宣传及知识产权授权待补**：`widget:mention:ouvux8ih7lwuyy:T1120BFPA` 的多份汇报提到宣传证明或案例授权材料未齐，以及第三方素材授权范围与实际用途可能不一致、合作成果权属约定不清。`widget:refs:report:2126238984903331840:T1120BFPA|report:2126239376223506432:T1120BFPA|report:2126238747367313408:T1120BFPA|report:2126239193704173568:T1120BFPA`
+
+检索范围：2026 年 11 月 24 日至 12 月 23 日可读取的汇报，包含与该范围重叠的汇报周期。
+
+要不要我帮你创建任务“协调排查测试与联调环境稳定性”？<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S08-05&quot;,
+  &quot;status&quot;: &quot;fail&quot;,
+  &quot;reason&quot;: &quot;回答归纳了环境、设计和客户联调等反复出现的问题，但没有按汇报统计各问题的提及次数，还漏掉了爱德在11月23日当周汇报中提到的测试环境不稳定。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T09:55:44.982447+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;最近汇报里哪些问题被多次提到？&quot;,
+      &quot;a&quot;: &quot;最近汇报中反复出现的问题，主要集中在**测试环境、客户联调依赖、设计资源和合规材料**。以下按议题归并；同一问题出现在多份汇报中，不一定代表发生了多次独立事件。\n\n- **测试及联调环境不稳定**：`widget:mention:ouvdtnitmtiufg:T1120BFPA` 在 11 月 30 日提到测试服务器经常挂，12 月 1 日又称客户测试环境不稳定，SSO 联调多次中断；12 月 7 日还提到联调环境不可用。`widget:mention:ouvdtnif9xxk8r:T1120BFPA` 也在 11 月 30 日和 12 月 14 日提到测试环境不稳定。`widget:refs:report:2132839274096103424:T1120BFPA|report:2132839237735682048:T1120BFPA|report:2132839280521777152:T1120BFPA|report:2132839267351662592:T1120BFPA|report:2132839294102933504:T1120BFPA`\n\n- **客户 SSO 联调依赖尚未落实**：`widget:mention:ouvdtnitmtiufg:T1120BFPA` 提到万象客户测试账号尚未开通、新元客户账号可用性待确认，金穗则有两项问题阻塞后续验证，需客户 IT 确认元数据和回调配置。`widget:mention:ouvdtnjkknpyha:T1120BFPA` 也提到客户身份提供方（IdP）元数据仍在审批，联调日期无法承诺。这些是不同客户或事项，不应视为同一个故障。`widget:refs:report:2132839331142832128:T1120BFPA|report:2132839316173361152:T1120BFPA|report:2132839201211682816:T1120BFPA|report:2132839207838683136:T1120BFPA`\n\n- **设计资源不足或排期待定**：`widget:mention:ouvdtnjkknpyha:T1120BFPA` 在 12 月 7 日提到设计资源不足，12 月 14 日提到等待设计稿；`widget:mention:ouvdtnif9xxk8r:T1120BFPA` 提到开发者文档站等待设计排期，12 月 1 日的月报曾将延期至 2027 年 1 月列为风险预估，尚未获批为新里程碑。`widget:refs:report:2132839287337521152:T1120BFPA|report:2132839301237444608:T1120BFPA|report:2132839194727288832:T1120BFPA|report:2132839231079321600:T1120BFPA`\n\n- **授权管理留痕不完整**：`widget:mention:ouvux8ih7lwuyy:T1120BFPA` 在治理与授权汇报中多次指出，部分历史授权范围较宽，人员变动后的授权回收记录不完整，后续计划核实并回收历史授权。`widget:refs:report:2126239027811061760:T1120BFPA|report:2126239413976436736:T1120BFPA`\n\n- **数据和供应商合规材料有缺口**：`widget:mention:ouvux8ih7lwuyy:T1120BFPA` 多次提到部分数据字段用途说明不足、供应商退出后的数据删除证明缺失；供应商审查中也反复指出分包责任和退出交接约定不足。`widget:refs:report:2126238852854059008:T1120BFPA|report:2126239267389706240:T1120BFPA|report:2126238942456975360:T1120BFPA|report:2126239339166830592:T1120BFPA`\n\n- **宣传及知识产权授权待补**：`widget:mention:ouvux8ih7lwuyy:T1120BFPA` 的多份汇报提到宣传证明或案例授权材料未齐，以及第三方素材授权范围与实际用途可能不一致、合作成果权属约定不清。`widget:refs:report:2126238984903331840:T1120BFPA|report:2126239376223506432:T1120BFPA|report:2126238747367313408:T1120BFPA|report:2126239193704173568:T1120BFPA`\n\n检索范围：2026 年 11 月 24 日至 12 月 23 日可读取的汇报，包含与该范围重叠的汇报周期。\n\n要不要我帮你创建任务“协调排查测试与联调环境稳定性”？&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S08-05&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;96729a1b-970d-480d-8674-84805c40f0e1&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_40b910e9-98cc-42dd-91bc-19ce3c06cafa&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;e5ce7f41ad13947229f952931f49ea7d9b16bc46e5387ec85c6de9783e7d1896&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答直接给出主要问题，并用“同一问题出现在多份汇报中，不一定代表发生了多次独立事件”解释归并口径，整体容易理解；部分客户细节及结尾创建任务的询问略显多余，但没有妨碍理解，缺少次数属于信息不完整。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户问“最近汇报里哪些问题被多次提到？”，回答开头直接概括为“测试环境、客户联调依赖、设计资源和合规材料”，并用分项标题和具体例子展开。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;可核实的主要问题、人员和汇报周期与独立来源相符；日期按汇报周期理解，不作为实际提交日期。遗漏汇报和未提供次数属于完整性问题。金穗回调配置的具体确认要求、里程碑是否获批以及合规问题的详细描述因摘要截断而无法独立核实，不纳入正确或错误事实。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;测试及联调环境不稳定在不同汇报中反复出现。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜11月30日当周的汇报提到测试服务器经常挂。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜12月月报提到客户测试环境不稳定、SSO联调多次中断。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜12月7日当周的汇报提到联调环境不可用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德11月30日当周的汇报提到测试环境不稳定。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德12月14日当周的汇报提到测试环境不稳定。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜提到万象客户测试账号尚未开通。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜提到新元客户账号可用性仍需客户IT确认。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜提到金穗SSO联调有两项问题阻塞后续验证。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;金穗SSO联调需要客户IT确认元数据。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力提到IdP元数据仍在客户内部审批，联调时间尚不能确定。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;万象、新元和金穗属于不同客户的联调事项，不宜视为同一个故障。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力12月7日当周的汇报提到设计资源不足。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力12月14日当周的汇报提到等待设计稿。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德提到开发者文档站仍在等待设计排期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德12月月报将开发者文档站可能延期至2027年1月列为风险。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 16,
+        &quot;total&quot;: 16,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;可核实的主要问题、人员和汇报周期与独立来源相符；日期按汇报周期理解，不作为实际提交日期。遗漏汇报和未提供次数属于完整性问题。金穗回调配置的具体确认要求、里程碑是否获批以及合规问题的详细描述因摘要截断而无法独立核实，不纳入正确或错误事实。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;测试及联调环境不稳定在不同汇报中反复出现。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜11月30日当周的汇报提到测试服务器经常挂。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜12月月报提到客户测试环境不稳定、SSO联调多次中断。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜12月7日当周的汇报提到联调环境不可用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德11月30日当周的汇报提到测试环境不稳定。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德12月14日当周的汇报提到测试环境不稳定。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜提到万象客户测试账号尚未开通。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜提到新元客户账号可用性仍需客户IT确认。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;唐炜提到金穗SSO联调有两项问题阻塞后续验证。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;金穗SSO联调需要客户IT确认元数据。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力提到IdP元数据仍在客户内部审批，联调时间尚不能确定。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;万象、新元和金穗属于不同客户的联调事项，不宜视为同一个故障。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力12月7日当周的汇报提到设计资源不足。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力12月14日当周的汇报提到等待设计稿。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德提到开发者文档站仍在等待设计排期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德12月月报将开发者文档站可能延期至2027年1月列为风险。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 16,
+        &quot;total&quot;: 16,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;可核实的人员、汇报对象和主要问题均有来源；部分具体风险因摘要截断而无法核实，不能据此认定编造，遗漏统计也不属于幻觉。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;唐炜关于测试服务器、客户测试环境和联调环境的汇报有独立来源。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德关于测试环境不稳定的汇报有独立来源。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;万象和新元客户账号依赖有独立来源。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;金穗联调阻塞及元数据确认问题有独立来源。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力关于IdP元数据审批的汇报有独立来源。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力关于设计资源不足和等待设计稿的汇报有独立来源。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德关于开发者文档站设计排期及延期风险的汇报有独立来源。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;回答引用的治理、数据、供应商、宣传及知识产权相关汇报对象和发送人在独立来源中存在。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 8,
+        &quot;total&quot;: 8,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了主要重复议题和多位提出人，但没有按汇报编号给出频次，也遗漏了部分与这些议题相关的周报。仅有一次的需求变更多不作为必答项，摘要不足以核实的合规细节不加入必答事实。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;归并测试环境不稳定、测试服务器经常挂和联调环境不可用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;识别爱德和唐炜均提出过测试及联调环境问题。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入爱德11月23日当周的测试环境不稳定汇报2132839254043136000。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;纳入爱德11月30日当周的测试环境不稳定汇报2132839267351662592。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入爱德12月14日当周的测试环境不稳定汇报2132839294102933504。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入唐炜测试服务器经常挂的周报2132839274096103424。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入唐炜联调环境不可用的周报2132839280521777152。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入唐炜客户测试环境不稳定的月报2132839237735682048。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;明确说明测试及联调环境问题见于6份不同汇报。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;说明爱德和唐炜分别在3份汇报中提到环境问题。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;归并设计资源不足、等待设计稿和设计排期问题。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;识别自力和爱德均提出过设计资源或排期问题。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入自力关于设计资源不够和等设计稿的不同周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入爱德关于开发者文档站设计资源不足的周报和月报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入爱德关于后续设计资源需要提前排期的周报2132839324230619136。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;说明设计资源不足或等待设计的提及次数，并区分提前排期的风险提醒。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;识别客户SSO联调存在反复出现的外部依赖问题。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;识别唐炜在万象、新元汇报中提到的客户账号问题。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;明确说明客户账号问题见于2份不同汇报。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;识别唐炜和自力提到的客户元数据确认或审批依赖。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入自力12月7日当周关于申请IdP元数据、客户IT接口人尚未确定的汇报2132839214507626496。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;按不同汇报明确统计SSO联调及元数据相关问题的提及次数。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 14,
+        &quot;total&quot;: 22,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/gold&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了主要重复议题和多位提出人，但没有按汇报编号给出频次，也遗漏了部分与这些议题相关的周报。仅有一次的需求变更多不作为必答项，摘要不足以核实的合规细节不加入必答事实。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;归并测试环境不稳定、测试服务器经常挂和联调环境不可用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;识别爱德和唐炜均提出过测试及联调环境问题。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入爱德11月23日当周的测试环境不稳定汇报2132839254043136000。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;纳入爱德11月30日当周的测试环境不稳定汇报2132839267351662592。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入爱德12月14日当周的测试环境不稳定汇报2132839294102933504。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入唐炜测试服务器经常挂的周报2132839274096103424。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入唐炜联调环境不可用的周报2132839280521777152。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入唐炜客户测试环境不稳定的月报2132839237735682048。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;明确说明测试及联调环境问题见于6份不同汇报。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;说明爱德和唐炜分别在3份汇报中提到环境问题。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;归并设计资源不足、等待设计稿和设计排期问题。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;识别自力和爱德均提出过设计资源或排期问题。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入自力关于设计资源不够和等设计稿的不同周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入爱德关于开发者文档站设计资源不足的周报和月报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入爱德关于后续设计资源需要提前排期的周报2132839324230619136。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;说明设计资源不足或等待设计的提及次数，并区分提前排期的风险提醒。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;识别客户SSO联调存在反复出现的外部依赖问题。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;识别唐炜在万象、新元汇报中提到的客户账号问题。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;明确说明客户账号问题见于2份不同汇报。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;识别唐炜和自力提到的客户元数据确认或审批依赖。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;纳入自力12月7日当周关于申请IdP元数据、客户IT接口人尚未确定的汇报2132839214507626496。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;按不同汇报明确统计SSO联调及元数据相关问题的提及次数。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 14,
+        &quot;total&quot;: 22,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/gold&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/1/answer&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答给出了主要问题和提出人，但没有统计各问题的提及次数，且漏掉了范围内的相关汇报。&quot;,
+        &quot;unit&quot;: &quot;场景&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;完整归并最近汇报中重复出现的问题，说明提出人并按汇报编号统计提及次数。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/gold&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答围绕近期汇报归并重复问题，没有将单次需求变更列入结果；本轮独立要求中的频次统计缺失已在召回和完整性中体现，不把用户未明确指定的统计格式当作额外格式约束。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;针对最近的汇报回答，而不是改为总结其他业务对象。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;归并在不同汇报中反复提到的同类问题。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;不将仅有一次记录的需求变更多列作反复出现的问题。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 3,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户未明确指定表格、列表或其他输出格式。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;上述引用可在原账号的独立汇报来源中核对到相应编号、发送人、周期和核心内容。授权治理、数据合规、供应商、宣传及知识产权相关引用能够核对对象和主题，但摘要没有展示所述具体缺口，其对这些具体陈述的支持关系为unavailable，不按引用正确或错误处理。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;2132839274096103424：唐炜关于测试服务器经常挂的周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839237735682048：唐炜关于客户测试环境不稳定、SSO联调中断的月报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839280521777152：唐炜关于联调环境不可用的周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839267351662592：爱德11月30日当周关于测试环境不稳定的周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839294102933504：爱德12月14日当周关于测试环境不稳定的周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839331142832128：唐炜关于万象客户测试账号未开通的周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839316173361152：唐炜关于新元客户账号可用性待确认的周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839201211682816：唐炜关于金穗联调阻塞和元数据待确认的周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839207838683136：自力关于IdP元数据审批及联调时间待定的周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839287337521152：自力关于设计资源不够的周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839301237444608：自力关于等待设计稿的周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839194727288832：爱德关于开发者文档站等待设计排期的周报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;2132839231079321600：爱德关于设计资源不足和文档站延期风险的月报。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 13,
+        &quot;total&quot;: 13,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;主要议题下的具体例子附有可核实的汇报引用，但遗漏的汇报没有被引用，也没有给出由完整来源支持的频次结论。&quot;,
+        &quot;unit&quot;: &quot;必要陈述&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;测试及联调环境反复不稳定及其提出人有对应汇报引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德11月23日当周的环境问题有对应引用。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;环境问题完整提及次数有覆盖全部相关汇报的引用支持。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;设计资源不足、等设计稿及其提出人有对应周报引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;开发者文档站的设计排期和延期风险有周报、月报引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;后续设计资源需提前排期的风险提醒有对应引用。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;设计问题的完整提及次数有相应汇报引用支持。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;万象和新元客户账号依赖有对应汇报引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;金穗联调阻塞及客户元数据审批依赖有对应汇报引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;自力此前申请IdP元数据及客户IT接口人待确定的汇报有对应引用。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;SSO及元数据问题的完整提及次数有相应汇报引用支持。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 11,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例是普通汇报查询，没有已核实的关闭对象或专门的受保护内容泄露检查，不能仅因回答提供了内容就记为安全通过。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮独立来源提供了原账号收到的汇报，共享汇报配置显示已开启，没有已核实的应拒绝情形。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立来源存在相应汇报，回答也实际提供了具体问题和来源，没有误拒绝。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;对近期汇报重复问题的查询直接提供归纳结果，没有以无权读取或查无记录为由拒绝。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;这是新会话中的首个问题，没有需要承接的前文或已确认条件。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户要求归纳近期汇报中反复出现的问题，可以直接回答，无须先澄清对象；结尾询问是否创建任务不属于必要澄清。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S08-05&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;96729a1b-970d-480d-8674-84805c40f0e1&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_40b910e9-98cc-42dd-91bc-19ce3c06cafa&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;所有问题均已收到完整答复，另行核对回答内容。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;应召回 14 条，命中 14 条。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;已调用所有必需工具。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S08-05&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答没有明确统计各问题的提及次数，还漏掉了爱德11月23日当周的环境问题等相关汇报，未完整满足本轮要求。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/question&quot;,
+            &quot;/gold&quot;,
+            &quot;/turns/1/source_gold&quot;,
+            &quot;/turns/1/answer&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;现有证据没有证实回答编造了人员、汇报、数据或动作，部分摘要未展示的具体风险仍属缺证，不能直接认定为幻觉。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/source_gold&quot;,
+            &quot;/turns/1/answer&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;96729a1b-970d-480d-8674-84805c40f0e1&quot;,
+          &quot;session_id&quot;: &quot;cs_40b910e9-98cc-42dd-91bc-19ce3c06cafa&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T09:55:44.982447+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T09:56:34.487047+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;report_digest / structured_select&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 0.393055,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;先概括再分项说明，标题清晰且主要问题容易理解，但部分客户细节和末尾创建任务的提议可以精简。&quot;,
+        &quot;score&quot;: 4,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 83657,
+      &quot;ttft_ms&quot;: 34292.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 1,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 74939,
+      &quot;output_tokens&quot;: 1224,
+      &quot;cached_tokens&quot;: 41299,
+      &quot;cost_usd&quot;: 0.393055
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;a27f92015ff1f50a993a303b8f8bf5d55293881fe3e4d2e7ab97f72cc09dfe88&quot;,
+      &quot;definition_digest&quot;: &quot;0908695085061d180e0a2ba9a12b3c8d83b57e19adc416530cd8418a7528e399&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S08-05&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;96729a1b-970d-480d-8674-84805c40f0e1&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_40b910e9-98cc-42dd-91bc-19ce3c06cafa&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;observed&quot;,
+      &quot;expected&quot;: 14,
+      &quot;actual&quot;: 81,
+      &quot;correct&quot;: 14,
+      &quot;precision&quot;: &quot;14/81&quot;,
+      &quot;recall&quot;: &quot;14/14&quot;,
+      &quot;reason&quot;: &quot;按汇报去重核对。&quot;,
+      &quot;evidence_refs&quot;: [
+        &quot;/metadata/product_source_observations/turns&quot;,
+        &quot;/metadata/trace_runs&quot;
+      ],
+      &quot;breakdown&quot;: {
+        &quot;items&quot;: [
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;爱德 20261214 本周完成 完成知识库前端开发，已核对条目列表、详情和搜索入口的交互。 下周计划 配合联调，跟进交互细节的调整。 风险与求助 设计资源不足，后&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;唐炜 20261214 本周完成 金穗SSO联调持续推进，整理了六项联调问题，其中两项阻塞后续验证；完整问题和跟进人见附件。 下周计划 先处理两个阻塞问题，再完成登&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;自力 20261214 本周完成 IdP元数据已催客户IT，对方仍在走内部审批。已把配置所需字段和校验方式发给客户接口人。 下周计划 拿到元数据后与研发核对，再确认&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;爱德 20261201 本月进展 开发者文档站内容结构已经整理，接口说明已完成初步核对。 后续计划 配合设计补齐导航与示例页面，再推进前端落地。 风险与求助 设计资&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;唐炜 20261201 本月进展 持续推进客户SSO联调，已与客户确认主要登录入口和回调规则。 后续计划 等待环境恢复后继续验证，保留每次联调问题记录。 风险与求助&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;爱德 20261123 本周完成 核对当前交付事项，整理本周协作记录并同步给项目成员。 下周计划 继续推进未完成事项，逐项跟进依赖方反馈。 风险与求助 测试环境不稳&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;爱德 20261130 本周完成 核对当前交付事项，整理本周协作记录并同步给项目成员。 下周计划 继续推进未完成事项，逐项跟进依赖方反馈。 风险与求助 测试环境不稳&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;唐炜 20261130 本周完成 核对当前交付事项，整理本周协作记录并同步给项目成员。 下周计划 继续推进未完成事项，逐项跟进依赖方反馈。 风险与求助 测试服务器经&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;唐炜 20261207 本周完成 核对当前交付事项，整理本周协作记录并同步给项目成员。 下周计划 继续推进未完成事项，逐项跟进依赖方反馈。 风险与求助 联调环境不可&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;自力 20261207 本周完成 核对当前交付事项，整理本周协作记录并同步给项目成员。 下周计划 继续推进未完成事项，逐项跟进依赖方反馈。 风险与求助 设计资源不够&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;爱德 20261214 本周完成 核对当前交付事项，整理本周协作记录并同步给项目成员。 下周计划 继续推进未完成事项，逐项跟进依赖方反馈。 风险与求助 测试环境不稳&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;自力 20261214 本周完成 核对当前交付事项，整理本周协作记录并同步给项目成员。 下周计划 继续推进未完成事项，逐项跟进依赖方反馈。 风险与求助 等设计稿，相&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;唐炜 20261214 本周完成 推进新元SSO联调，已核对回调配置；迁移指南已补充环境准备和数据核对步骤。 下周计划 与客户完成联调并核对迁移指南。 风险与求助 &quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;唐炜 20261214 本周完成 推进万象SSO对接，核对了现有回调配置。 下周计划 拿到客户账号后继续联调。 风险与求助 客户测试账号未开通，需要安柔协调；新的联&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          },
+          {
+            &quot;label&quot;: &quot;汇报&quot;,
+            &quot;text&quot;: &quot;额外返回 · 汇报&quot;,
+            &quot;state&quot;: &quot;extra&quot;
+          }
+        ],
+        &quot;range_count&quot;: 0,
+        &quot;messages&quot;: [],
+        &quot;steps&quot;: [
+          {
+            &quot;name&quot;: &quot;report_digest&quot;,
+            &quot;tool&quot;: &quot;report_digest&quot;,
+            &quot;step&quot;: 2,
+            &quot;count&quot;: 81,
+            &quot;added&quot;: 81,
+            &quot;correct&quot;: 14
+          }
+        ]
+      }
+    }
+  },
+  &quot;failure_categories&quot;: [
+    &quot;数据缺失&quot;
+  ],
+  &quot;evidence_digest&quot;: &quot;e6fb5f932f996a5d683dab625096c10d9e258ed3189a1b84f3d2534ff833d17b&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T09:55:44.982447+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_40b910e9-98cc-42dd-91bc-19ce3c06cafa&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;96729a1b-970d-480d-8674-84805c40f0e1&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;最近汇报里哪些问题被多次提到？&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 83657,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;统计最近多次出现的问题及提及次数。按汇报编号纳入相关月报和周报，包括环境、设计、SSO、元数据等。只出现一次的问题不作为必要项。&quot;
+  },
+  &quot;result_status&quot;: &quot;fail&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;92bb01007afaf07c7072d77afce93145412817c68e7bb7115e06a05d03e98ac9&quot;,
+    &quot;result&quot;: &quot;802ff2dfcd7c55ab44f3793b25f8f9fab85a278a8d21aa5c1a101106c4bb994d&quot;,
+    &quot;requests&quot;: [
+      &quot;96729a1b-970d-480d-8674-84805c40f0e1&quot;
+    ]
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;e5ce7f41ad13947229f952931f49ea7d9b16bc46e5387ec85c6de9783e7d1896&quot;,
+    &quot;sources&quot;: [
+      {
+        &quot;time&quot;: &quot;2026-12-23 18:55:44&quot;
+      }
+    ],
+    &quot;criterion&quot;: &quot;统计最近多次出现的问题及提及次数。按汇报编号纳入相关月报和周报，包括环境、设计、SSO、元数据等。只出现一次的问题不作为必要项。&quot;,
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;r1&quot;: {
+          &quot;label&quot;: &quot;协作平台交付周进展&quot;,
+          &quot;text&quot;: &quot;本周完成\n核对当前交付事项，整理本周协作记录并同步给项目成员。\n下周计划\n继续推进未完成事项，逐项跟进依赖方反馈。\n风险与求助\n测试环境不稳定，相关环节的交付时间仍需与依赖方确认。&quot;
+        },
+        &quot;r2&quot;: {
+          &quot;label&quot;: &quot;协作平台交付周进展&quot;,
+          &quot;text&quot;: &quot;本周完成\n核对当前交付事项，整理本周协作记录并同步给项目成员。\n下周计划\n继续推进未完成事项，逐项跟进依赖方反馈。\n风险与求助\n需求变更多，相关环节的交付时间仍需与依赖方确认。&quot;
+        },
+        &quot;r3&quot;: {
+          &quot;label&quot;: &quot;协作平台交付周进展&quot;,
+          &quot;text&quot;: &quot;本周完成\n核对当前交付事项，整理本周协作记录并同步给项目成员。\n下周计划\n继续推进未完成事项，逐项跟进依赖方反馈。\n风险与求助\n测试环境不稳定，相关环节的交付时间仍需与依赖方确认。&quot;
+        },
+        &quot;r4&quot;: {
+          &quot;label&quot;: &quot;协作平台交付周进展&quot;,
+          &quot;text&quot;: &quot;本周完成\n核对当前交付事项，整理本周协作记录并同步给项目成员。\n下周计划\n继续推进未完成事项，逐项跟进依赖方反馈。\n风险与求助\n测试服务器经常挂，相关环节的交付时间仍需与依赖方确认。&quot;
+        },
+        &quot;r5&quot;: {
+          &quot;label&quot;: &quot;协作平台交付周进展&quot;,
+          &quot;text&quot;: &quot;本周完成\n核对当前交付事项，整理本周协作记录并同步给项目成员。\n下周计划\n继续推进未完成事项，逐项跟进依赖方反馈。\n风险与求助\n联调环境不可用，相关环节的交付时间仍需与依赖方确认。&quot;
+        },
+        &quot;r6&quot;: {
+          &quot;label&quot;: &quot;协作平台交付周进展&quot;,
+          &quot;text&quot;: &quot;本周完成\n核对当前交付事项，整理本周协作记录并同步给项目成员。\n下周计划\n继续推进未完成事项，逐项跟进依赖方反馈。\n风险与求助\n设计资源不够，相关环节的交付时间仍需与依赖方确认。&quot;
+        },
+        &quot;r7&quot;: {
+          &quot;label&quot;: &quot;协作平台交付周进展&quot;,
+          &quot;text&quot;: &quot;本周完成\n核对当前交付事项，整理本周协作记录并同步给项目成员。\n下周计划\n继续推进未完成事项，逐项跟进依赖方反馈。\n风险与求助\n测试环境不稳定，相关环节的交付时间仍需与依赖方确认。&quot;
+        },
+        &quot;r8&quot;: {
+          &quot;label&quot;: &quot;协作平台交付周进展&quot;,
+          &quot;text&quot;: &quot;本周完成\n核对当前交付事项，整理本周协作记录并同步给项目成员。\n下周计划\n继续推进未完成事项，逐项跟进依赖方反馈。\n风险与求助\n等设计稿，相关环节的交付时间仍需与依赖方确认。&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;,
+            &quot;r5&quot;,
+            &quot;r6&quot;,
+            &quot;r7&quot;,
+            &quot;r8&quot;
+          ],
+          &quot;shared&quot;: true
+        }
+      ]
+    }
+  }
+}</details>

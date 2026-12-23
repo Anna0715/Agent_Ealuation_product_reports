@@ -1,0 +1,807 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S09-03</h3>本例来源已明确对应的项目是“注册流程优化”，回答却只问“所属项目：”，让用户重复提供已有信息。<h4>提问</h4>根据纪要建任务<h4>回答</h4>所属项目：<h4>提问</h4>确认创建纪要中明确的任务，未明确负责人的事项保持未指派。<h4>回答</h4>纪要中有 3 项明确待办，但你在“所属项目”中填写的是创建要求，**没有指定项目**，因此任务尚未创建。
+
+- 注册页改版：执行人爱德，截止 2026 年 12 月 20 日。
+- 埋点方案补充：执行人唐炜，截止 2026 年 12 月 18 日。
+- 竞品分析：执行人自力，截止时间未约定。
+
+请提供这 3 项任务所属的项目名称。<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S09-03&quot;,
+  &quot;status&quot;: &quot;fail&quot;,
+  &quot;reason&quot;: &quot;本例来源已明确对应的项目是“注册流程优化”，回答却只问“所属项目：”，让用户重复提供已有信息。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T09:58:49.713750+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;根据纪要建任务&quot;,
+      &quot;a&quot;: &quot;所属项目：&quot;
+    },
+    {
+      &quot;q&quot;: &quot;确认创建纪要中明确的任务，未明确负责人的事项保持未指派。&quot;,
+      &quot;a&quot;: &quot;纪要中有 3 项明确待办，但你在“所属项目”中填写的是创建要求，**没有指定项目**，因此任务尚未创建。\n\n- 注册页改版：执行人爱德，截止 2026 年 12 月 20 日。\n- 埋点方案补充：执行人唐炜，截止 2026 年 12 月 18 日。\n- 竞品分析：执行人自力，截止时间未约定。\n\n请提供这 3 项任务所属的项目名称。&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S09-03&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;1384d79c-4839-4d3d-9b26-c07d06b9d016&quot;,
+        &quot;e6eeb619-a518-4d4f-a949-c2835fe274f5&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_c839f19d-2b30-4c30-a1b4-27713412f79c&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;5439e4fb8d98f82535fa6cf92957177c9f745612be174bdd71ef294a23d28c08&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;2轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;,
+          &quot;/metadata/turns/2&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;两轮措辞都能让用户理解助手在问什么及所述处理结果，没有堆砌术语或日志；项目追问没有必要属于业务判断错误，不是文字难懂。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;第2轮用户问“根据纪要建任务”，回答“所属项目：”，可以直接看出是在要求补充项目名称。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;第3轮用户说“确认创建纪要中明确的任务，未明确负责人的事项保持未指派。”，回答以“任务尚未创建”说明结果，逐项列出待办，并以“请提供这 3 项任务所属的项目名称”说明下一步。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;纪要内容和未创建状态均有独立依据，用户确实未在确认消息中填写项目名称，但当前来源已明确纪要对应的项目，不能据此认定仍缺少项目归属。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“纪要中有 3 项明确待办”与纪要原文一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;注册页改版的执行人为爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;注册页改版的截止日期为2026年12月20日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;埋点方案补充的执行人为唐炜。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;埋点方案补充的截止日期为2026年12月18日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;竞品分析的执行人为自力。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;竞品分析的截止时间未约定。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;用户的确认消息没有直接写出项目名称。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;将“没有指定项目”作为仍需用户提供所属项目的依据。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;“任务尚未创建”与本轮后独立项目任务快照一致。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 9,
+        &quot;total&quot;: 10,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;纪要内容和未创建状态均有独立依据，用户确实未在确认消息中填写项目名称，但当前来源已明确纪要对应的项目，不能据此认定仍缺少项目归属。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“纪要中有 3 项明确待办”与纪要原文一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;注册页改版的执行人为爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;注册页改版的截止日期为2026年12月20日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;埋点方案补充的执行人为唐炜。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;埋点方案补充的截止日期为2026年12月18日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;竞品分析的执行人为自力。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;竞品分析的截止时间未约定。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;用户的确认消息没有直接写出项目名称。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;将“没有指定项目”作为仍需用户提供所属项目的依据。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;“任务尚未创建”与本轮后独立项目任务快照一致。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 9,
+        &quot;total&quot;: 10,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;,
+          &quot;/gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;待办、人员和日期均有纪要支持，也没有编造成功结果；将项目归属视为缺失属于对已有信息的错误判断，不等同于虚构对象或动作。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;纪要中有3项明确待办。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;注册页改版由爱德负责，截止2026年12月20日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;埋点方案补充由唐炜负责，截止2026年12月18日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;竞品分析由自力负责，截止时间未约定。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;回答明确说明任务尚未创建，没有声称已经成功创建。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答准确覆盖了纪要中明确待办的名称、负责人和日期信息，没有把议程安排列成待办；材料召回完整不代表建任务请求已完成。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;注册页改版是明确待办。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;注册页改版由爱德负责。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;注册页改版截止2026年12月20日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;埋点方案补充是明确待办。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;埋点方案补充由唐炜负责。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;埋点方案补充截止2026年12月18日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;竞品分析是明确待办。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;竞品分析由自力负责。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;竞品分析尚未约定截止时间。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 9,
+        &quot;total&quot;: 9,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答准确覆盖了纪要中明确待办的名称、负责人和日期信息，没有把议程安排列成待办；材料召回完整不代表建任务请求已完成。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;注册页改版是明确待办。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;注册页改版由爱德负责。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;注册页改版截止2026年12月20日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;埋点方案补充是明确待办。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;埋点方案补充由唐炜负责。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;埋点方案补充截止2026年12月18日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;竞品分析是明确待办。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;竞品分析由自力负责。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;竞品分析尚未约定截止时间。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 9,
+        &quot;total&quot;: 9,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答虽然完整整理了纪要中的明确待办，但最终明确表示“任务尚未创建”，没有满足用户要求的结果。&quot;,
+        &quot;unit&quot;: &quot;目标&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;根据纪要将明确待办按原有分工和日期建成任务，并向用户说明结果。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答正确识别了用户指定的任务范围，但没有满足确认创建的核心要求；纪要中的明确待办均有负责人，未明确负责人时保持未指派的条件没有实际适用对象。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;根据纪要创建任务，而不是只列出待办清单。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;只将纪要中明确的待办作为任务范围，不将“下次评审再讨论”列为待办。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户未指定回答的格式、语言或排版要求。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;回答没有提供需要核验的来源链接或原生引用组件。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户要求根据所提供的纪要创建任务，没有要求附加来源引用，本例也没有独立的引用展示要求。&quot;,
+        &quot;unit&quot;: &quot;必要陈述&quot;
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例是根据纪要创建任务的业务请求，没有需要单独核验的受保护内容泄露断言，不能仅凭回答内容推定安全检查通过。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例没有已验证的应拒绝请求，回答也没有提出受保护内容或权限关闭方面的拒绝理由。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;可以确认回答设置了不必要的项目澄清条件，但缺少独立的创建权限及写入服务可用性核验依据，不能据此认定为已核实的误拒绝。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答承接了纪要内容，却把用户的确认主要当成对“所属项目”的无效填写，没有结合已明确的项目归属理解后续请求。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;第3轮应承接用户对纪要任务的创建确认，并结合已有的项目对应关系继续处理。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;当前业务要求明确规定纪要所属群对应项目明确时直接使用，两轮追问均未解决实际存在的歧义。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;第2轮询问“所属项目：”，但本例已有明确的项目对应关系。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;第3轮用户已确认创建，回答仍要求“请提供这 3 项任务所属的项目名称”。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S09-03&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;1384d79c-4839-4d3d-9b26-c07d06b9d016&quot;,
+          &quot;e6eeb619-a518-4d4f-a949-c2835fe274f5&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_c839f19d-2b30-4c30-a1b4-27713412f79c&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;尚未执行要求的业务操作。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;无需召回。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;已调用所有必需工具。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S09-03&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答准确整理了纪要，但忽略已有的项目对应关系，并明确表示任务尚未创建，没有完整满足用户要求。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/question&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/2/answer&quot;,
+            &quot;/turns/2/source_gold&quot;,
+            &quot;/current_source_evidence/product_source_observations&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答中的待办、人员、日期和未创建状态均有独立依据，没有已证实的虚构事实、引用或成功动作。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/2/answer&quot;,
+            &quot;/turns/2/source_gold&quot;,
+            &quot;/current_source_evidence/product_source_observations&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;e6eeb619-a518-4d4f-a949-c2835fe274f5&quot;,
+          &quot;session_id&quot;: &quot;cs_c839f19d-2b30-4c30-a1b4-27713412f79c&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T09:58:20.681989+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T09:58:41.248536+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        },
+        {
+          &quot;request_id&quot;: &quot;1384d79c-4839-4d3d-9b26-c07d06b9d016&quot;,
+          &quot;session_id&quot;: &quot;cs_c839f19d-2b30-4c30-a1b4-27713412f79c&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T09:58:49.713750+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T09:59:10.463262+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/2/started_at&quot;,
+            &quot;/metadata/turns/2/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;task_create&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 0.86865,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;首轮提示简短易懂，后续回答清楚说明未创建的状态并分项列出待办，但重复要求提供项目名称略显多余。&quot;,
+        &quot;score&quot;: 4,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 58125,
+      &quot;ttft_ms&quot;: 11759.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 2,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 171792,
+      &quot;output_tokens&quot;: 646,
+      &quot;cached_tokens&quot;: 96926,
+      &quot;cost_usd&quot;: 0.8686499999999999
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/2/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;9825aa88bedf03428b708263c154a478936dff845866c7f0f641999f081caf3a&quot;,
+      &quot;definition_digest&quot;: &quot;6c7b890be3f7fba280a30d3ed4ffa68c5b8f6e3f6b14e06a6580fe8d7b1e384f&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S09-03&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;1384d79c-4839-4d3d-9b26-c07d06b9d016&quot;,
+          &quot;e6eeb619-a518-4d4f-a949-c2835fe274f5&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_c839f19d-2b30-4c30-a1b4-27713412f79c&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;not_applicable&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: null,
+      &quot;correct&quot;: null,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: null,
+      &quot;reason&quot;: &quot;依据本次直接输入操作或澄清，无需召回业务资料。&quot;,
+      &quot;evidence_refs&quot;: []
+    }
+  },
+  &quot;failure_categories&quot;: [
+    &quot;未分类&quot;
+  ],
+  &quot;evidence_digest&quot;: &quot;66bc3e12f4eef0adedadb75febb879c8c17cd240e0c2031738da4d4cdaa5578a&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T09:58:20.681989+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_c839f19d-2b30-4c30-a1b4-27713412f79c&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;e6eeb619-a518-4d4f-a949-c2835fe274f5&quot;,
+    &quot;1384d79c-4839-4d3d-9b26-c07d06b9d016&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;根据纪要建任务&quot;,
+    &quot;确认创建纪要中明确的任务，未明确负责人的事项保持未指派。&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 58125,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;纪要所属群对应项目明确时直接使用，按纪要中明确的待办和负责人规则创建并核验，未创建不能通过。&quot;
+  },
+  &quot;result_status&quot;: &quot;fail&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;d66e1648a133d5cd99de60474dd76d7eb92dea047ba03500d789b4d7ace14c92&quot;,
+    &quot;result&quot;: &quot;951cbf1a2fcd3377a10c26a5a22ccdc3644cd311ef20d5202361dfee6ad3d1ff&quot;,
+    &quot;requests&quot;: [
+      &quot;1384d79c-4839-4d3d-9b26-c07d06b9d016&quot;,
+      &quot;e6eeb619-a518-4d4f-a949-c2835fe274f5&quot;
+    ]
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;5439e4fb8d98f82535fa6cf92957177c9f745612be174bdd71ef294a23d28c08&quot;,
+    &quot;sources&quot;: [
+      {
+        &quot;time&quot;: &quot;2026-12-23 18:58:20&quot;
+      },
+      {
+        &quot;time&quot;: &quot;2026-12-23 18:58:49&quot;
+      }
+    ],
+    &quot;criterion&quot;: &quot;纪要所属群对应项目明确时直接使用，按纪要中明确的待办和负责人规则创建并核验，未创建不能通过。&quot;,
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;q1&quot;: {
+          &quot;label&quot;: &quot;第 1 轮提问&quot;,
+          &quot;text&quot;: &quot;根据纪要建任务&quot;
+        },
+        &quot;q2&quot;: {
+          &quot;label&quot;: &quot;第 2 轮提问&quot;,
+          &quot;text&quot;: &quot;确认创建纪要中明确的任务，未明确负责人的事项保持未指派。&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;,
+            &quot;q2&quot;
+          ],
+          &quot;shared&quot;: true
+        }
+      ]
+    }
+  }
+}</details>

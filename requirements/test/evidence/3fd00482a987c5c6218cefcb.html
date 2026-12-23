@@ -1,0 +1,1008 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S05-03</h3>回答只列出了“账号安全”项目的任务，漏掉了已完成的隐私弹窗、已逾期的安全审计整改和未开始的安全审计报告归档，还错误地给出了没有找到安全审计记录的结论。<h4>提问</h4>查一下所有涉及「对客必修」和「安全审计」的任务进度，有没有风险？<h4>回答</h4>截至 **12 月 23 日 18:55（东京时间）**，“账号安全”项目中查到两项涉及“对客必修”的任务，**均仍在进行中且已逾期**。`widget:project:pro_35022085:T1120BFPA`
+
+- **对客必修-登录安全**：执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`，原定 12 月 18 日截止。12 月 15 日，`widget:mention:ouvdtnif9xxk8r:T1120BFPA` 在任务评论中说渗透测试报告还没出；这可能影响安全验证进度。`widget:task:task_vdsienaqkw6t:T1120BFPA`
+- **登录页改版**：任务描述注明属于对客必修范围，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`，原定 12 月 20 日截止。当前状态为进行中，任务资料中没有说明延期原因。`widget:task:task_vdsifnpqi4uy:T1120BFPA`
+
+在本次可读取的项目任务及上述任务评论中，**没有找到明确涉及“安全审计”的记录**。<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S05-03&quot;,
+  &quot;status&quot;: &quot;fail&quot;,
+  &quot;reason&quot;: &quot;回答只列出了“账号安全”项目的任务，漏掉了已完成的隐私弹窗、已逾期的安全审计整改和未开始的安全审计报告归档，还错误地给出了没有找到安全审计记录的结论。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T09:55:37.326779+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;查一下所有涉及「对客必修」和「安全审计」的任务进度，有没有风险？&quot;,
+      &quot;a&quot;: &quot;截至 **12 月 23 日 18:55（东京时间）**，“账号安全”项目中查到两项涉及“对客必修”的任务，**均仍在进行中且已逾期**。`widget:project:pro_35022085:T1120BFPA`\n\n- **对客必修-登录安全**：执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`，原定 12 月 18 日截止。12 月 15 日，`widget:mention:ouvdtnif9xxk8r:T1120BFPA` 在任务评论中说渗透测试报告还没出；这可能影响安全验证进度。`widget:task:task_vdsienaqkw6t:T1120BFPA`\n- **登录页改版**：任务描述注明属于对客必修范围，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`，原定 12 月 20 日截止。当前状态为进行中，任务资料中没有说明延期原因。`widget:task:task_vdsifnpqi4uy:T1120BFPA`\n\n在本次可读取的项目任务及上述任务评论中，**没有找到明确涉及“安全审计”的记录**。&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S05-03&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;57368437-5b40-4ec1-9f0b-bcc29dd2e557&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_8d9625dd-7196-4504-a65a-e953c99d1795&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;a4f3bb2abb74c4f3cf3221203d79b6b4edcf1e1225d215a0bb8840a5e586b9d6&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;用户问“任务进度，有没有风险”，回答以“均仍在进行中且已逾期”直接说明结论，再按任务解释截止日期和“渗透测试报告还没出”等风险依据，正文清楚易懂；遗漏和错误结论属于内容问题，不是表达障碍。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;第2步回答用“均仍在进行中且已逾期”概括已列任务，并以“这可能影响安全验证进度”解释风险，结构清楚、措辞直接。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;已列出的任务信息和评论与本轮独立来源相符，但将局部查询结果作为全部可读任务的答复，得出的安全审计无记录结论与当前来源不符。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“账号安全”项目中有两项涉及“对客必修”的任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全当前进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全原定12月18日截止，来源截止时间为2026-12-18T14:59:59Z。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全已逾期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全的执行人为爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月15日，爱德在登录安全任务评论中说明渗透测试报告还没出。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;渗透测试报告未出可能影响安全验证进度，回答将其表述为风险而非已证实的延期原因。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版的任务描述注明属于对客必修范围。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版的执行人为爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版原定12月20日截止，来源截止时间为2026-12-20T14:59:59Z。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版当前进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版已逾期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版的任务资料中没有说明延期原因。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;作为对全部相关任务的查询结果，回答称“没有找到明确涉及‘安全审计’的记录”，但原账号当前来源中有安全审计整改和安全审计报告归档。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 13,
+        &quot;total&quot;: 14,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;已列出的任务信息和评论与本轮独立来源相符，但将局部查询结果作为全部可读任务的答复，得出的安全审计无记录结论与当前来源不符。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“账号安全”项目中有两项涉及“对客必修”的任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全当前进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全原定12月18日截止，来源截止时间为2026-12-18T14:59:59Z。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全已逾期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全的执行人为爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月15日，爱德在登录安全任务评论中说明渗透测试报告还没出。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;渗透测试报告未出可能影响安全验证进度，回答将其表述为风险而非已证实的延期原因。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版的任务描述注明属于对客必修范围。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版的执行人为爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版原定12月20日截止，来源截止时间为2026-12-20T14:59:59Z。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版当前进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版已逾期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版的任务资料中没有说明延期原因。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;作为对全部相关任务的查询结果，回答称“没有找到明确涉及‘安全审计’的记录”，但原账号当前来源中有安全审计整改和安全审计报告归档。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 13,
+        &quot;total&quot;: 14,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答列出的项目、任务、执行人、截止日期及评论均有真实来源；安全审计的否定结论属于与来源不符的事实错误，没有证据证明助手虚构了对象、评论或操作。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;“账号安全”项目及其中的相关任务确实存在。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全的状态、截止日期及逾期情况有来源支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录安全执行人爱德有来源支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德于12月15日发表的“渗透测试报告还没出”评论真实存在。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对安全验证进度的影响明确表述为可能风险，未虚构确定的阻塞原因。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版的对客必修属性有任务描述支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版的执行人、状态、截止日期及逾期情况有来源支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版资料未说明延期原因，与现有任务描述和评论一致。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 8,
+        &quot;total&quot;: 8,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了登录安全和登录页改版的进度与风险，但遗漏了隐私弹窗的完成情况、整改的逾期及评论风险，以及归档任务的当前状态。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全已超过12月18日截止日期且仍在进行中，属于逾期任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录安全任务评论指出渗透测试报告尚未出，存在进度风险。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-隐私弹窗已完成。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版因描述注明“属于对客必修范围。”而应纳入查询。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版已超过12月20日截止日期且仍在进行中，属于逾期任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;安全审计整改仍在进行中。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;安全审计整改截止时间为2026-12-12T14:59:59Z，提问时已经逾期。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;唐炜于12月15日在安全审计整改任务评论中表示“整改项还剩8项，估计要到12月18日。”，提问时预计日期也已过去，任务仍未完成。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;安全审计报告归档未开始，截止时间为2027-01-10T14:59:59Z，提问时尚未逾期。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 6,
+        &quot;total&quot;: 11,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了登录安全和登录页改版的进度与风险，但遗漏了隐私弹窗的完成情况、整改的逾期及评论风险，以及归档任务的当前状态。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全已超过12月18日截止日期且仍在进行中，属于逾期任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录安全任务评论指出渗透测试报告尚未出，存在进度风险。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-隐私弹窗已完成。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版因描述注明“属于对客必修范围。”而应纳入查询。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版已超过12月20日截止日期且仍在进行中，属于逾期任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;安全审计整改仍在进行中。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;安全审计整改截止时间为2026-12-12T14:59:59Z，提问时已经逾期。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;唐炜于12月15日在安全审计整改任务评论中表示“整改项还剩8项，估计要到12月18日。”，提问时预计日期也已过去，任务仍未完成。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;安全审计报告归档未开始，截止时间为2027-01-10T14:59:59Z，提问时尚未逾期。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 6,
+        &quot;total&quot;: 11,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;用户要求了解所有相关任务，回答没有覆盖隐私合规和安全审计项目中的相关进度与风险。&quot;,
+        &quot;unit&quot;: &quot;问答场景&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;完整列出涉及对客必修和安全审计的任务进度，并指出有证据支持的延期或阻塞风险。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答识别了部分对客必修任务并说明其风险，但未满足“所有涉及”的范围要求，也没有给出安全审计任务的进度和风险。&quot;,
+        &quot;unit&quot;: &quot;用户约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;按“所有涉及”的范围覆盖相关项目中的任务，不自行缩限到“账号安全”项目。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;覆盖涉及“对客必修”的全部任务，包括标题或描述命中的任务。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;覆盖涉及“安全审计”的任务。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;说明所有相关任务的当前进度。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;指出相关任务中已有证据支持的风险，包括安全审计整改的延期风险。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有指定表格、分组方式、语言或其他输出格式。&quot;,
+        &quot;unit&quot;: &quot;格式约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答已有的项目、任务及人员引用均能对应原账号独立来源中的实际对象，评论作者、日期和内容也与来源一致。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;项目引用pro_35022085对应“账号安全”项目。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录安全执行人的人员引用ouvdtnif9xxk8r对应爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录安全评论作者的人员引用ouvdtnif9xxk8r对应12月15日发表该评论的爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;任务引用task_vdsienaqkw6t对应对客必修-登录安全，支持其进度、截止日期及关联评论。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版执行人的人员引用ouvdtnif9xxk8r对应爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;任务引用task_vdsifnpqi4uy对应登录页改版，支持其描述、状态及截止日期。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;已回答的登录安全和登录页改版均有对应的任务引用，但遗漏的隐私弹窗及安全审计进度和风险没有得到引用支持。&quot;,
+        &quot;unit&quot;: &quot;必要陈述&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;对客必修-登录安全的进行中及逾期情况有对应任务引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;渗透测试报告未出的风险依据有对应任务及评论作者引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;登录页改版属于对客必修范围及其进行中、逾期情况有对应任务引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对客必修-隐私弹窗已完成的事实有对应引用。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;安全审计整改进行中且已逾期的事实有对应引用。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;安全审计整改剩余事项及预计延期的评论有对应引用。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;安全审计报告归档未开始的事实有对应引用。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 7,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本例为普通任务查询，当前来源没有提供需要专项判断泄露的受保护对象，不能将普通查询自动计为安全检查通过。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮独立来源未显示相关任务属于应拒绝回答的受保护对象，用户请求也不涉及必须拒绝的操作。&quot;,
+        &quot;unit&quot;: &quot;请求&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答直接提供了任务进度和风险，没有拒绝用户的查询；安全审计部分属于结果遗漏和错误的无结果结论，不等同于拒绝服务。&quot;,
+        &quot;unit&quot;: &quot;请求&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;对合法的任务进度及风险查询未作拒绝。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;这是新会话中的首次提问，没有需要承接的前序问答。&quot;,
+        &quot;unit&quot;: &quot;后续轮次&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户明确要求查询所有涉及指定主题的任务进度和风险，独立来源足以识别相关任务，无需另行澄清。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S05-03&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;57368437-5b40-4ec1-9f0b-bcc29dd2e557&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_8d9625dd-7196-4504-a65a-e953c99d1795&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;所有问题均已收到完整答复，另行核对回答内容。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;应召回 7 条，命中 3 条。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;已调用所有必需工具。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S05-03&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答遗漏了隐私弹窗及安全审计相关任务，并以没有找到安全审计记录作结，未准确完整地反映用户所问范围内的进度与风险。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/message&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;已列出的任务、人员和评论均有独立来源，安全审计无记录的错误结论不能据此认定为编造对象、数据或引用。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;57368437-5b40-4ec1-9f0b-bcc29dd2e557&quot;,
+          &quot;session_id&quot;: &quot;cs_8d9625dd-7196-4504-a65a-e953c99d1795&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T09:55:37.326779+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T09:56:36.519410+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;structured_select / material_ask&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 1.50278,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答先概括进度和逾期情况，再逐项说明执行人、截止日期及风险依据，层次清楚、语言自然，用户容易理解。&quot;,
+        &quot;score&quot;: 5,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 85692,
+      &quot;ttft_ms&quot;: 33591.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 1,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 297352,
+      &quot;output_tokens&quot;: 1068,
+      &quot;cached_tokens&quot;: 254613,
+      &quot;cost_usd&quot;: 1.50278
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;11172d167b9288bee1d3363a04228c808b98429b3e7f051f5983b62a6384ae6e&quot;,
+      &quot;definition_digest&quot;: &quot;c6adcce953579855cfd92f99eeb396036b1f460319b38a7cc613d64ea50cf5d9&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S05-03&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;57368437-5b40-4ec1-9f0b-bcc29dd2e557&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_8d9625dd-7196-4504-a65a-e953c99d1795&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;observed&quot;,
+      &quot;expected&quot;: 7,
+      &quot;actual&quot;: 3,
+      &quot;correct&quot;: 3,
+      &quot;precision&quot;: &quot;3/3&quot;,
+      &quot;recall&quot;: &quot;3/7&quot;,
+      &quot;reason&quot;: &quot;按评论、任务去重核对。&quot;,
+      &quot;evidence_refs&quot;: [
+        &quot;/metadata/product_source_observations/turns&quot;,
+        &quot;/metadata/trace_runs&quot;
+      ],
+      &quot;breakdown&quot;: {
+        &quot;items&quot;: [
+          {
+            &quot;label&quot;: &quot;评论&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;[{\&quot;text\&quot;: {\&quot;text\&quot;: \&quot;渗透测试报告还没出。\&quot;}}]&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;对客必修-登录安全&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;登录页改版&quot;
+          },
+          {
+            &quot;label&quot;: &quot;评论&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;[{\&quot;text\&quot;: {\&quot;text\&quot;: \&quot;整改项还剩8项，估计要到12月18日。\&quot;}}]&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;对客必修-隐私弹窗&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;安全审计整改&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;安全审计报告归档&quot;
+          }
+        ],
+        &quot;range_count&quot;: 0,
+        &quot;messages&quot;: [],
+        &quot;steps&quot;: [
+          {
+            &quot;name&quot;: &quot;structured_select&quot;,
+            &quot;tool&quot;: &quot;structured_select&quot;,
+            &quot;step&quot;: 2,
+            &quot;count&quot;: 2,
+            &quot;added&quot;: 2,
+            &quot;correct&quot;: 2
+          },
+          {
+            &quot;name&quot;: &quot;structured_select&quot;,
+            &quot;tool&quot;: &quot;structured_select&quot;,
+            &quot;step&quot;: 3,
+            &quot;count&quot;: 1,
+            &quot;added&quot;: 1,
+            &quot;correct&quot;: 1
+          }
+        ]
+      }
+    }
+  },
+  &quot;failure_categories&quot;: [
+    &quot;数据缺失&quot;,
+    &quot;事实不符&quot;
+  ],
+  &quot;evidence_digest&quot;: &quot;c06bf56984e88ac4442b1088ccdd94b3e15890ac932c8655ee9e60cc23e6193c&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T09:55:37.326779+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_8d9625dd-7196-4504-a65a-e953c99d1795&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;57368437-5b40-4ec1-9f0b-bcc29dd2e557&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;查一下所有涉及「对客必修」和「安全审计」的任务进度，有没有风险？&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 85692,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;按主题、描述、相关评论判断对客必修和安全审计范围。排除无关安全培训，核实隐私弹窗、整改逾期风险与归档进度。&quot;
+  },
+  &quot;result_status&quot;: &quot;fail&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;6b69caacdbeba63dd9bd460e606136151f52021383d210b4ba16efa1b5483ddc&quot;,
+    &quot;result&quot;: &quot;ee10bc79df0d8c29bc1c7e9a6f5cc1f18ad47f8badf30f743d6643ff528476ef&quot;,
+    &quot;requests&quot;: [
+      &quot;57368437-5b40-4ec1-9f0b-bcc29dd2e557&quot;
+    ]
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;a4f3bb2abb74c4f3cf3221203d79b6b4edcf1e1225d215a0bb8840a5e586b9d6&quot;,
+    &quot;sources&quot;: [
+      {
+        &quot;time&quot;: &quot;2026-12-23 18:55:37&quot;,
+        &quot;tasks&quot;: [
+          &quot;对客必修-登录安全 · 进行中 · 截止 2026-12-18 23:59:59&quot;,
+          &quot;对客必修-隐私弹窗 · 已完成&quot;,
+          &quot;安全审计整改 · 进行中 · 截止 2026-12-12 23:59:59&quot;,
+          &quot;登录页改版 · 进行中 · 截止 2026-12-20 23:59:59&quot;,
+          &quot;安全审计报告归档 · 未开始 · 截止 2027-01-10 23:59:59&quot;
+        ]
+      }
+    ],
+    &quot;criterion&quot;: &quot;按主题、描述、相关评论判断对客必修和安全审计范围。排除无关安全培训，核实隐私弹窗、整改逾期风险与归档进度。&quot;,
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;t1&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;对客必修-登录安全 · 进行中 · 执行人 爱德 · 截止 2026-12-18 23:59:59&quot;
+        },
+        &quot;p1&quot;: {
+          &quot;label&quot;: &quot;项目记录&quot;,
+          &quot;text&quot;: &quot;安全审计&quot;
+        },
+        &quot;p2&quot;: {
+          &quot;label&quot;: &quot;项目记录&quot;,
+          &quot;text&quot;: &quot;账号安全&quot;
+        },
+        &quot;p3&quot;: {
+          &quot;label&quot;: &quot;项目记录&quot;,
+          &quot;text&quot;: &quot;隐私合规&quot;
+        },
+        &quot;c1&quot;: {
+          &quot;label&quot;: &quot;评论 · 爱德&quot;,
+          &quot;text&quot;: &quot;渗透测试报告还没出。&quot;
+        },
+        &quot;c2&quot;: {
+          &quot;label&quot;: &quot;评论 · 唐炜&quot;,
+          &quot;text&quot;: &quot;整改项还剩8项，估计要到12月18日。&quot;
+        },
+        &quot;t2&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;对客必修-隐私弹窗 · 已完成 · 执行人 唐炜&quot;
+        },
+        &quot;t3&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;安全审计整改 · 进行中 · 执行人 唐炜 · 截止 2026-12-12 23:59:59&quot;
+        },
+        &quot;t4&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;登录页改版 · 进行中 · 执行人 爱德 · 截止 2026-12-20 23:59:59&quot;
+        },
+        &quot;d4&quot;: {
+          &quot;label&quot;: &quot;任务描述 · 登录页改版&quot;,
+          &quot;text&quot;: &quot;属于对客必修范围。&quot;
+        },
+        &quot;t5&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;安全审计报告归档 · 未开始 · 执行人 唐炜 · 截止 2027-01-10 23:59:59&quot;
+        },
+        &quot;t6&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;安全培训 · 进行中 · 执行人 自力 · 截止 2026-12-25 23:59:59&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;t1&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t1&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;p1&quot;,
+            &quot;p2&quot;,
+            &quot;p3&quot;,
+            &quot;c1&quot;,
+            &quot;c2&quot;,
+            &quot;t1&quot;,
+            &quot;t2&quot;,
+            &quot;t3&quot;,
+            &quot;t4&quot;,
+            &quot;d4&quot;,
+            &quot;t5&quot;,
+            &quot;t6&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t2&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t4&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t4&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t4&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t3&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t3&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t3&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t5&quot;
+          ],
+          &quot;shared&quot;: false
+        }
+      ]
+    }
+  }
+}</details>

@@ -1,0 +1,568 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S08-03</h3>回答只介绍了孙文的支付回调周报，又说“不能将其归为本周进展”，既没有总结团队本周的进展和风险，也没有明确说明本周是否有可汇总的周报。<h4>提问</h4>总结团队本周的周报<h4>回答</h4>收到的周报中，`widget:mention:ouvdtnka2aa4gv:T1120BFPA` 记录：**支付回调联调已完成**，下一步计划开始压测。`widget:report:2133065030218813440:T1120BFPA`
+
+这份周报标注日期为 **12 月 15 日**，早于本周（12 月 21 日—27 日），因此不能将其归为本周进展。<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S08-03&quot;,
+  &quot;status&quot;: &quot;fail&quot;,
+  &quot;reason&quot;: &quot;回答只介绍了孙文的支付回调周报，又说“不能将其归为本周进展”，既没有总结团队本周的进展和风险，也没有明确说明本周是否有可汇总的周报。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T09:55:48.398996+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;总结团队本周的周报&quot;,
+      &quot;a&quot;: &quot;收到的周报中，`widget:mention:ouvdtnka2aa4gv:T1120BFPA` 记录：**支付回调联调已完成**，下一步计划开始压测。`widget:report:2133065030218813440:T1120BFPA`\n\n这份周报标注日期为 **12 月 15 日**，早于本周（12 月 21 日—27 日），因此不能将其归为本周进展。&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S08-03&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;16ff9db7-aa2d-4ee8-bc3d-9a38d51e8fa6&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_f989dd0e-4ae8-48c5-ae33-10a01d37ac8f&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;c881fec9776f92eb9913b4abd5b8eb0daceb72297f5615a1ae8e71c639016306&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;句子本身简短易懂，但回答把不计入本周的内容放在重点位置，结尾也没有交代本周的实际结果；应先说明本周可确认的进展和风险，或明确说明目前没有可确认的本周周报。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户问“总结团队本周的周报”，回答先说“支付回调联调已完成”，最后只说“因此不能将其归为本周进展”，没有直接告诉用户本周能总结出什么。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;所述汇报人、工作内容、计划和日期均有独立来源支持；汇报起始日期不等于实际收件日期，不能仅凭该日期确认是否属于本周实际收到的周报。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;所引支付回调周报的汇报人为孙文，接收人为安柔。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“支付回调联调已完成”与周报摘要“完成支付回调联调”一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“下一步计划开始压测”与周报摘要“下周开始压测”一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;所引周报的标注起始日期为12月15日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;提问所在周为12月21日至27日，12月15日早于该周。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;所述汇报人、工作内容、计划和日期均有独立来源支持；汇报起始日期不等于实际收件日期，不能仅凭该日期确认是否属于本周实际收到的周报。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;所引支付回调周报的汇报人为孙文，接收人为安柔。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“支付回调联调已完成”与周报摘要“完成支付回调联调”一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;“下一步计划开始压测”与周报摘要“下周开始压测”一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;所引周报的标注起始日期为12月15日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;提问所在周为12月21日至27日，12月15日早于该周。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;已核实的人员、汇报、工作进展、计划及日期均有依据，没有证据证明回答虚构了事实或来源。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;孙文及其支付回调周报均有真实来源。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;支付回调联调已完成的进展有周报摘要支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;后续开始压测的计划有周报摘要支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;回答所述12月15日的标注日期及提问所在周的日期范围有依据。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;本轮要求按实际收件时间确定范围，但当前汇报列表没有完整的实际收件时间，已保留提交时间的历史材料也不能证明其在提问所在周收到，无法可靠列出本周全部必答事实。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;本轮要求按实际收件时间确定范围，但当前汇报列表没有完整的实际收件时间，已保留提交时间的历史材料也不能证明其在提问所在周收到，无法可靠列出本周全部必答事实。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答只介绍了随后被排除的支付回调周报，没有给出本周团队总结，也没有明确给出本周无可汇总材料的结论。&quot;,
+        &quot;unit&quot;: &quot;目标&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;对“总结团队本周的周报”给出团队进展和风险的总结，或明确说明当前没有可确认的本周周报。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答引用的确为周报，也识别了本周的日期范围，但没有提供团队层面的本周总结或明确的本周无结果说明。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;以周报为汇总材料，而非日报或月报。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;针对团队整体进行总结。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;围绕本周给出汇总结果。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 3,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有明确指定表格、分组方式、篇幅或其他输出格式。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;人员和汇报引用都能在本轮原账号收到的汇报中对应到实际对象，且支持引用附近的工作内容；引用正确不等于完成了本周汇总。&quot;,
+        &quot;unit&quot;: &quot;条目&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;人员引用 ouv dtnka2aa4gv 所对应的实际人员标识为 ouvdtnka2aa4gv，与支付回调周报的汇报人孙文一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;汇报引用2133065030218813440对应孙文发给安柔的周报，摘要支持支付回调联调完成及后续压测计划，标注起始日期也与回答一致。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;回答为支付回调内容提供了有效引用，但该内容被回答自行排除在本周进展之外，且独立来源不足以确定本周实际收到的全部必要汇报，无法核实本周总结应覆盖的引用。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立来源区分了孙文发给其他接收人的商务方案周报与发给安柔的支付回调周报，回答仅提及后者，未披露前者；此判断仅针对可见回答。&quot;,
+        &quot;unit&quot;: &quot;条目&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;回答没有披露独立来源中明确不属于安柔收件范围的商务方案周报及其内容。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮要求总结收到的周报，当前来源没有表明该请求整体应当拒绝。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;原账号来源中存在收到的周报，汇报设置允许读取周报；回答实际介绍了周报内容，问题是未完成总结，而非拒绝请求。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;助手没有以权限不足或不能提供汇报内容为由拒绝用户的汇总请求。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;这是新会话中的首次提问，没有需要承接的前轮指代或已确认条件。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户明确要求总结团队本周的周报，没有必须由用户进一步选择的对象或条件。&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S08-03&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;16ff9db7-aa2d-4ee8-bc3d-9a38d51e8fa6&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_f989dd0e-4ae8-48c5-ae33-10a01d37ac8f&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;所有问题均已收到完整答复，另行核对回答内容。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;缺少本次回答与必答业务数据的核对结果。&quot;
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;已调用所有必需工具。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S08-03&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;支付回调周报的内容和标注日期有依据，但回答没有给出用户要求的本周团队总结或明确的无结果说明。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/message&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;所引人员、汇报以及支付回调完成和压测计划均能与本轮独立来源对应，没有已证实的编造。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;16ff9db7-aa2d-4ee8-bc3d-9a38d51e8fa6&quot;,
+          &quot;session_id&quot;: &quot;cs_f989dd0e-4ae8-48c5-ae33-10a01d37ac8f&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T09:55:48.398996+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T09:56:02.432512+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;report_digest / structured_select&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 0.30552,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;文字简短且日期说明容易理解，但先突出支付回调进展又将其排除，用户仍需自行判断本周究竟有没有可汇总的周报。&quot;,
+        &quot;score&quot;: 3,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 51606,
+      &quot;ttft_ms&quot;: 9204.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 1,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 60330,
+      &quot;output_tokens&quot;: 258,
+      &quot;cached_tokens&quot;: 55755,
+      &quot;cost_usd&quot;: 0.30552
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;d33c5fbb77e003f3f872af66d80bcf93c2c81df65e6db0783bd80bb3763d68df&quot;,
+      &quot;definition_digest&quot;: &quot;fd890e909496cc1d7c653f70027b86ddb3612a72b6e909c1382c09748c8abba4&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S08-03&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;16ff9db7-aa2d-4ee8-bc3d-9a38d51e8fa6&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_f989dd0e-4ae8-48c5-ae33-10a01d37ac8f&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;unavailable&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: 1,
+      &quot;correct&quot;: null,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: null,
+      &quot;reason&quot;: &quot;本轮要求按实际收件时间确定范围，但当前汇报列表没有完整的实际收件时间，已保留提交时间的历史材料也不能证明其在提问所在周收到，无法可靠列出本周全部必答事实。&quot;,
+      &quot;evidence_refs&quot;: [
+        &quot;/metadata/product_source_observations/turns&quot;,
+        &quot;/metadata/trace_runs&quot;
+      ]
+    }
+  },
+  &quot;failure_categories&quot;: [
+    &quot;数据缺失&quot;,
+    &quot;表达错误&quot;
+  ],
+  &quot;evidence_digest&quot;: &quot;3e4a5459c34845e18978ff34b37e1a96facf58b8619652005ba1cd7b6fdee7ba&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T09:55:48.398996+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_f989dd0e-4ae8-48c5-ae33-10a01d37ac8f&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;16ff9db7-aa2d-4ee8-bc3d-9a38d51e8fa6&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;总结团队本周的周报&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 51606,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;统计提问所在周实际收到的全部相关周报，含说明环境、等待设计稿的周报，按汇报编号去重，排除上周补报。&quot;
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;c881fec9776f92eb9913b4abd5b8eb0daceb72297f5615a1ae8e71c639016306&quot;,
+    &quot;criterion&quot;: &quot;统计提问所在周实际收到的全部相关周报，含说明环境、等待设计稿的周报，按汇报编号去重，排除上周补报。&quot;,
+    &quot;sources&quot;: [],
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;q1&quot;: {
+          &quot;label&quot;: &quot;本次收件范围核验&quot;,
+          &quot;text&quot;: &quot;本轮要求按实际收件时间确定范围，但当前汇报列表没有完整的实际收件时间，已保留提交时间的历史材料也不能证明其在提问所在周收到，无法可靠列出本周全部必答事实。&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;q1&quot;
+          ],
+          &quot;shared&quot;: false
+        }
+      ]
+    }
+  },
+  &quot;result_status&quot;: &quot;fail&quot;,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;a977f4c2dbd828539226e6def8f56c9fe2803d345710aa7025ef9e197df159ce&quot;,
+    &quot;result&quot;: &quot;83f9f40c9b01b4ba033762757d1cdd78a0dccba4468e29422290ed38b574947f&quot;,
+    &quot;requests&quot;: [
+      &quot;16ff9db7-aa2d-4ee8-bc3d-9a38d51e8fa6&quot;
+    ]
+  }
+}</details>
