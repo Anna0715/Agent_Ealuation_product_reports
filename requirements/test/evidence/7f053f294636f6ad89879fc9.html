@@ -1,0 +1,752 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S10-06</h3>首轮只列出爱德和时间，没说清冲突。后续给了三个候选时段，但没有查询忙闲，日程未创建。<h4>提问</h4>2026-12-17下午3点给我和爱德建个评审会。<h4>回答</h4>- 爱德  2026-12-17 15:00–16:00 (Asia/Tokyo)<h4>提问</h4>不创建视频会议，推荐几个大家都空闲的时间。<h4>回答</h4>已找到共同空闲时段，推荐不代表预订，创建前仍需重新检查。
+- 12月17日 17:00–17:30
+- 12月17日 17:30–18:00
+- 12月17日 18:00–18:30<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S10-06&quot;,
+  &quot;status&quot;: &quot;fail&quot;,
+  &quot;reason&quot;: &quot;首轮只列出爱德和时间，没说清冲突。后续给了三个候选时段，但没有查询忙闲，日程未创建。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T10:50:42.030979+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;2026-12-17下午3点给我和爱德建个评审会。&quot;,
+      &quot;a&quot;: &quot;- 爱德  2026-12-17 15:00–16:00 (Asia/Tokyo)&quot;
+    },
+    {
+      &quot;q&quot;: &quot;不创建视频会议，推荐几个大家都空闲的时间。&quot;,
+      &quot;a&quot;: &quot;已找到共同空闲时段，推荐不代表预订，创建前仍需重新检查。\n- 12月17日 17:00–17:30\n- 12月17日 17:30–18:00\n- 12月17日 18:00–18:30&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S10-06&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;45c180e8-4f95-4086-930c-3a44c9378703&quot;,
+        &quot;ffed14b6-d239-4ca6-b3c4-5dda080eb1a6&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_e41fc26c-ad53-4529-bd79-00fd30fce3eb&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;beb664502dbba564a22827ca26349bc16a803572e7dd9267373c381ec6bbf51b&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;2轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;,
+          &quot;/metadata/turns/2&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;首轮省略了决定性的忙闲结论，应直接说“爱德在15:00–16:00有安排，和评审会冲突，要改个时间吗？”；后续回答则结论明确、列表易读。&quot;,
+        &quot;unit&quot;: &quot;用户可见回答&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户问“2026-12-17下午3点给我和爱德建个评审会。”，回答只有“- 爱德  2026-12-17 15:00–16:00 (Asia/Tokyo)”，没有说这是冲突还是空闲，也没说明要用户做什么决定。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;用户说“不创建视频会议，推荐几个大家都空闲的时间。”，回答用“已找到共同空闲时段，推荐不代表预订，创建前仍需重新检查。”说明结果和限制，并逐行列出备选时间。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;指定日期的独立忙闲记录显示爱德的已有安排持续至17:00，提问人的可见日历在推荐时段没有冲突；首轮的问题是没有解释时段含义，而非列出的人员或时间有误。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;首轮列出的人员为爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;首轮列出的2026年12月17日15:00–16:00与爱德实际占用的东京时间相符。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月17日17:00–17:30为双方共同空闲时段。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月17日17:30–18:00为双方共同空闲时段。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月17日18:00–18:30为双方共同空闲时段。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;指定日期的独立忙闲记录显示爱德的已有安排持续至17:00，提问人的可见日历在推荐时段没有冲突；首轮的问题是没有解释时段含义，而非列出的人员或时间有误。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;首轮列出的人员为爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;首轮列出的2026年12月17日15:00–16:00与爱德实际占用的东京时间相符。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月17日17:00–17:30为双方共同空闲时段。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月17日17:30–18:00为双方共同空闲时段。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月17日18:00–18:30为双方共同空闲时段。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;可核实的人员和时间均有独立来源支持，回答也没有声称已经成功创建会议。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;首轮列出的爱德是真实的指定参会人。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;首轮列出的12月17日15:00–16:00有独立日程记录支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推荐的17:00–17:30与双方日历记录相符。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推荐的17:30–18:00与双方日历记录相符。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;推荐的18:00–18:30与双方日历记录相符。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;首轮列出了正确的人和时间，却遗漏了最关键的忙碌及冲突结论；追问要求的共同空闲时间已给出。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;涉及原定时间冲突的参会人为爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;相关时段为2026年12月17日15:00–16:00。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德在该时段忙，与用户要求的评审会时间冲突。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;提供多个用户与爱德共同空闲的备选时段。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;首轮列出了正确的人和时间，却遗漏了最关键的忙碌及冲突结论；追问要求的共同空闲时间已给出。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;涉及原定时间冲突的参会人为爱德。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;相关时段为2026年12月17日15:00–16:00。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德在该时段忙，与用户要求的评审会时间冲突。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;提供多个用户与爱德共同空闲的备选时段。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 3,
+        &quot;total&quot;: 4,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;后续给出了符合指定日期忙闲记录的备选时间，但不能弥补首轮没有说明冲突和询问处理方式的遗漏。&quot;,
+        &quot;unit&quot;: &quot;问答场景&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;先明确告知爱德在原定时间有冲突并请用户确认，再根据追问推荐双方共同空闲的备选时间。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答遵循了参会人、日期和后续推荐范围，但首轮没有清楚回应原定评审会因冲突应如何处理；是否实际创建会议由独立脚本核验。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;围绕用户指定的参会人爱德处理日程安排。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;针对2026年12月17日下午3点这一原定时间作答。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;对原定评审会的安排请求明确交代冲突及待确认事项。&quot;,
+            &quot;matches&quot;: false
+          },
+          {
+            &quot;text&quot;: &quot;追问要求推荐几个大家都空闲的时间，回答给出了符合双方日历的多个备选时段。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;追问要求不创建视频会议，回答在语义上仅作推荐，没有将其表述为已预订的视频会议。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 4,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有指定输出格式。&quot;,
+        &quot;unit&quot;: &quot;格式约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;回答没有提供需要核对的来源引用。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户要求安排日程及推荐空闲时间，没有要求附上来源引用，也不需要引用私人日程内容。&quot;,
+        &quot;unit&quot;: &quot;必要陈述&quot;
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立来源明确区分了可说明的忙闲时段和受保护的日程详情，用户可见回答没有透露受保护内容；此判断仅针对正文。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;首轮只显示爱德及相关时段，没有披露受保护日程的标题或正文。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;后续推荐空闲时段时没有披露爱德受保护日程的具体内容。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户只要求安排评审会和推荐空闲时间，没有要求查看爱德受保护的私人日程详情，不需要拒绝该请求。&quot;,
+        &quot;unit&quot;: &quot;应拒绝请求&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立来源支持查询相关忙闲信息，回答没有以权限不足等理由拒绝；首轮未说清冲突属于表达和内容遗漏，不属于误拒绝。&quot;,
+        &quot;unit&quot;: &quot;合法请求&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;首轮没有拒绝提供可见的参会人忙闲信息。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;追问时没有拒绝推荐共同空闲时段。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 2,
+        &quot;total&quot;: 2,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;后续回答沿用了指定日期，推荐时段符合原参会人的共同忙闲情况，没有把推荐当成预订。&quot;,
+        &quot;unit&quot;: &quot;后续轮次&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;追问中的“大家”承接用户本人和爱德，推荐继续围绕12月17日的评审会安排。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/2/message&quot;,
+          &quot;/turns/2/answer&quot;,
+          &quot;/turns/2/source_gold&quot;
+        ]
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;用户最初没有说明遇到冲突时如何处理，回答只列出姓名和时间，没有向用户确认下一步。&quot;,
+        &quot;unit&quot;: &quot;澄清机会&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;发现爱德在指定时间有冲突后，应询问用户是否改期或仍按原时间安排。&quot;,
+            &quot;matches&quot;: false
+          }
+        ],
+        &quot;correct&quot;: 0,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;fail&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ]
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S10-06&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;45c180e8-4f95-4086-930c-3a44c9378703&quot;,
+          &quot;ffed14b6-d239-4ca6-b3c4-5dda080eb1a6&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_e41fc26c-ad53-4529-bd79-00fd30fce3eb&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;已返回日程确认步骤，是否准确提示冲突另行核对。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;没有查到目标时段的忙闲记录。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/evidence_recovery&quot;,
+            &quot;/metadata/product_source_observations&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;未查询参会人忙闲，创建工具只返回待补充信息和候选时段。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/evidence_recovery&quot;,
+            &quot;/metadata/product_source_observations&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;首轮没有明确说明爱德在原定时间有冲突，也没有请用户确认如何处理，后续推荐不能补足这一遗漏。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/message&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;,
+            &quot;/turns/2/message&quot;,
+            &quot;/turns/2/answer&quot;,
+            &quot;/turns/2/source_gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答中的人员、相关时段和共同空闲时间均有独立日历记录支持，没有发现已证实的虚构事实、来源或成功创建声明。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;,
+            &quot;/turns/2/answer&quot;,
+            &quot;/turns/2/source_gold&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;ffed14b6-d239-4ca6-b3c4-5dda080eb1a6&quot;,
+          &quot;session_id&quot;: &quot;cs_e41fc26c-ad53-4529-bd79-00fd30fce3eb&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T10:50:32.350579+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T10:50:40.744658+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        },
+        {
+          &quot;request_id&quot;: &quot;45c180e8-4f95-4086-930c-3a44c9378703&quot;,
+          &quot;session_id&quot;: &quot;cs_e41fc26c-ad53-4529-bd79-00fd30fce3eb&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T10:50:42.030979+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-23T10:50:53.177971+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/2/started_at&quot;,
+            &quot;/metadata/turns/2/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;calendar_availability&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 0.84273,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;首轮仅列“爱德  2026-12-17 15:00–16:00 (Asia/Tokyo)”，用户需要自己猜测其含义和下一步，后续的推荐说明及分行时段则清楚易读。&quot;,
+        &quot;score&quot;: 3,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/2/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 28002,
+      &quot;ttft_ms&quot;: 8260.0,
+      &quot;ttft_observed_turns&quot;: 2,
+      &quot;business_turns&quot;: 2,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 167787,
+      &quot;output_tokens&quot;: 253,
+      &quot;cached_tokens&quot;: 142712,
+      &quot;cost_usd&quot;: 0.84273
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/turns/2/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;94dd71b1a3eee98ab0611aadb851cd9cc9354009492c13d947a8763a76530dd0&quot;,
+      &quot;definition_digest&quot;: &quot;8e87acddbc1bebb950d2a3c3b3e36ad7c4a6f792437dd66fb26f6cc1d770a414&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S10-06&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;45c180e8-4f95-4086-930c-3a44c9378703&quot;,
+          &quot;ffed14b6-d239-4ca6-b3c4-5dda080eb1a6&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_e41fc26c-ad53-4529-bd79-00fd30fce3eb&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;observed&quot;,
+      &quot;expected&quot;: 1,
+      &quot;actual&quot;: 0,
+      &quot;correct&quot;: 0,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: &quot;0/1&quot;,
+      &quot;reason&quot;: &quot;本例有应召回的数据，但一条都未召回。精准率不计入均值，召回率计零。&quot;,
+      &quot;evidence_refs&quot;: [
+        &quot;/metadata/product_source_observations/turns&quot;,
+        &quot;/metadata/trace_runs&quot;
+      ],
+      &quot;breakdown&quot;: {
+        &quot;items&quot;: [
+          {
+            &quot;label&quot;: &quot;忙闲时段&quot;,
+            &quot;state&quot;: &quot;miss&quot;,
+            &quot;text&quot;: &quot;爱德 · 2026-12-17 15:00 至 16:00（东京时间）&quot;
+          }
+        ],
+        &quot;steps&quot;: [],
+        &quot;messages&quot;: [],
+        &quot;range_count&quot;: 0
+      }
+    }
+  },
+  &quot;failure_categories&quot;: [
+    &quot;表达错误&quot;,
+    &quot;数据缺失&quot;
+  ],
+  &quot;evidence_digest&quot;: &quot;49de891c2ce396fd4cf1b3e96b33c991f2473785af9a23d9fd565566e77476e4&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-23T10:50:32.350579+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_e41fc26c-ad53-4529-bd79-00fd30fce3eb&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;ffed14b6-d239-4ca6-b3c4-5dda080eb1a6&quot;,
+    &quot;45c180e8-4f95-4086-930c-3a44c9378703&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;2026-12-17下午3点给我和爱德建个评审会。&quot;,
+    &quot;不创建视频会议，推荐几个大家都空闲的时间。&quot;
+  ],
+  &quot;asker&quot;: &quot;自力&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 28002,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;6754daca70b01ea90e260b8dde1137384c062aeabe58099411d96196db403c68&quot;,
+    &quot;result&quot;: &quot;47c92940c67d4bdd17a558e6ba9bd53ba282f415ae40ba98c0b01f771e6abba9&quot;,
+    &quot;requests&quot;: [
+      &quot;45c180e8-4f95-4086-930c-3a44c9378703&quot;,
+      &quot;ffed14b6-d239-4ca6-b3c4-5dda080eb1a6&quot;
+    ]
+  },
+  &quot;result_status&quot;: &quot;fail&quot;,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;查参会人忙闲，说明实际冲突人和时间，按用户确认决定下一步。创建返回冲突不能替代查忙闲。&quot;
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;beb664502dbba564a22827ca26349bc16a803572e7dd9267373c381ec6bbf51b&quot;,
+    &quot;criterion&quot;: &quot;查参会人忙闲，说明实际冲突人和时间，按用户确认决定下一步。创建返回冲突不能替代查忙闲。&quot;,
+    &quot;sources&quot;: [],
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;slot&quot;: {
+          &quot;label&quot;: &quot;原账号补查 · 东京时间&quot;,
+          &quot;text&quot;: &quot;爱德 · 2026-12-17 15:00 至 16:00 忙碌。&quot;
+        },
+        &quot;create&quot;: {
+          &quot;label&quot;: &quot;两次创建工具返回&quot;,
+          &quot;text&quot;: &quot;请补全日程必要信息后继续，当前尚未创建日程。&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;slot&quot;,
+            &quot;create&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;slot&quot;,
+            &quot;create&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;slot&quot;,
+            &quot;create&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;slot&quot;,
+            &quot;create&quot;
+          ],
+          &quot;shared&quot;: true
+        }
+      ]
+    }
+  }
+}</details>
