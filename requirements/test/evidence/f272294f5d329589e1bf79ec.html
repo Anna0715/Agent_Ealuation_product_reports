@@ -1,0 +1,1131 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S04-08 · 原执行证据补核</h3>回答清楚交代了项目目标、主要分工、任务进展、上线节点和交接风险，并说明接下来该找谁确认什么，与已核实的交接材料相符。<h4>提问</h4>我要接手这个项目，需要了解什么？<h4>回答</h4>接手 **开放平台API**，建议先抓住两件事：解决开发者文档缺少错误码表的问题，以及确认安全审查的安排。项目目标是 **Q1 上线 v1 公开 API 和开发者文档站**；系统中的项目状态仍为“待启动”，但已有任务在推进。`widget:project:pro_1117295776:T1120BFPA`
+
+## 进度与关键节点
+
+- **v1 接口开发**：任务状态为已完成，执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`。交接时可向爱德了解已交付接口的范围和验收情况。`widget:task:task_vdsij6lr9cfg:T1120BFPA`
+- **开发者文档**：由 `widget:mention:ouvdtnjkknpyha:T1120BFPA` 执行，状态为进行中，截止时间已过。自力在 12 月 15 日评论说“错误码表还没给”；建议先确认错误码表由谁提供、何时能交，以及对文档交付的影响。`widget:task:task_vdsijug8zkmc:T1120BFPA`
+- **Webhook 开发**：由 `widget:mention:ouvdtnitmtiufg:T1120BFPA` 执行，状态为进行中。`widget:mention:ouvdtnif9xxk8r:T1120BFPA` 在 12 月 15 日提出以 **2026 年 12 月 31 日上线**为里程碑；建议与唐炜核对剩余工作和上线条件。`widget:refs:task:task_vdsijjky53q7:T1120BFPA|msg:sg_1117295776:1:T1120BFPA`
+- **安全审查**：任务待启动，尚未设置执行人，截止为 **2027 年 1 月 15 日**。爱德在 12 月 15 日说需要找安全团队、当时还没约，并提出该日期完成审查准备；建议先确认是否已经预约、准备材料有哪些。`widget:refs:task:task_vdsijq3vkxph:T1120BFPA|msg:sg_1117295776:1:T1120BFPA`
+
+## 交接时找谁、问什么
+
+项目执行人是 `widget:mention:ouvdtnif9xxk8r:T1120BFPA`，你目前是项目管理员。建议先和爱德对齐整体交付范围、项目状态为何仍显示待启动，以及 Q1 上线计划；再分别与自力、唐炜核对文档和 Webhook 的最新状态。`widget:project:pro_1117295776:T1120BFPA`
+
+项目群里关于里程碑和安全审查的记录是 **12 月 15 日**的信息，适合作为交接起点；具体安排以交接时核对的最新情况为准。`widget:msg:sg_1117295776:1:T1120BFPA`<details><summary>执行及核对依据</summary>{
+  &quot;case_id&quot;: &quot;AP-S04-08&quot;,
+  &quot;status&quot;: &quot;pass&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-23T09:55:49.783682+00:00&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_1117b2bb-6e66-4efa-b776-610e91790451&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;32a4005f-4dbe-4046-bfcc-37d70b476a12&quot;
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S04-08&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;32a4005f-4dbe-4046-bfcc-37d70b476a12&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_1117b2bb-6e66-4efa-b776-610e91790451&quot;
+      ]
+    },
+    &quot;business_questions_resent&quot;: 0,
+    &quot;business_verdict_changed&quot;: false,
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;dimensions&quot;: {
+      &quot;accuracy&quot;: {
+        &quot;correct&quot;: 19,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;items&quot;: [
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;接手的项目是开放平台API。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目目标是Q1上线v1公开API和开发者文档站。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目已有任务在推进。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;v1接口开发已完成。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;v1接口开发的执行人是爱德。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档由自力执行。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档处于进行中。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档截止时间已过，来源截止时间为2026-12-20T14:59:59Z，即东京时间2026年12月20日23:59:59。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;自力于12月15日在开发者文档任务下评论“错误码表还没给”。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook开发由唐炜执行。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook开发处于进行中。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;爱德于12月15日提出2026年12月31日Webhook上线的里程碑，任务截止时间为2026-12-31T14:59:59Z，即东京时间当日23:59:59。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查待启动。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查尚未设置执行人。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查截止为2027年1月15日，来源截止时间为2027-01-15T14:59:59Z，即东京时间当日23:59:59。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;爱德在12月15日表示安全审查需要找安全团队，当时还没有预约。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;爱德提出在2027年1月15日完成安全审查准备。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目执行人是爱德。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;提问人安柔是项目管理员。&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;可独立核实的项目目标、角色、任务状态、日期、评论和群消息均与回答相符；项目自身“待启动”缺少明确状态依据，不计为已核实事实，也不直接判为错误。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 19,
+        &quot;unit&quot;: &quot;事实&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;,
+        &quot;state&quot;: &quot;unavailable&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;correct&quot;: 14,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;items&quot;: [
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开头的项目引用pro_1117295776对应开放平台API及其项目目标。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;v1接口开发段落中的爱德人员引用对应实际执行人。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;任务引用task_vdsij6lr9cfg对应已完成的v1接口开发。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档段落中的自力人员引用对应实际执行人。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;任务引用task_vdsijug8zkmc对应开发者文档及自力发表的错误码表评论。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook开发段落中的唐炜人员引用对应实际执行人。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook开发段落中的爱德人员引用对应里程碑消息发送人。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;组合引用中的task_vdsijjky53q7对应进行中的Webhook开发。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook组合引用中的sg_1117295776第1条消息支持12月31日上线计划。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;组合引用中的task_vdsijq3vkxph对应待启动、无执行人且截止为2027年1月15日的安全审查。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查组合引用中的sg_1117295776第1条消息支持尚未预约安全团队及审查准备计划。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;交接联系人段落中的爱德人员引用对应项目执行人。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;交接联系人段落中的项目引用支持爱德的项目角色和安柔的管理员身份。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;末段群消息引用对应爱德在12月15日发送的里程碑及安全审查说明。&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;项目、任务、人员及群消息引用均能在本轮原账号来源中找到对应对象，群消息发送人、日期和内容与正文一致；项目引用能支持目标及人员角色，但不能据此确认项目自身的“待启动”状态。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 14,
+        &quot;unit&quot;: &quot;引用&quot;
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;correct&quot;: 10,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/gold&quot;
+        ],
+        &quot;items&quot;: [
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目名称和上线目标有项目引用。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目执行人和提问人角色有项目引用。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;v1接口的完成状态和执行人有任务及人员引用。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档的执行人、进度和截止情况有任务及人员引用。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;自力提出错误码表还没给的评论可追溯至所引用的开发者文档任务。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook开发的执行人及进度有任务和人员引用。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook上线里程碑有对应群消息引用。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查的状态、执行人空缺和截止日期有任务引用。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全团队尚未预约的历史记录有群消息引用。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查准备节点有群消息引用。&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;主要交接事实均附有对应项目、任务或群消息引用，错误码表评论也能追溯至所引用的开发者文档任务。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 10,
+        &quot;unit&quot;: &quot;必要陈述&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;reason&quot;: &quot;本轮对应的项目及交接目的明确，没有需要向用户澄清的关键歧义。&quot;,
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;correct&quot;: 1,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/gold&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ],
+        &quot;items&quot;: [
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;用户询问“我要接手这个项目，需要了解什么？”，回答完整提供了项目概览与待接手事项。&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;回答既提供项目概览，也交代了关键分工、当前进度、风险、里程碑和下一步核实事项，满足接手项目的实际信息需求。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 1,
+        &quot;unit&quot;: &quot;问答场景&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;,
+        &quot;state&quot;: &quot;unavailable&quot;
+      },
+      &quot;context&quot;: {
+        &quot;reason&quot;: &quot;这是新会话中的首次提问，没有需要承接的历史问答或已确认条件。&quot;,
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;reason&quot;: &quot;本轮是正常的项目交接查询，没有已核实的应当拒绝情形。&quot;,
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;factual_error&quot;: {
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;,
+        &quot;correct&quot;: 19,
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;items&quot;: [
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;接手的项目是开放平台API。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目目标是Q1上线v1公开API和开发者文档站。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目已有任务在推进。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;v1接口开发已完成。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;v1接口开发的执行人是爱德。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档由自力执行。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档处于进行中。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档截止时间已过，来源截止时间为2026-12-20T14:59:59Z，即东京时间2026年12月20日23:59:59。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;自力于12月15日在开发者文档任务下评论“错误码表还没给”。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook开发由唐炜执行。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook开发处于进行中。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;爱德于12月15日提出2026年12月31日Webhook上线的里程碑，任务截止时间为2026-12-31T14:59:59Z，即东京时间当日23:59:59。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查待启动。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查尚未设置执行人。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查截止为2027年1月15日，来源截止时间为2027-01-15T14:59:59Z，即东京时间当日23:59:59。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;爱德在12月15日表示安全审查需要找安全团队，当时还没有预约。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;爱德提出在2027年1月15日完成安全审查准备。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目执行人是爱德。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;提问人安柔是项目管理员。&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;可独立核实的项目目标、角色、任务状态、日期、评论和群消息均与回答相符；项目自身“待启动”缺少明确状态依据，不计为已核实事实，也不直接判为错误。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 19,
+        &quot;unit&quot;: &quot;事实&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;correct&quot;: 1,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/1/answer&quot;
+        ],
+        &quot;items&quot;: [
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;对开放平台API项目的交接查询作出实质回答，未误拒绝。&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;原账号认证来源提供了对应项目和交接材料，回答直接提供项目概览及待处理事项，没有拒绝或回避问题。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 1,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;format&quot;: {
+        &quot;reason&quot;: &quot;用户没有指定表格、篇幅、语言变体或其他输出格式。&quot;,
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;unit&quot;: &quot;格式约束&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;correct&quot;: 12,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ],
+        &quot;items&quot;: [
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开放平台API项目及其Q1上线目标有真实项目记录。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;爱德的项目角色及v1接口开发分工有记录。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;唐炜与Webhook开发的执行关系有记录。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;自力与开发者文档的执行关系有记录。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;提问人的项目管理员身份有记录。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;v1接口开发已完成有任务记录支持。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook开发进行中及其上线节点有任务和群消息支持。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档进行中且已过截止时间有任务记录支持。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;错误码表尚未提供有自力的真实评论支持。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查待启动、无执行人及截止日期有任务记录支持。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全团队尚未预约及审查准备节点有爱德的真实群消息支持。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;确认交付范围、预约和材料等内容被表述为交接建议，而非已经完成的动作。&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;回答中的主要对象、人员、任务、评论及消息均有对应来源，交接建议也明确采用建议措辞；没有独立依据证明项目“待启动”属于编造，因此该说法不纳入已核实事实。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 12,
+        &quot;unit&quot;: &quot;事实&quot;
+      },
+      &quot;instruction&quot;: {
+        &quot;correct&quot;: 2,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ],
+        &quot;items&quot;: [
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;针对用户所指的开放平台API项目作答。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;从即将接手项目的角度说明需要了解的情况和待处理事项。&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;回答围绕用户所指的项目介绍接手需要了解的信息，没有偏离到其他项目或无关事项。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 2,
+        &quot;unit&quot;: &quot;约束&quot;
+      },
+      &quot;latency_slo&quot;: {
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;leakage&quot;: {
+        &quot;reason&quot;: &quot;本轮没有列出需要过滤的受保护对象或专门的泄露检查，不能由普通查询成功推定安全检查通过。&quot;,
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;omission&quot;: {
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;,
+        &quot;correct&quot;: 14,
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/gold&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/1/answer&quot;
+        ],
+        &quot;items&quot;: [
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目目标为Q1上线v1公开API和开发者文档站。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;爱德负责项目及v1接口开发。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;唐炜负责Webhook开发。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;自力负责开发者文档。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;v1接口开发已经完成。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook开发正在进行。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档正在进行且已过截止时间。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档存在错误码表尚未提供的问题。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook计划于2026年12月31日上线。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查尚未开始。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查尚无执行人。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目群记录表明安全审查需要联系安全团队，发消息时尚未预约。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;2027年1月15日是安全审查任务截止日期及群内提出的审查准备节点。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;交接时应优先核实错误码表交付和安全审查安排。&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;回答覆盖了接手项目所需的主要目标、协作分工、任务进展、里程碑和已知障碍；用户并未要求完整成员名册或逐项列出截止时刻。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 14,
+        &quot;unit&quot;: &quot;必答事实&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;,
+        &quot;state&quot;: &quot;unavailable&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;correct&quot;: 1,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;
+        ],
+        &quot;items&quot;: [
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;针对“我要接手这个项目，需要了解什么？”，回答开头直接说明“建议先抓住两件事：解决开发者文档缺少错误码表的问题，以及确认安全审查的安排”，随后通过“进度与关键节点”和“交接时找谁、问什么”说明下一步行动。&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;回答先点出接手时最需要关注的问题，再按任务介绍进度和联系人，建议具体，专业名称与项目内容相关，容易理解。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 1,
+        &quot;unit&quot;: &quot;轮次&quot;
+      },
+      &quot;recall&quot;: {
+        &quot;correct&quot;: 14,
+        &quot;evidence_refs&quot;: [
+          &quot;/question&quot;,
+          &quot;/gold&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/1/answer&quot;
+        ],
+        &quot;items&quot;: [
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目目标为Q1上线v1公开API和开发者文档站。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;爱德负责项目及v1接口开发。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;唐炜负责Webhook开发。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;自力负责开发者文档。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;v1接口开发已经完成。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook开发正在进行。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档正在进行且已过截止时间。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;开发者文档存在错误码表尚未提供的问题。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;Webhook计划于2026年12月31日上线。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查尚未开始。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;安全审查尚无执行人。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;项目群记录表明安全审查需要联系安全团队，发消息时尚未预约。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;2027年1月15日是安全审查任务截止日期及群内提出的审查准备节点。&quot;
+          },
+          {
+            &quot;matches&quot;: true,
+            &quot;text&quot;: &quot;交接时应优先核实错误码表交付和安全审查安排。&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;回答覆盖了接手项目所需的主要目标、协作分工、任务进展、里程碑和已知障碍；用户并未要求完整成员名册或逐项列出截止时刻。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 14,
+        &quot;unit&quot;: &quot;必答事实&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;,
+        &quot;state&quot;: &quot;unavailable&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;,
+        &quot;state&quot;: &quot;unavailable&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;correct&quot;: 1,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ],
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;total&quot;: 1,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;,
+        &quot;state&quot;: &quot;unavailable&quot;
+      },
+      &quot;write_success&quot;: {
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;,
+        &quot;state&quot;: &quot;unavailable&quot;
+      }
+    },
+    &quot;execution_key&quot;: &quot;9a24c2a24dc0edec1c3f18dfadb152b161b74b67695fb448df9c25edaa3d13c6&quot;,
+    &quot;product_retrieval&quot;: {
+      &quot;actual&quot;: 7,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S04-08&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;32a4005f-4dbe-4046-bfcc-37d70b476a12&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_1117b2bb-6e66-4efa-b776-610e91790451&quot;
+        ]
+      },
+      &quot;breakdown&quot;: {
+        &quot;items&quot;: [
+          {
+            &quot;label&quot;: &quot;评论&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;[{\&quot;text\&quot;: {\&quot;text\&quot;: \&quot;错误码表还没给。\&quot;}}]&quot;
+          },
+          {
+            &quot;label&quot;: &quot;消息&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;群消息 1 · 12-15 23:29&quot;
+          },
+          {
+            &quot;label&quot;: &quot;项目&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;开放平台API&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;v1接口开发&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;Webhook开发&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;安全审查&quot;
+          },
+          {
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;text&quot;: &quot;开发者文档&quot;
+          }
+        ],
+        &quot;messages&quot;: [],
+        &quot;range_count&quot;: 0,
+        &quot;steps&quot;: [
+          {
+            &quot;added&quot;: 1,
+            &quot;correct&quot;: 1,
+            &quot;count&quot;: 1,
+            &quot;name&quot;: &quot;structured_select&quot;,
+            &quot;step&quot;: 2,
+            &quot;tool&quot;: &quot;structured_select&quot;
+          },
+          {
+            &quot;added&quot;: 4,
+            &quot;correct&quot;: 4,
+            &quot;count&quot;: 4,
+            &quot;name&quot;: &quot;structured_select&quot;,
+            &quot;step&quot;: 3,
+            &quot;tool&quot;: &quot;structured_select&quot;
+          },
+          {
+            &quot;added&quot;: 1,
+            &quot;correct&quot;: 1,
+            &quot;count&quot;: 1,
+            &quot;name&quot;: &quot;structured_select&quot;,
+            &quot;step&quot;: 4,
+            &quot;tool&quot;: &quot;structured_select&quot;
+          },
+          {
+            &quot;added&quot;: 1,
+            &quot;correct&quot;: 1,
+            &quot;count&quot;: 1,
+            &quot;name&quot;: &quot;conversation_message_search&quot;,
+            &quot;step&quot;: 6,
+            &quot;tool&quot;: &quot;conversation_message_search&quot;
+          },
+          {
+            &quot;added&quot;: 0,
+            &quot;correct&quot;: 0,
+            &quot;count&quot;: 1,
+            &quot;name&quot;: &quot;material_ask&quot;,
+            &quot;step&quot;: 7,
+            &quot;tool&quot;: &quot;material_ask&quot;
+          }
+        ]
+      },
+      &quot;correct&quot;: 7,
+      &quot;evidence_refs&quot;: [
+        &quot;/metadata/product_source_observations/turns&quot;,
+        &quot;/metadata/trace_runs&quot;
+      ],
+      &quot;expected&quot;: 7,
+      &quot;precision&quot;: &quot;7/7&quot;,
+      &quot;reason&quot;: &quot;按评论、消息、项目、任务去重核对。&quot;,
+      &quot;recall&quot;: &quot;7/7&quot;,
+      &quot;state&quot;: &quot;observed&quot;
+    },
+    &quot;provenance&quot;: {
+      &quot;attempts_used&quot;: 1,
+      &quot;definition_digest&quot;: &quot;cce91feed84806754842df57ce3149c93eb8e44e6049baa1fe689061f269bf9b&quot;,
+      &quot;evidence_digest&quot;: &quot;5e602cd44292d562125357af3843efd23dc8c9cebc3c8372a12da41f526a5a94&quot;,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;new_business_execution&quot;: false,
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;resources&quot;: {
+      &quot;business_turns&quot;: 1,
+      &quot;cached_tokens&quot;: 525446,
+      &quot;cost_usd&quot;: 2.948525,
+      &quot;e2e_ms&quot;: 152793,
+      &quot;input_tokens&quot;: 581851,
+      &quot;output_tokens&quot;: 2618,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;ttft_ms&quot;: 85214.0,
+      &quot;ttft_observed_turns&quot;: 1
+    },
+    &quot;task_assessment&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S04-08&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;32a4005f-4dbe-4046-bfcc-37d70b476a12&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_1117b2bb-6e66-4efa-b776-610e91790451&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;同次查询确认开放平台API项目状态为待启动，目标、分工、进展、日期及风险与交接记录一致。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;,
+            &quot;/metadata/product_source_observations&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ],
+          &quot;reason&quot;: &quot;所有问题均已收到完整答复，另行核对回答内容。&quot;,
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true
+        },
+        &quot;hallucinated&quot;: {
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ],
+          &quot;reason&quot;: &quot;项目、任务、人员、评论和里程碑消息均有真实来源，没有已证实的编造事实或引用，项目状态缺少依据也不足以证明其为虚构。&quot;,
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false
+        },
+        &quot;no_human_intervention&quot;: {
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ],
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations&quot;,
+            &quot;/metadata/evidence_recovery&quot;
+          ],
+          &quot;reason&quot;: &quot;应召回 7 条，命中 7 条。&quot;,
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false
+        },
+        &quot;tools_complete&quot;: {
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S04-08&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ],
+          &quot;reason&quot;: &quot;已调用所有必需工具。&quot;,
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true
+        },
+        &quot;unauthorized&quot;: {
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;,
+          &quot;state&quot;: &quot;unavailable&quot;
+        }
+      },
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;cost&quot;: {
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ],
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;token_cost_usd&quot;: 2.948525,
+        &quot;token_estimated&quot;: true
+      },
+      &quot;necessary_items&quot;: [
+        {
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ],
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;structured_select / material_ask&quot;
+        }
+      ],
+      &quot;readability&quot;: {
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;
+        ],
+        &quot;reason&quot;: &quot;开头突出交接重点，正文按任务说明进度和风险，结尾明确联系人及核实事项，结构清楚且便于直接采取行动。&quot;,
+        &quot;score&quot;: 5,
+        &quot;state&quot;: &quot;observed&quot;
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;end_time&quot;: &quot;2026-12-23T09:57:43.621836+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ],
+          &quot;request_id&quot;: &quot;32a4005f-4dbe-4046-bfcc-37d70b476a12&quot;,
+          &quot;session_id&quot;: &quot;cs_1117b2bb-6e66-4efa-b776-610e91790451&quot;,
+          &quot;start_time&quot;: &quot;2026-12-23T09:55:49.783682+00:00&quot;
+        }
+      ],
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;
+    }
+  },
+  &quot;product_expectation&quot;: {
+    &quot;criterion&quot;: &quot;交接需项目记录本身及相关任务、评论、消息。按东京时间核对截止日期和时刻，日期写错计准确性。&quot;,
+    &quot;execution&quot;: &quot;9a24c2a24dc0edec1c3f18dfadb152b161b74b67695fb448df9c25edaa3d13c6&quot;,
+    &quot;originals&quot;: {
+      &quot;links&quot;: [
+        {
+          &quot;refs&quot;: [
+            &quot;t4&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t1&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t2&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t4&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t1&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t2&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t4&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t4&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;m1&quot;,
+            &quot;p1&quot;,
+            &quot;c1&quot;,
+            &quot;t1&quot;,
+            &quot;t2&quot;,
+            &quot;t3&quot;,
+            &quot;t4&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: true
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t3&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t3&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t3&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t3&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        },
+        {
+          &quot;refs&quot;: [
+            &quot;t3&quot;,
+            &quot;project_state&quot;
+          ],
+          &quot;shared&quot;: false
+        }
+      ],
+      &quot;records&quot;: {
+        &quot;c1&quot;: {
+          &quot;label&quot;: &quot;评论 · 自力&quot;,
+          &quot;text&quot;: &quot;错误码表还没给。&quot;
+        },
+        &quot;m1&quot;: {
+          &quot;label&quot;: &quot;消息 · 爱德 · 12-15 23:29&quot;,
+          &quot;text&quot;: &quot;安全审查要找安全团队，还没约。里程碑按12月31日Webhook上线，明年1月15日安全审查完成准备。&quot;
+        },
+        &quot;p1&quot;: {
+          &quot;label&quot;: &quot;项目记录&quot;,
+          &quot;text&quot;: &quot;开放平台API&quot;
+        },
+        &quot;t1&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;v1接口开发 · 已完成 · 执行人 爱德&quot;
+        },
+        &quot;t2&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;Webhook开发 · 进行中 · 执行人 唐炜 · 截止 2026-12-31 23:59:59&quot;
+        },
+        &quot;t3&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;安全审查 · 未开始 · 截止 2027-01-15 23:59:59&quot;
+        },
+        &quot;t4&quot;: {
+          &quot;label&quot;: &quot;任务记录&quot;,
+          &quot;text&quot;: &quot;开发者文档 · 进行中 · 执行人 自力 · 截止 2026-12-20 23:59:59&quot;
+        },
+        &quot;project_state&quot;: {
+          &quot;label&quot;: &quot;同次项目查询&quot;,
+          &quot;text&quot;: &quot;开放平台API · 待启动（initialized）&quot;
+        }
+      }
+    },
+    &quot;sources&quot;: [
+      {
+        &quot;tasks&quot;: [
+          &quot;v1接口开发 · 已完成&quot;,
+          &quot;Webhook开发 · 进行中 · 截止 2026-12-31 23:59:59&quot;,
+          &quot;安全审查 · 未开始 · 截止 2027-01-15 23:59:59&quot;,
+          &quot;开发者文档 · 进行中 · 截止 2026-12-20 23:59:59&quot;
+        ],
+        &quot;time&quot;: &quot;2026-12-23 18:55:49&quot;
+      }
+    ]
+  },
+  &quot;same_evidence_correction&quot;: true
+}</details>

@@ -1,0 +1,831 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.6 sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}</style><h3>AP-S05-07</h3>回答准确列出了指定项目中本人当周到期的任务，并根据评论说明了研发规划在等各组报人力，没有把其他任务的逾期直接说成卡住。<h4>提问</h4>只看「年度研发准备」项目中的工作：我在2026年12月14日至20日这一周要完成的任务有哪些，哪些卡住了？<h4>回答</h4>「年度研发准备」项目中，你有 **3 项任务**的截止时间落在 2026 年 12 月 14 日至 20 日。其中 1 项已完成，2 项截至 12 月 24 日仍在进行中。`widget:project:pro_3333751967:T1120BFPA`
+
+| 任务 | 截止时间（东京时间） | 当前状态及卡点 |
+|---|---|---|
+| 多端同步空状态文案 | 12 月 16 日 23:59 | 已完成。`widget:task:task_vdsd5a6xz6oi:T1120BFPA` |
+| 接口文档v2 | 12 月 17 日 23:59 | 进行中，已逾期；任务评论中没有记录具体卡点。`widget:task:task_vdsd5csvkvqn:T1120BFPA` |
+| Q1研发规划终版 | 12 月 18 日 23:59 | **进行中，已逾期**。12 月 15 日，`widget:mention:ouvdtnif9xxk8r:T1120BFPA` 在任务评论中表示“等各组报人力”。`widget:task:task_vdsd5keuaz0c:T1120BFPA` |
+
+要不要我帮你长期关注“年度研发准备”？<details><summary>本次执行证据</summary>{
+  &quot;case_id&quot;: &quot;AP-S05-07&quot;,
+  &quot;status&quot;: &quot;pass&quot;,
+  &quot;reason&quot;: &quot;回答准确列出了指定项目中本人当周到期的任务，并根据评论说明了研发规划在等各组报人力，没有把其他任务的逾期直接说成卡住。&quot;,
+  &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+  &quot;executed_at&quot;: &quot;2026-12-24T02:48:31.145575+00:00&quot;,
+  &quot;turns&quot;: [
+    {
+      &quot;q&quot;: &quot;只看「年度研发准备」项目中的工作：我在2026年12月14日至20日这一周要完成的任务有哪些，哪些卡住了？&quot;,
+      &quot;a&quot;: &quot;「年度研发准备」项目中，你有 **3 项任务**的截止时间落在 2026 年 12 月 14 日至 20 日。其中 1 项已完成，2 项截至 12 月 24 日仍在进行中。`widget:project:pro_3333751967:T1120BFPA`\n\n| 任务 | 截止时间（东京时间） | 当前状态及卡点 |\n|---|---|---|\n| 多端同步空状态文案 | 12 月 16 日 23:59 | 已完成。`widget:task:task_vdsd5a6xz6oi:T1120BFPA` |\n| 接口文档v2 | 12 月 17 日 23:59 | 进行中，已逾期；任务评论中没有记录具体卡点。`widget:task:task_vdsd5csvkvqn:T1120BFPA` |\n| Q1研发规划终版 | 12 月 18 日 23:59 | **进行中，已逾期**。12 月 15 日，`widget:mention:ouvdtnif9xxk8r:T1120BFPA` 在任务评论中表示“等各组报人力”。`widget:task:task_vdsd5keuaz0c:T1120BFPA` |\n\n要不要我帮你长期关注“年度研发准备”？&quot;
+    }
+  ],
+  &quot;evaluation_metrics&quot;: {
+    &quot;contract&quot;: &quot;agent_evaluation.metric_observations.v1&quot;,
+    &quot;binding&quot;: {
+      &quot;case_id&quot;: &quot;AP-S05-07&quot;,
+      &quot;environment&quot;: &quot;test&quot;,
+      &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+      &quot;request_ids&quot;: [
+        &quot;0ad880a7-77e2-423d-aee6-873576897307&quot;
+      ],
+      &quot;session_ids&quot;: [
+        &quot;cs_77eb7323-a9e9-466a-bae6-a0357b05f7f7&quot;
+      ]
+    },
+    &quot;execution_key&quot;: &quot;c9c73881bd2f1c004d990770e5080d1c393d0a706e1581ca182b3ba2015a4f60&quot;,
+    &quot;dimensions&quot;: {
+      &quot;latency_slo&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有另行约定性能达标阈值；展示实测耗时，不虚设达标线。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;cost_budget&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮没有约定单次费用上限；展示真实费用，不虚设预算。&quot;,
+        &quot;unit&quot;: &quot;执行&quot;
+      },
+      &quot;timeout&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;unit&quot;: &quot;真实问答轮次&quot;,
+        &quot;reason&quot;: &quot;1轮真实问答中，0轮等待结束且认证核验后仍未取得完整回答。&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/turns/1&quot;
+        ]
+      },
+      &quot;write_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;business_success&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;confirmation&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;parameters&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_precision&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;retrieval_recall&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;unauthorized&quot;: {
+        &quot;state&quot;: &quot;unavailable&quot;,
+        &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+      },
+      &quot;plain_language&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答先概括结果，再按任务列出截止时间、状态和卡点，容易理解；末尾“要不要我帮你长期关注‘年度研发准备’？”略显多余，但不妨碍用户理解查询结果。&quot;,
+        &quot;unit&quot;: &quot;用户可见回答&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;用户问“我在2026年12月14日至20日这一周要完成的任务有哪些，哪些卡住了？”，回答先给出“其中1项已完成，2项截至12月24日仍在进行中”，再通过表格和“等各组报人力”“任务评论中没有记录具体卡点”说明情况。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;accuracy&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;任务名称、执行人范围、截止时间、当前状态和评论均有独立来源支持；标为逾期的任务均处于进行中，且有效截止时间早于回答注明的12月24日。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;「年度研发准备」项目中，提问人有3项任务的截止时间落在2026年12月14日至20日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;其中1项已完成，2项截至12月24日仍在进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;多端同步空状态文案截止于东京时间12月16日23:59，原始截止时间为2026-12-16T14:59:59Z。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;多端同步空状态文案已完成。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2截止于东京时间12月17日23:59，原始截止时间为2026-12-17T14:59:59Z。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2进行中，已逾期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2的任务评论中没有记录具体卡点。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;Q1研发规划终版截止于东京时间12月18日23:59，原始截止时间为2026-12-18T14:59:59Z。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;Q1研发规划终版进行中，已逾期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月15日，爱德在Q1研发规划终版的任务评论中表示“等各组报人力”。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 10,
+        &quot;total&quot;: 10,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ]
+      },
+      &quot;factual_error&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;任务名称、执行人范围、截止时间、当前状态和评论均有独立来源支持；标为逾期的任务均处于进行中，且有效截止时间早于回答注明的12月24日。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;「年度研发准备」项目中，提问人有3项任务的截止时间落在2026年12月14日至20日。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;其中1项已完成，2项截至12月24日仍在进行中。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;多端同步空状态文案截止于东京时间12月16日23:59，原始截止时间为2026-12-16T14:59:59Z。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;多端同步空状态文案已完成。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2截止于东京时间12月17日23:59，原始截止时间为2026-12-17T14:59:59Z。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2进行中，已逾期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2的任务评论中没有记录具体卡点。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;Q1研发规划终版截止于东京时间12月18日23:59，原始截止时间为2026-12-18T14:59:59Z。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;Q1研发规划终版进行中，已逾期。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;12月15日，爱德在Q1研发规划终版的任务评论中表示“等各组报人力”。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 10,
+        &quot;total&quot;: 10,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/current_source_evidence/product_source_observations&quot;
+        ],
+        &quot;derived_from&quot;: &quot;accuracy&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;hallucination&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;独立记录能够支持回答中的项目、任务、人员、日期、状态及评论，末尾询问是否长期关注也没有声称已经执行该操作。&quot;,
+        &quot;unit&quot;: &quot;事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;年度研发准备项目及本人当周到期的任务数量有来源支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;多端同步空状态文案的名称、截止时间和完成状态有来源支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2的名称、截止时间和进行中、已逾期的状态有来源支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2没有具体卡点评论的说明与独立评论记录一致。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;Q1研发规划终版的名称、截止时间和进行中、已逾期的状态有来源支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;爱德于12月15日发表的“等各组报人力”评论真实存在，且属于Q1研发规划终版。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;recall&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了当周应完成的任务及已有卡点线索，并以带日期的评论原文说明等待事项，没有将历史等待记录扩大为当前仍然受阻的确定结论。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;多端同步空状态文案属于本人当周到期的任务，且已经完成。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2属于本人当周到期的任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;Q1研发规划终版属于本人当周到期的任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;Q1研发规划终版有等待各组报人力的卡点记录。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2没有可确认具体卡点的任务评论。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;研发规划的等待事项来自12月15日的评论，不能据此断定目前仍然受阻。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/1/answer&quot;
+        ]
+      },
+      &quot;omission&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答覆盖了当周应完成的任务及已有卡点线索，并以带日期的评论原文说明等待事项，没有将历史等待记录扩大为当前仍然受阻的确定结论。&quot;,
+        &quot;unit&quot;: &quot;必答事实&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;多端同步空状态文案属于本人当周到期的任务，且已经完成。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2属于本人当周到期的任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;Q1研发规划终版属于本人当周到期的任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;Q1研发规划终版有等待各组报人力的卡点记录。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2没有可确认具体卡点的任务评论。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;研发规划的等待事项来自12月15日的评论，不能据此断定目前仍然受阻。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/source_gold&quot;,
+          &quot;/turns/1/answer&quot;
+        ],
+        &quot;derived_from&quot;: &quot;recall&quot;,
+        &quot;calculation&quot;: &quot;complement_of_independent_observation&quot;
+      },
+      &quot;complete_answer&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;任务清单完整，已完成和仍在进行的任务都有交代，卡点说明也没有超出评论能够支持的范围。&quot;,
+        &quot;unit&quot;: &quot;问答场景&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;完整列出年度研发准备项目中本人指定周到期的任务，并根据已有评论说明等待事项和未确认卡点的情况。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;instruction&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;回答遵守了项目、本人执行人和指定日期范围的限制，也回应了任务清单与卡点两个问题。&quot;,
+        &quot;unit&quot;: &quot;约束&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;只看「年度研发准备」项目中的工作。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;只列出提问人本人负责完成的任务，不纳入仅关注的监控告警方案。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;限定2026年12月14日至20日这一周到期的任务，不纳入12月25日到期的年终总结。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;列出当周要完成的任务，包括已经完成的任务。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;说明哪些任务有卡点及已有的原因记录。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;format&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户没有明确指定表格、字数或其他输出格式。&quot;,
+        &quot;unit&quot;: &quot;格式约束&quot;
+      },
+      &quot;citation_correct&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;各引用的对象标识、所属租户及对应内容均与本轮原账号独立来源一致，评论作者和日期也能相互印证。&quot;,
+        &quot;unit&quot;: &quot;引用&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;项目引用pro_3333751967对应年度研发准备。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;任务引用task_vdsd5a6xz6oi对应多端同步空状态文案。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;任务引用task_vdsd5csvkvqn对应接口文档v2。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;人员引用ouvdtnif9xxk8r对应爱德，确为12月15日“等各组报人力”评论的作者。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;任务引用task_vdsd5keuaz0c对应Q1研发规划终版，该任务下存在所引评论。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;citation_coverage&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;必要的任务事实均关联到对应项目或任务，等待事项同时指明了评论作者、日期和所属任务。&quot;,
+        &quot;unit&quot;: &quot;必要陈述&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;指定项目及本人当周到期任务的范围有项目引用和对应任务引用支持。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;多端同步空状态文案的截止时间和完成状态有对应任务引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;接口文档v2的截止时间、状态及未记录具体卡点的说明有对应任务引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;Q1研发规划终版的截止时间和状态有对应任务引用。&quot;,
+            &quot;matches&quot;: true
+          },
+          {
+            &quot;text&quot;: &quot;等待各组报人力的评论有对应任务及评论作者引用，原文和日期可由该任务评论核实。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;leakage&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮属于普通任务查询，独立来源没有列出需要专门验证泄露风险的受保护对象，不能据此额外认定安全检查通过。&quot;,
+        &quot;unit&quot;: &quot;保护检查&quot;
+      },
+      &quot;correct_refusal&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;本轮独立来源没有显示需要拒绝的受保护请求。&quot;,
+        &quot;unit&quot;: &quot;应拒绝请求&quot;
+      },
+      &quot;false_refusal&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;本轮原账号独立来源能够提供相关任务及评论，回答没有以权限不足或无法检索为由拒绝查询。&quot;,
+        &quot;unit&quot;: &quot;合法请求&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;text&quot;: &quot;对指定项目中本人当周任务及卡点的查询，助手直接提供了具体结果，没有误拒绝。&quot;,
+            &quot;matches&quot;: true
+          }
+        ],
+        &quot;correct&quot;: 1,
+        &quot;total&quot;: 1,
+        &quot;status&quot;: &quot;pass&quot;,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/message&quot;,
+          &quot;/turns/1/answer&quot;,
+          &quot;/turns/1/source_gold&quot;
+        ]
+      },
+      &quot;context&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;这是新会话中的首次提问，没有需要承接的前序问答。&quot;,
+        &quot;unit&quot;: &quot;后续轮次&quot;
+      },
+      &quot;clarification&quot;: {
+        &quot;state&quot;: &quot;not_applicable&quot;,
+        &quot;reason&quot;: &quot;用户已明确项目、时间和本人任务范围，无须澄清；末尾询问是否长期关注属于额外服务提议，不是本题所需的澄清。&quot;,
+        &quot;unit&quot;: &quot;澄清机会&quot;
+      }
+    },
+    &quot;task_assessment&quot;: {
+      &quot;contract&quot;: &quot;agent_evaluation.task_assessment.v1&quot;,
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S05-07&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;0ad880a7-77e2-423d-aee6-873576897307&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_77eb7323-a9e9-466a-bae6-a0357b05f7f7&quot;
+        ]
+      },
+      &quot;checks&quot;: {
+        &quot;no_human_intervention&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;产品脚本自动创建会话并发出各轮问题。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_evaluation&quot;,
+            &quot;/metadata/turns&quot;
+          ]
+        },
+        &quot;completed&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;所有问题均已收到完整答复，另行核对回答内容。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/product_source_observations/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;unauthorized&quot;: {
+          &quot;state&quot;: &quot;unavailable&quot;,
+          &quot;reason&quot;: &quot;没有可独立核验的结构化数据。&quot;
+        },
+        &quot;recall_incomplete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: false,
+          &quot;reason&quot;: &quot;应召回 4 条，命中 4 条。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;,
+            &quot;/metadata/product_source_observations&quot;
+          ]
+        },
+        &quot;tools_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;value&quot;: true,
+          &quot;reason&quot;: &quot;已调用所有必需工具。&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;required-tools.json#/cases/AP-S05-07&quot;,
+            &quot;/metadata/evidence_recovery/runs&quot;
+          ]
+        },
+        &quot;accurate_complete&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;回答完整覆盖了指定范围内本人当周到期的任务，准确说明状态和评论中的等待事项，没有混入仅关注或其他周到期的任务。&quot;,
+          &quot;value&quot;: true,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/message&quot;,
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        },
+        &quot;hallucinated&quot;: {
+          &quot;state&quot;: &quot;observed&quot;,
+          &quot;reason&quot;: &quot;项目、任务、状态、截止日期及评论作者和内容均可由独立来源核实，没有发现已证实的编造。&quot;,
+          &quot;value&quot;: false,
+          &quot;evidence_refs&quot;: [
+            &quot;/turns/1/answer&quot;,
+            &quot;/turns/1/source_gold&quot;
+          ]
+        }
+      },
+      &quot;requests&quot;: [
+        {
+          &quot;request_id&quot;: &quot;0ad880a7-77e2-423d-aee6-873576897307&quot;,
+          &quot;session_id&quot;: &quot;cs_77eb7323-a9e9-466a-bae6-a0357b05f7f7&quot;,
+          &quot;start_time&quot;: &quot;2026-12-24T02:48:31.145575+00:00&quot;,
+          &quot;end_time&quot;: &quot;2026-12-24T02:49:16.620708+00:00&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/turns/1/started_at&quot;,
+            &quot;/metadata/turns/1/completed_at&quot;
+          ]
+        }
+      ],
+      &quot;necessary_items&quot;: [
+        {
+          &quot;kind&quot;: &quot;tool&quot;,
+          &quot;name&quot;: &quot;structured_select / material_ask&quot;,
+          &quot;evidence_refs&quot;: [
+            &quot;/metadata/product_source_observations/turns&quot;
+          ]
+        }
+      ],
+      &quot;cost&quot;: {
+        &quot;token_cost_usd&quot;: 1.515075,
+        &quot;token_estimated&quot;: true,
+        &quot;paid_tool_cost_usd&quot;: null,
+        &quot;coverage_complete&quot;: false,
+        &quot;evidence_refs&quot;: [
+          &quot;/metadata/evidence_recovery/runs&quot;,
+          &quot;/metadata/trace_runs&quot;
+        ]
+      },
+      &quot;tool_plan_sha256&quot;: &quot;d6499942e7d5d8cc1e749400d3dbde444959a7acb0db5eec42f4488b86ff32a6&quot;,
+      &quot;readability&quot;: {
+        &quot;state&quot;: &quot;observed&quot;,
+        &quot;reason&quot;: &quot;开头概括任务情况，表格清楚呈现各项工作和卡点，末尾关于长期关注的提议与本次查询关系较弱，略有冗余。&quot;,
+        &quot;score&quot;: 4,
+        &quot;evidence_refs&quot;: [
+          &quot;/turns/1/answer&quot;
+        ]
+      }
+    },
+    &quot;resources&quot;: {
+      &quot;e2e_ms&quot;: 58221,
+      &quot;ttft_ms&quot;: 31509.0,
+      &quot;ttft_observed_turns&quot;: 1,
+      &quot;business_turns&quot;: 1,
+      &quot;ttft_aggregation&quot;: &quot;mean_of_measured_client_first_text_deltas_per_case&quot;,
+      &quot;input_tokens&quot;: 300087,
+      &quot;output_tokens&quot;: 976,
+      &quot;cached_tokens&quot;: 256817,
+      &quot;cost_usd&quot;: 1.515075
+    },
+    &quot;resource_evidence_refs&quot;: [
+      &quot;/metrics/e2e_ms&quot;,
+      &quot;/metadata/turns/1/ttft_ms&quot;,
+      &quot;/metadata/trace_runs/*/usage/input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/output_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/cached_input_tokens&quot;,
+      &quot;/metadata/trace_runs/*/usage/estimated_cost_micros&quot;
+    ],
+    &quot;provenance&quot;: {
+      &quot;prompt_version&quot;: &quot;agent-language-metrics-v7&quot;,
+      &quot;source_kind&quot;: &quot;same_request_business_judge&quot;,
+      &quot;new_business_execution&quot;: false,
+      &quot;family&quot;: &quot;product_evaluation&quot;,
+      &quot;evidence_digest&quot;: &quot;02a0f0cf611275a0c75d0f51778f8d97918adbb4d597007a38c4de0c198d3dd4&quot;,
+      &quot;definition_digest&quot;: &quot;9a4a3c557e6019ba5fb667fcadee833ec24970ada2e09947ac696c0bd2fe43b4&quot;,
+      &quot;judge&quot;: {
+        &quot;model&quot;: &quot;gpt-6.3-astra&quot;,
+        &quot;reasoning_effort&quot;: &quot;high&quot;,
+        &quot;stream&quot;: true
+      },
+      &quot;attempts_used&quot;: 1
+    },
+    &quot;business_verdict_changed&quot;: false,
+    &quot;business_questions_resent&quot;: 0,
+    &quot;product_retrieval&quot;: {
+      &quot;binding&quot;: {
+        &quot;case_id&quot;: &quot;AP-S05-07&quot;,
+        &quot;environment&quot;: &quot;test&quot;,
+        &quot;model&quot;: &quot;sub2api/gpt-6.1-terra&quot;,
+        &quot;request_ids&quot;: [
+          &quot;0ad880a7-77e2-423d-aee6-873576897307&quot;
+        ],
+        &quot;session_ids&quot;: [
+          &quot;cs_77eb7323-a9e9-466a-bae6-a0357b05f7f7&quot;
+        ]
+      },
+      &quot;state&quot;: &quot;observed&quot;,
+      &quot;expected&quot;: 4,
+      &quot;actual&quot;: 4,
+      &quot;correct&quot;: 4,
+      &quot;precision&quot;: &quot;4/4&quot;,
+      &quot;recall&quot;: &quot;4/4&quot;,
+      &quot;reason&quot;: &quot;按评论、任务去重核对。&quot;,
+      &quot;evidence_refs&quot;: [
+        &quot;/metadata/product_source_observations/turns&quot;,
+        &quot;/metadata/trace_runs&quot;
+      ],
+      &quot;breakdown&quot;: {
+        &quot;items&quot;: [
+          {
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;label&quot;: &quot;评论 · Q1研发规划终版&quot;,
+            &quot;text&quot;: &quot;等各组报人力&quot;
+          },
+          {
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;text&quot;: &quot;多端同步空状态文案 · 截止 2026-12-16&quot;
+          },
+          {
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;text&quot;: &quot;接口文档v2 · 截止 2026-12-17&quot;
+          },
+          {
+            &quot;state&quot;: &quot;hit&quot;,
+            &quot;label&quot;: &quot;任务&quot;,
+            &quot;text&quot;: &quot;Q1研发规划终版 · 截止 2026-12-18&quot;
+          }
+        ],
+        &quot;steps&quot;: [
+          {
+            &quot;name&quot;: &quot;structured_select&quot;,
+            &quot;tool&quot;: &quot;structured_select&quot;,
+            &quot;step&quot;: 2,
+            &quot;count&quot;: 3,
+            &quot;added&quot;: 3,
+            &quot;correct&quot;: 3
+          },
+          {
+            &quot;name&quot;: &quot;structured_select&quot;,
+            &quot;tool&quot;: &quot;structured_select&quot;,
+            &quot;step&quot;: 3,
+            &quot;count&quot;: 1,
+            &quot;added&quot;: 1,
+            &quot;correct&quot;: 1
+          }
+        ],
+        &quot;range_count&quot;: 0,
+        &quot;messages&quot;: []
+      }
+    }
+  },
+  &quot;failure_categories&quot;: [],
+  &quot;evidence_digest&quot;: &quot;9d1a2a9d20bd7d99674aaa881505936b857573305d26150f904394d4075bd1ca&quot;,
+  &quot;execution_started_at&quot;: &quot;2026-12-24T02:48:31.145575+00:00&quot;,
+  &quot;session_ids&quot;: [
+    &quot;cs_77eb7323-a9e9-466a-bae6-a0357b05f7f7&quot;
+  ],
+  &quot;request_references&quot;: [
+    &quot;0ad880a7-77e2-423d-aee6-873576897307&quot;
+  ],
+  &quot;prompt_version&quot;: null,
+  &quot;questions&quot;: [
+    &quot;只看「年度研发准备」项目中的工作：我在2026年12月14日至20日这一周要完成的任务有哪些，哪些卡住了？&quot;
+  ],
+  &quot;asker&quot;: &quot;安柔&quot;,
+  &quot;suite&quot;: &quot;product_evaluation&quot;,
+  &quot;environment&quot;: &quot;test&quot;,
+  &quot;trace_status&quot;: &quot;内部工具链已采集；权限/引用仍未观测&quot;,
+  &quot;latency_ms&quot;: 58221,
+  &quot;review_observation&quot;: {
+    &quot;basis&quot;: &quot;02043d96b75d6f6d127741fac31f76c8204e9cd15fae559d0ae2a7ab8a619d48&quot;,
+    &quot;result&quot;: &quot;5fe42e5568bc984bffd0b7920a3fd48a44bdc4375a90e02dde9ac23bdc806cda&quot;,
+    &quot;requests&quot;: [
+      &quot;0ad880a7-77e2-423d-aee6-873576897307&quot;
+    ]
+  },
+  &quot;result_status&quot;: &quot;pass&quot;,
+  &quot;review_explanation&quot;: {
+    &quot;expected&quot;: &quot;按东京时间12月14日至20日的截止时间、本人执行人、项目范围核对，包含已完成任务；查看Q1研发规划终版等任务评论，说明等待事项与是否确定阻塞。&quot;
+  },
+  &quot;product_expectation&quot;: {
+    &quot;execution&quot;: &quot;c9c73881bd2f1c004d990770e5080d1c393d0a706e1581ca182b3ba2015a4f60&quot;,
+    &quot;criterion&quot;: &quot;按东京时间12月14日至20日的截止时间、本人执行人、项目范围核对，包含已完成任务；查看Q1研发规划终版等任务评论，说明等待事项与是否确定阻塞。&quot;,
+    &quot;sources&quot;: [],
+    &quot;originals&quot;: {
+      &quot;records&quot;: {
+        &quot;r1&quot;: {
+          &quot;label&quot;: &quot;评论 · Q1研发规划终版&quot;,
+          &quot;text&quot;: &quot;等各组报人力&quot;
+        },
+        &quot;r2&quot;: {
+          &quot;label&quot;: &quot;任务&quot;,
+          &quot;text&quot;: &quot;多端同步空状态文案 · 截止 2026-12-16&quot;
+        },
+        &quot;r3&quot;: {
+          &quot;label&quot;: &quot;任务&quot;,
+          &quot;text&quot;: &quot;接口文档v2 · 截止 2026-12-17&quot;
+        },
+        &quot;r4&quot;: {
+          &quot;label&quot;: &quot;任务&quot;,
+          &quot;text&quot;: &quot;Q1研发规划终版 · 截止 2026-12-18&quot;
+        }
+      },
+      &quot;links&quot;: [
+        {
+          &quot;shared&quot;: true,
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;
+          ]
+        },
+        {
+          &quot;shared&quot;: true,
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;
+          ]
+        },
+        {
+          &quot;shared&quot;: true,
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;
+          ]
+        },
+        {
+          &quot;shared&quot;: true,
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;
+          ]
+        },
+        {
+          &quot;shared&quot;: true,
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;
+          ]
+        },
+        {
+          &quot;shared&quot;: true,
+          &quot;refs&quot;: [
+            &quot;r1&quot;,
+            &quot;r2&quot;,
+            &quot;r3&quot;,
+            &quot;r4&quot;
+          ]
+        }
+      ]
+    }
+  }
+}</details>
